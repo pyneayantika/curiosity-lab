@@ -1,0 +1,28 @@
+{
+  "id": "leaf-shapes",
+  "day": 5,
+  "title": "A Leaf Is a Shape",
+  "emoji": "🌿",
+  "story": [
+    "Look at the trees and plants around you. Are all the leaves the same?",
+    "No! Leaves come in many shapes.",
+    "The peepal tree has leaves shaped like a heart, with a long, thin tip at the end. When the wind blows, peepal leaves flutter and make a soft, rustling sound.",
+    "The tamarind tree has leaves made of many tiny leaflets, lined up in two neat rows. At night, they fold together, as if the tree is going to sleep.",
+    "The banana plant has huge leaves. They are so big that the wind tears them into long strips.",
+    "Why are leaves different? Each shape helps the plant in its own way. Big leaves catch lots of sunlight. Small leaflets let the wind pass through.",
+    "Leaves are where plants make their food, using sunlight, air and water.",
+    "Let's go on a leaf shape hunt."
+  ],
+  "mission": "Look for three leaves with different shapes on the ground or on plants. Draw your favourite one.",
+  "wonder_question": "Which leaf shape would be best for an umbrella?",
+  "related_species": [
+    "peepal",
+    "tamarind",
+    "banana-plant"
+  ],
+  "review": {
+    "status": "draft",
+    "source": "AI draft. Needs checking by a person.",
+    "reviewed_by": null
+  }
+}

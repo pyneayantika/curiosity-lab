@@ -1,0 +1,2716 @@
+[
+  {
+    "id": "house-sparrow",
+    "common_name": "House sparrow",
+    "scientific_name": "Passer domesticus",
+    "local_names": {
+      "mr": "चिमणी",
+      "hi": "गौरैया"
+    },
+    "kind": "bird",
+    "facts": [
+      "House sparrows like to live near people.",
+      "Male sparrows have a black patch on their throat.",
+      "They love to take dust baths to keep their feathers clean."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "grass-seeds-generic"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "house-crow",
+    "common_name": "House crow",
+    "scientific_name": "Corvus splendens",
+    "local_names": {
+      "mr": "कावळा",
+      "hi": "कौआ"
+    },
+    "kind": "bird",
+    "facts": [
+      "Crows are very clever birds.",
+      "A house crow has a grey neck and a black body.",
+      "Crows call to each other to share news."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "asian-koel"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "common-myna",
+    "common_name": "Common myna",
+    "scientific_name": "Acridotheres tristis",
+    "local_names": {
+      "mr": "मैना",
+      "hi": "मैना"
+    },
+    "kind": "bird",
+    "facts": [
+      "Mynas have yellow skin around their eyes.",
+      "They walk on the ground instead of hopping.",
+      "Mynas can copy many different sounds."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "field-grasshopper"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "red-vented-bulbul",
+    "common_name": "Red-vented bulbul",
+    "scientific_name": "Pycnonotus cafer",
+    "local_names": {
+      "mr": "बुलबुल",
+      "hi": "बुलबुल"
+    },
+    "kind": "bird",
+    "facts": [
+      "It has a small crest on its head, like a tiny hat.",
+      "Look for a red patch under its tail.",
+      "Bulbuls love to eat small fruits and berries."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "lantana",
+      "neem"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "red-whiskered-bulbul",
+    "common_name": "Red-whiskered bulbul",
+    "scientific_name": "Pycnonotus jocosus",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "bird",
+    "facts": [
+      "It has a tall, pointed crest on its head.",
+      "It has a red patch near each eye, like whiskers.",
+      "It sings cheerful, bubbly songs."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "asian-koel",
+    "common_name": "Asian koel",
+    "scientific_name": "Eudynamys scolopaceus",
+    "local_names": {
+      "mr": "कोकिळा",
+      "hi": "कोयल"
+    },
+    "kind": "bird",
+    "facts": [
+      "The koel's song sounds like 'ko-el, ko-el'.",
+      "Male koels are shiny black with red eyes.",
+      "Koels sing most in the hot months before the rains."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "house-crow",
+      "mango"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "rose-ringed-parakeet",
+    "common_name": "Rose-ringed parakeet",
+    "scientific_name": "Psittacula krameri",
+    "local_names": {
+      "mr": "पोपट",
+      "hi": "तोता"
+    },
+    "kind": "bird",
+    "facts": [
+      "Parakeets are bright green with a red, curved beak.",
+      "Males have a dark ring around their neck.",
+      "They fly in noisy groups."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "guava",
+      "mango"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "rock-pigeon",
+    "common_name": "Rock pigeon",
+    "scientific_name": "Columba livia",
+    "local_names": {
+      "mr": "पारवा",
+      "hi": "कबूतर"
+    },
+    "kind": "bird",
+    "facts": [
+      "Pigeons can find their way home from very far away.",
+      "Their necks shine green and purple in the sun.",
+      "They nod their heads when they walk."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "spotted-dove",
+    "common_name": "Spotted dove",
+    "scientific_name": "Spilopelia chinensis",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "bird",
+    "facts": [
+      "It has a pattern of white spots on the back of its neck.",
+      "Its soft call sounds like 'croo-croo-croo'.",
+      "Doves often walk on the ground looking for seeds."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "grass-seeds-generic"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "purple-sunbird",
+    "common_name": "Purple sunbird",
+    "scientific_name": "Cinnyris asiaticus",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "bird",
+    "facts": [
+      "Sunbirds are tiny birds with long, curved beaks.",
+      "They drink nectar from flowers.",
+      "Male purple sunbirds shine dark purple in the sun."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "hibiscus",
+      "ixora"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "common-tailorbird",
+    "common_name": "Common tailorbird",
+    "scientific_name": "Orthotomus sutorius",
+    "local_names": {
+      "mr": "शिंपी",
+      "hi": "दर्जिन चिड़िया"
+    },
+    "kind": "bird",
+    "facts": [
+      "Tailorbirds sew leaves together to make a nest.",
+      "They often hold their tail straight up.",
+      "They are small but have a very loud call."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "oriental-magpie-robin",
+    "common_name": "Oriental magpie-robin",
+    "scientific_name": "Copsychus saularis",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "bird",
+    "facts": [
+      "It is black and white, and often lifts its tail.",
+      "It is one of the best singers in the city.",
+      "It likes to sing from a high, open perch."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "black-kite",
+    "common_name": "Black kite",
+    "scientific_name": "Milvus migrans",
+    "local_names": {
+      "mr": "घार",
+      "hi": "चील"
+    },
+    "kind": "bird",
+    "facts": [
+      "Black kites glide in circles high in the sky.",
+      "Their tail has a small V-shaped notch.",
+      "They rarely flap; they ride on warm air."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "cattle-egret",
+    "common_name": "Cattle egret",
+    "scientific_name": "Bubulcus ibis",
+    "local_names": {
+      "mr": "बगळा",
+      "hi": "बगुला"
+    },
+    "kind": "bird",
+    "facts": [
+      "Cattle egrets are white birds that walk near cows and buffaloes.",
+      "They catch insects that jump up from the grass.",
+      "In summer they get orange feathers on their head."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "field-grasshopper"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "white-throated-kingfisher",
+    "common_name": "White-throated kingfisher",
+    "scientific_name": "Halcyon smyrnensis",
+    "local_names": {
+      "mr": "खंड्या",
+      "hi": "किलकिला"
+    },
+    "kind": "bird",
+    "facts": [
+      "It has a bright blue back and a big red beak.",
+      "It has a white patch on its chest.",
+      "It sits still, then dives to catch its food."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "common-indian-toad"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "greater-coucal",
+    "common_name": "Greater coucal",
+    "scientific_name": "Centropus sinensis",
+    "local_names": {
+      "mr": "भारद्वाज",
+      "hi": "महोख"
+    },
+    "kind": "bird",
+    "facts": [
+      "It has red eyes and chestnut-brown wings.",
+      "Its deep call sounds like 'hoop-hoop-hoop'.",
+      "It walks through bushes more than it flies."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "red-wattled-lapwing",
+    "common_name": "Red-wattled lapwing",
+    "scientific_name": "Vanellus indicus",
+    "local_names": {
+      "mr": "टिटवी",
+      "hi": "टिटहरी"
+    },
+    "kind": "bird",
+    "facts": [
+      "It has a red patch of skin in front of its eyes.",
+      "Its loud call sounds like 'did-he-do-it'.",
+      "It lays its eggs on bare ground."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "spotted-owlet",
+    "common_name": "Spotted owlet",
+    "scientific_name": "Athene brama",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "bird",
+    "facts": [
+      "Spotted owlets are small owls with big yellow eyes.",
+      "They come out at dusk to hunt.",
+      "They are covered in little white spots."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "field-cricket"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "indian-peafowl",
+    "common_name": "Indian peafowl",
+    "scientific_name": "Pavo cristatus",
+    "local_names": {
+      "mr": "मोर",
+      "hi": "मोर"
+    },
+    "kind": "bird",
+    "facts": [
+      "The peacock is India's national bird.",
+      "Only the males have the long, shiny tail feathers.",
+      "Peafowl sleep up in tall trees at night."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "coppersmith-barbet",
+    "common_name": "Coppersmith barbet",
+    "scientific_name": "Psilopogon haemacephalus",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "bird",
+    "facts": [
+      "Its call sounds like someone tapping metal: 'tuk-tuk-tuk'.",
+      "It has a red forehead and a green body.",
+      "It loves figs from peepal and banyan trees."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "banyan",
+      "peepal"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "ashy-prinia",
+    "common_name": "Ashy prinia",
+    "scientific_name": "Prinia socialis",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "bird",
+    "facts": [
+      "Prinias are small birds with long tails.",
+      "They flick their tail up and down.",
+      "They often sing from the top of a bush."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "black-drongo",
+    "common_name": "Black drongo",
+    "scientific_name": "Dicrurus macrocercus",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "bird",
+    "facts": [
+      "Drongos are shiny black with a forked tail.",
+      "They catch insects in the air.",
+      "They are brave and chase away bigger birds."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "common-dragonfly",
+      "field-grasshopper"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "jungle-babbler",
+    "common_name": "Jungle babbler",
+    "scientific_name": "Argya striata",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "bird",
+    "facts": [
+      "Babblers live in noisy family groups.",
+      "People sometimes call them 'seven sisters'.",
+      "They hop on the ground, turning over leaves."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "indian-robin",
+    "common_name": "Indian robin",
+    "scientific_name": "Copsychus fulicatus",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "bird",
+    "facts": [
+      "The male is black with a white patch on its wing.",
+      "It has a rusty-red patch under its tail.",
+      "It often holds its tail straight up."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "scaly-breasted-munia",
+    "common_name": "Scaly-breasted munia",
+    "scientific_name": "Lonchura punctulata",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "bird",
+    "facts": [
+      "Munias are tiny birds with thick, strong beaks.",
+      "Their chest has a pattern like fish scales.",
+      "They live in small flocks and eat grass seeds."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "grass-seeds-generic"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "asian-palm-swift",
+    "common_name": "Asian palm swift",
+    "scientific_name": "Cypsiurus balasiensis",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "bird",
+    "facts": [
+      "Swifts spend almost all day flying.",
+      "They have long, thin wings shaped like a boomerang.",
+      "They often nest on palm leaves."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "coconut-palm"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "indian-honey-bee",
+    "common_name": "Indian honey bee",
+    "scientific_name": "Apis cerana",
+    "local_names": {
+      "mr": "मधमाशी",
+      "hi": "मधुमक्खी"
+    },
+    "kind": "insect",
+    "facts": [
+      "Honey bees make honey from flower nectar.",
+      "Bees do a 'waggle dance' to tell friends where flowers are.",
+      "Bees carry pollen on their back legs."
+    ],
+    "risk": true,
+    "risk_reason": "It can sting.",
+    "related": [
+      "drumstick-tree",
+      "hibiscus",
+      "marigold"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "carpenter-bee",
+    "common_name": "Carpenter bee",
+    "scientific_name": "Xylocopa sp.",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "insect",
+    "facts": [
+      "Carpenter bees are big, shiny black bees.",
+      "They make their homes inside dry wood.",
+      "They make a loud buzz when they fly."
+    ],
+    "risk": true,
+    "risk_reason": "It can sting.",
+    "related": [
+      "drumstick-tree"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "paper-wasp",
+    "common_name": "Paper wasp",
+    "scientific_name": "Polistes sp.",
+    "local_names": {
+      "mr": "गांधीलमाशी",
+      "hi": "ततैया"
+    },
+    "kind": "insect",
+    "facts": [
+      "Paper wasps build nests that look like paper.",
+      "They chew wood to make the paper.",
+      "Their nests have many little rooms."
+    ],
+    "risk": true,
+    "risk_reason": "It can sting.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "black-ant",
+    "common_name": "Common black ant",
+    "scientific_name": "Camponotus sp.",
+    "local_names": {
+      "mr": "मुंगी",
+      "hi": "चींटी"
+    },
+    "kind": "insect",
+    "facts": [
+      "Ants leave a smell trail for their friends to follow.",
+      "An ant can carry things much heavier than itself.",
+      "Ants live together in big groups called colonies."
+    ],
+    "risk": true,
+    "risk_reason": "It can bite.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "red-weaver-ant",
+    "common_name": "Red weaver ant",
+    "scientific_name": "Oecophylla smaragdina",
+    "local_names": {
+      "mr": "लाल मुंगी",
+      "hi": "लाल चींटी"
+    },
+    "kind": "insect",
+    "facts": [
+      "Weaver ants build nests by joining leaves together.",
+      "They use silk from their babies to glue leaves.",
+      "They live high up in trees."
+    ],
+    "risk": true,
+    "risk_reason": "It can bite.",
+    "related": [
+      "mango"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "termite",
+    "common_name": "Termite",
+    "scientific_name": "Isoptera",
+    "local_names": {
+      "mr": "वाळवी",
+      "hi": "दीमक"
+    },
+    "kind": "insect",
+    "facts": [
+      "Termites eat dead wood and dry leaves.",
+      "Some termites build tall mounds of mud.",
+      "Termites help turn old plants back into soil."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "common-dragonfly",
+    "common_name": "Dragonfly",
+    "scientific_name": "Anisoptera",
+    "local_names": {
+      "mr": "चतुर",
+      "hi": null
+    },
+    "kind": "insect",
+    "facts": [
+      "Dragonflies have four see-through wings.",
+      "Their big eyes can see almost all around them.",
+      "Baby dragonflies live in water."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "black-drongo"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "damselfly",
+    "common_name": "Damselfly",
+    "scientific_name": "Zygoptera",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "insect",
+    "facts": [
+      "Damselflies look like thin dragonflies.",
+      "They fold their wings over their back when they rest.",
+      "They live near ponds and wet places."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "field-grasshopper",
+    "common_name": "Grasshopper",
+    "scientific_name": "Caelifera",
+    "local_names": {
+      "mr": "टोळ",
+      "hi": "टिड्डा"
+    },
+    "kind": "insect",
+    "facts": [
+      "Grasshoppers can jump many times their own length.",
+      "They make sounds by rubbing their legs on their wings.",
+      "Their ears are on their tummy!"
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "black-drongo",
+      "cattle-egret",
+      "common-myna",
+      "garden-lizard"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "field-cricket",
+    "common_name": "Field cricket",
+    "scientific_name": "Gryllidae",
+    "local_names": {
+      "mr": "रातकिडा",
+      "hi": "झींगुर"
+    },
+    "kind": "insect",
+    "facts": [
+      "Crickets chirp by rubbing their wings together.",
+      "They chirp more on warm nights.",
+      "Only the male crickets sing."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "spotted-owlet"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "praying-mantis",
+    "common_name": "Praying mantis",
+    "scientific_name": "Mantodea",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "insect",
+    "facts": [
+      "A mantis holds its front legs like it is praying.",
+      "It can turn its head to look over its shoulder.",
+      "It stays very still and waits for insects."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "ladybird-beetle",
+    "common_name": "Ladybird beetle",
+    "scientific_name": "Coccinellidae",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "insect",
+    "facts": [
+      "Ladybirds are small, round, and often red with spots.",
+      "They eat tiny insects called aphids that harm plants.",
+      "Gardeners are happy to see ladybirds."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "hibiscus"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "firefly",
+    "common_name": "Firefly",
+    "scientific_name": "Lampyridae",
+    "local_names": {
+      "mr": "काजवा",
+      "hi": "जुगनू"
+    },
+    "kind": "insect",
+    "facts": [
+      "Fireflies make their own light.",
+      "They flash to talk to other fireflies.",
+      "They glow most just after the rains."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "housefly",
+    "common_name": "Housefly",
+    "scientific_name": "Musca domestica",
+    "local_names": {
+      "mr": "माशी",
+      "hi": "मक्खी"
+    },
+    "kind": "insect",
+    "facts": [
+      "Flies taste with their feet.",
+      "Their big eyes are made of thousands of tiny eyes.",
+      "Flies can carry germs, so we cover our food."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "house-gecko"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "mosquito",
+    "common_name": "Mosquito",
+    "scientific_name": "Culicidae",
+    "local_names": {
+      "mr": "डास",
+      "hi": "मच्छर"
+    },
+    "kind": "insect",
+    "facts": [
+      "Baby mosquitoes grow in still water.",
+      "Only female mosquitoes bite.",
+      "Emptying water from pots stops mosquitoes from growing."
+    ],
+    "risk": true,
+    "risk_reason": "It can bite.",
+    "related": [
+      "common-indian-toad",
+      "house-gecko"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "cicada",
+    "common_name": "Cicada",
+    "scientific_name": "Cicadidae",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "insect",
+    "facts": [
+      "Cicadas make a loud, buzzing song in trees.",
+      "Young cicadas live under the ground for a long time.",
+      "You hear them more often than you see them."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "stick-insect",
+    "common_name": "Stick insect",
+    "scientific_name": "Phasmatodea",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "insect",
+    "facts": [
+      "Stick insects look just like twigs.",
+      "They stay very still so birds cannot find them.",
+      "They eat leaves at night."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "hairy-caterpillar",
+    "common_name": "Hairy caterpillar",
+    "scientific_name": "Lepidoptera larva",
+    "local_names": {
+      "mr": "केसाळ सुरवंट",
+      "hi": null
+    },
+    "kind": "insect",
+    "facts": [
+      "Some caterpillars are covered in long hairs.",
+      "The hairs protect them from birds.",
+      "One day a caterpillar will turn into a moth or butterfly."
+    ],
+    "risk": true,
+    "risk_reason": "Its hairs can make skin itchy and sore.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "leaf-eating-caterpillar",
+    "common_name": "Green caterpillar",
+    "scientific_name": "Lepidoptera larva",
+    "local_names": {
+      "mr": "सुरवंट",
+      "hi": "इल्ली"
+    },
+    "kind": "insect",
+    "facts": [
+      "Caterpillars eat leaves all day long to grow.",
+      "They change their skin many times as they grow.",
+      "Holes in leaves can be a sign a caterpillar is near."
+    ],
+    "risk": true,
+    "risk_reason": "Some caterpillars can make skin itchy.",
+    "related": [
+      "common-mormon",
+      "curry-leaf",
+      "lime-butterfly"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "lime-butterfly",
+    "common_name": "Lime butterfly",
+    "scientific_name": "Papilio demoleus",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "insect",
+    "facts": [
+      "Its caterpillars eat the leaves of lemon and orange plants.",
+      "It has yellow and black patterns on its wings.",
+      "Young caterpillars look like bird droppings to stay safe."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "leaf-eating-caterpillar",
+      "lemon-plant"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "common-mormon",
+    "common_name": "Common Mormon",
+    "scientific_name": "Papilio polytes",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "insect",
+    "facts": [
+      "It is a big black butterfly with white spots.",
+      "Its caterpillars eat curry leaves and lemon leaves.",
+      "Some females look like other butterflies to fool birds."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "curry-leaf",
+      "leaf-eating-caterpillar",
+      "lemon-plant"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "plain-tiger",
+    "common_name": "Plain tiger",
+    "scientific_name": "Danaus chrysippus",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "insect",
+    "facts": [
+      "It is an orange butterfly with black edges and white spots.",
+      "Birds stay away because it tastes bad to them.",
+      "Its caterpillars feed on the crown flower plant."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "crown-flower"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "common-crow-butterfly",
+    "common_name": "Common crow butterfly",
+    "scientific_name": "Euploea core",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "insect",
+    "facts": [
+      "It is a dark brown butterfly with white spots on the edges.",
+      "It flies slowly because birds leave it alone.",
+      "Its caterpillars eat oleander leaves."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "oleander"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "common-grass-yellow",
+    "common_name": "Common grass yellow",
+    "scientific_name": "Eurema hecabe",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "insect",
+    "facts": [
+      "It is a small, bright yellow butterfly.",
+      "It flies low over grass.",
+      "It often sips water from damp ground."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "tridax-daisy"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "blue-tiger",
+    "common_name": "Blue tiger",
+    "scientific_name": "Tirumala limniace",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "insect",
+    "facts": [
+      "It has pale blue patterns on dark wings.",
+      "Many blue tigers travel together at certain times of year.",
+      "It likes to sip nectar from flowers."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "common-jezebel",
+    "common_name": "Common jezebel",
+    "scientific_name": "Delias eucharis",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "insect",
+    "facts": [
+      "Its underwings are yellow with bright red spots.",
+      "It flies high around treetops.",
+      "Its bright colours warn birds to stay away."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "garden-snail",
+    "common_name": "Garden snail",
+    "scientific_name": "Gastropoda",
+    "local_names": {
+      "mr": "गोगलगाय",
+      "hi": "घोंघा"
+    },
+    "kind": "minibeast",
+    "facts": [
+      "Snails carry their home on their back.",
+      "They leave a shiny, slimy trail.",
+      "Snails come out after rain or watering."
+    ],
+    "risk": true,
+    "risk_reason": "Snails can carry germs. Wash hands if you are near them.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "giant-african-snail",
+    "common_name": "Giant African land snail",
+    "scientific_name": "Lissachatina fulica",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "minibeast",
+    "facts": [
+      "It is a very big snail with a tall, pointed shell.",
+      "It eats many kinds of garden plants.",
+      "It came to India from far away."
+    ],
+    "risk": true,
+    "risk_reason": "It can carry germs that make people sick.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "earthworm",
+    "common_name": "Earthworm",
+    "scientific_name": "Oligochaeta",
+    "local_names": {
+      "mr": "गांडूळ",
+      "hi": "केंचुआ"
+    },
+    "kind": "minibeast",
+    "facts": [
+      "Earthworms make soil healthy for plants.",
+      "They have no eyes but can feel light.",
+      "They come up when the ground is very wet."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "garden-spider",
+    "common_name": "Orb-weaver spider",
+    "scientific_name": "Araneidae",
+    "local_names": {
+      "mr": "कोळी",
+      "hi": "मकड़ी"
+    },
+    "kind": "minibeast",
+    "facts": [
+      "Orb-weavers make round webs like wheels.",
+      "They often build a new web every day.",
+      "Spider silk is very strong for its size."
+    ],
+    "risk": true,
+    "risk_reason": "It can bite.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "jumping-spider",
+    "common_name": "Jumping spider",
+    "scientific_name": "Salticidae",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "minibeast",
+    "facts": [
+      "Jumping spiders have big front eyes.",
+      "They jump to catch insects instead of using a web.",
+      "They can see very well."
+    ],
+    "risk": true,
+    "risk_reason": "It can bite.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "centipede",
+    "common_name": "Centipede",
+    "scientific_name": "Chilopoda",
+    "local_names": {
+      "mr": "गोम",
+      "hi": "कनखजूरा"
+    },
+    "kind": "minibeast",
+    "facts": [
+      "Centipedes have one pair of legs on each body part.",
+      "They hide under stones and leaves in the day.",
+      "They hunt small insects at night."
+    ],
+    "risk": true,
+    "risk_reason": "It can bite.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "millipede",
+    "common_name": "Millipede",
+    "scientific_name": "Diplopoda",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "minibeast",
+    "facts": [
+      "Millipedes have two pairs of legs on each body part.",
+      "They curl into a spiral when scared.",
+      "They eat dead leaves and help make soil."
+    ],
+    "risk": true,
+    "risk_reason": "It can leave a liquid that hurts skin and eyes.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "scorpion",
+    "common_name": "Scorpion",
+    "scientific_name": "Scorpiones",
+    "local_names": {
+      "mr": "विंचू",
+      "hi": "बिच्छू"
+    },
+    "kind": "minibeast",
+    "facts": [
+      "Scorpions have a curved tail with a stinger.",
+      "They hide in cracks and under stones in the day.",
+      "They glow under special purple light."
+    ],
+    "risk": true,
+    "risk_reason": "It can sting.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "house-gecko",
+    "common_name": "House gecko",
+    "scientific_name": "Hemidactylus frenatus",
+    "local_names": {
+      "mr": "पाल",
+      "hi": "छिपकली"
+    },
+    "kind": "reptile",
+    "facts": [
+      "Geckos can walk up walls and on ceilings.",
+      "They come out at night to catch insects near lights.",
+      "A gecko can drop its tail to escape, then grow a new one."
+    ],
+    "risk": true,
+    "risk_reason": "It can bite.",
+    "related": [
+      "housefly",
+      "mosquito"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "garden-lizard",
+    "common_name": "Oriental garden lizard",
+    "scientific_name": "Calotes versicolor",
+    "local_names": {
+      "mr": "सरडा",
+      "hi": "गिरगिट"
+    },
+    "kind": "reptile",
+    "facts": [
+      "Males can turn their head bright red or orange.",
+      "They sit on fences and tree trunks in the sun.",
+      "They nod their heads to signal to others."
+    ],
+    "risk": true,
+    "risk_reason": "It can bite.",
+    "related": [
+      "field-grasshopper"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "rat-snake",
+    "common_name": "Indian rat snake",
+    "scientific_name": "Ptyas mucosa",
+    "local_names": {
+      "mr": "धामण",
+      "hi": "धामन"
+    },
+    "kind": "reptile",
+    "facts": [
+      "Rat snakes are long and fast.",
+      "They help people by eating rats.",
+      "They often move in the daytime."
+    ],
+    "risk": true,
+    "risk_reason": "All snakes should be left alone. Move away and tell a grown-up.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "spectacled-cobra",
+    "common_name": "Spectacled cobra",
+    "scientific_name": "Naja naja",
+    "local_names": {
+      "mr": "नाग",
+      "hi": "नाग"
+    },
+    "kind": "reptile",
+    "facts": [
+      "Cobras spread a hood when they feel scared.",
+      "The hood has a pattern like a pair of glasses.",
+      "Cobras are dangerous and must be left alone."
+    ],
+    "risk": true,
+    "risk_reason": "It is venomous. Move away at once and tell a grown-up.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "common-indian-toad",
+    "common_name": "Common Indian toad",
+    "scientific_name": "Duttaphrynus melanostictus",
+    "local_names": {
+      "mr": "बेडूक",
+      "hi": "मेंढक"
+    },
+    "kind": "amphibian",
+    "facts": [
+      "Toads have bumpy, dry skin.",
+      "They come out on rainy nights to catch insects.",
+      "Toads lay long strings of eggs in water."
+    ],
+    "risk": true,
+    "risk_reason": "Its skin makes a liquid that can hurt eyes and mouth.",
+    "related": [
+      "mosquito",
+      "white-throated-kingfisher"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "indian-bullfrog",
+    "common_name": "Indian bullfrog",
+    "scientific_name": "Hoplobatrachus tigerinus",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "amphibian",
+    "facts": [
+      "Male bullfrogs turn bright yellow in the rainy season.",
+      "They have big blue sacs that puff out when they call.",
+      "They are big frogs that live near ponds."
+    ],
+    "risk": true,
+    "risk_reason": "Leave frogs alone. Wash hands if you are near them.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "palm-squirrel",
+    "common_name": "Indian palm squirrel",
+    "scientific_name": "Funambulus palmarum",
+    "local_names": {
+      "mr": "खार",
+      "hi": "गिलहरी"
+    },
+    "kind": "mammal",
+    "facts": [
+      "Palm squirrels have three white stripes on their back.",
+      "They squeak and flick their tail when they feel unsafe.",
+      "They hold food in their front paws to eat."
+    ],
+    "risk": true,
+    "risk_reason": "It can bite.",
+    "related": [
+      "guava",
+      "peepal"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "bonnet-macaque",
+    "common_name": "Bonnet macaque",
+    "scientific_name": "Macaca radiata",
+    "local_names": {
+      "mr": "माकड",
+      "hi": "बंदर"
+    },
+    "kind": "mammal",
+    "facts": [
+      "Bonnet macaques have hair on their head shaped like a cap.",
+      "They live in big family groups.",
+      "They are clever and can open bags to find food."
+    ],
+    "risk": true,
+    "risk_reason": "Monkeys can bite. Keep away and do not show food.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "fruit-bat",
+    "common_name": "Indian flying fox",
+    "scientific_name": "Pteropus medius",
+    "local_names": {
+      "mr": "वटवाघूळ",
+      "hi": "चमगादड़"
+    },
+    "kind": "mammal",
+    "facts": [
+      "Flying foxes are big bats that eat fruit.",
+      "They hang upside down in trees during the day.",
+      "They help new trees grow by spreading seeds."
+    ],
+    "risk": true,
+    "risk_reason": "Bats can carry germs. Never go near one.",
+    "related": [
+      "banyan",
+      "mango"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "grey-mongoose",
+    "common_name": "Indian grey mongoose",
+    "scientific_name": "Urva edwardsii",
+    "local_names": {
+      "mr": "मुंगूस",
+      "hi": "नेवला"
+    },
+    "kind": "mammal",
+    "facts": [
+      "Mongooses are fast and brave.",
+      "They have a long, bushy tail.",
+      "They hunt insects, rats and even snakes."
+    ],
+    "risk": true,
+    "risk_reason": "It can bite.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "indian-hare",
+    "common_name": "Indian hare",
+    "scientific_name": "Lepus nigricollis",
+    "local_names": {
+      "mr": "ससा",
+      "hi": "खरगोश"
+    },
+    "kind": "mammal",
+    "facts": [
+      "Hares have long ears and strong back legs.",
+      "They rest in shallow dips in the grass during the day.",
+      "They can run very fast in zig-zags."
+    ],
+    "risk": true,
+    "risk_reason": "It can bite.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "neem",
+    "common_name": "Neem",
+    "scientific_name": "Azadirachta indica",
+    "local_names": {
+      "mr": "कडुनिंब",
+      "hi": "नीम"
+    },
+    "kind": "tree",
+    "facts": [
+      "Neem leaves taste very bitter.",
+      "Neem trees give cool shade in hot weather.",
+      "Many birds rest in neem trees."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "red-vented-bulbul"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "peepal",
+    "common_name": "Peepal",
+    "scientific_name": "Ficus religiosa",
+    "local_names": {
+      "mr": "पिंपळ",
+      "hi": "पीपल"
+    },
+    "kind": "tree",
+    "facts": [
+      "Peepal leaves are shaped like a heart with a long tip.",
+      "The leaves flutter in even a gentle breeze.",
+      "Birds love its small figs."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "coppersmith-barbet",
+      "palm-squirrel"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "banyan",
+    "common_name": "Banyan",
+    "scientific_name": "Ficus benghalensis",
+    "local_names": {
+      "mr": "वड",
+      "hi": "बरगद"
+    },
+    "kind": "tree",
+    "facts": [
+      "Banyan trees grow roots that hang down from their branches.",
+      "One banyan can grow as big as a whole garden.",
+      "It is India's national tree."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "coppersmith-barbet",
+      "fruit-bat"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "mango",
+    "common_name": "Mango tree",
+    "scientific_name": "Mangifera indica",
+    "local_names": {
+      "mr": "आंबा",
+      "hi": "आम"
+    },
+    "kind": "tree",
+    "facts": [
+      "Young mango leaves are pink or red before turning green.",
+      "Mango trees flower in the cool season.",
+      "Many birds and bats visit mango trees."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "asian-koel",
+      "fruit-bat",
+      "red-weaver-ant",
+      "rose-ringed-parakeet"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "tamarind",
+    "common_name": "Tamarind",
+    "scientific_name": "Tamarindus indica",
+    "local_names": {
+      "mr": "चिंच",
+      "hi": "इमली"
+    },
+    "kind": "tree",
+    "facts": [
+      "Tamarind leaves are made of many tiny leaflets.",
+      "Its brown pods hang from the branches.",
+      "Tamarind leaves fold up at night."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "gulmohar",
+    "common_name": "Gulmohar",
+    "scientific_name": "Delonix regia",
+    "local_names": {
+      "mr": "गुलमोहर",
+      "hi": "गुलमोहर"
+    },
+    "kind": "tree",
+    "facts": [
+      "Gulmohar has bright red-orange flowers in summer.",
+      "Its long, flat pods turn dark brown.",
+      "Its leaves look like soft feathers."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "indian-coral-tree",
+    "common_name": "Indian coral tree",
+    "scientific_name": "Erythrina variegata",
+    "local_names": {
+      "mr": "पांगारा",
+      "hi": null
+    },
+    "kind": "tree",
+    "facts": [
+      "It has bright red flowers when its leaves fall.",
+      "Many birds come to drink from its flowers.",
+      "Its branches have small thorns."
+    ],
+    "risk": true,
+    "risk_reason": "It has thorns and its seeds can be harmful.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "drumstick-tree",
+    "common_name": "Drumstick tree",
+    "scientific_name": "Moringa oleifera",
+    "local_names": {
+      "mr": "शेवगा",
+      "hi": "सहजन"
+    },
+    "kind": "tree",
+    "facts": [
+      "Its long pods look like drumsticks.",
+      "Its leaves are made of many small, round leaflets.",
+      "Bees visit its small white flowers."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "carpenter-bee",
+      "indian-honey-bee"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "coconut-palm",
+    "common_name": "Coconut palm",
+    "scientific_name": "Cocos nucifera",
+    "local_names": {
+      "mr": "नारळ",
+      "hi": "नारियल"
+    },
+    "kind": "tree",
+    "facts": [
+      "Coconut palms have no branches, just a crown of big leaves.",
+      "A coconut can float in the sea for a long time.",
+      "Its leaves are used to make brooms."
+    ],
+    "risk": true,
+    "risk_reason": "Coconuts can fall. Never stand under a coconut tree.",
+    "related": [
+      "asian-palm-swift"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "babool",
+    "common_name": "Babool",
+    "scientific_name": "Vachellia nilotica",
+    "local_names": {
+      "mr": "बाभूळ",
+      "hi": "बबूल"
+    },
+    "kind": "tree",
+    "facts": [
+      "Babool trees have long, sharp white thorns.",
+      "They have small, round yellow flowers.",
+      "They can grow in very dry places."
+    ],
+    "risk": true,
+    "risk_reason": "It has sharp thorns.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "jamun",
+    "common_name": "Jamun",
+    "scientific_name": "Syzygium cumini",
+    "local_names": {
+      "mr": "जांभूळ",
+      "hi": "जामुन"
+    },
+    "kind": "tree",
+    "facts": [
+      "Jamun fruits are dark purple.",
+      "Its leaves are shiny and smell nice when crushed.",
+      "Birds and bats love its fruit."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "ashoka",
+    "common_name": "Ashoka tree",
+    "scientific_name": "Saraca asoca",
+    "local_names": {
+      "mr": "अशोक",
+      "hi": "अशोक"
+    },
+    "kind": "tree",
+    "facts": [
+      "The Ashoka tree has bunches of orange flowers.",
+      "Its young leaves hang down soft and pink.",
+      "It is often planted near temples and gardens."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "false-ashoka",
+    "common_name": "Mast tree",
+    "scientific_name": "Monoon longifolium",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "tree",
+    "facts": [
+      "Mast trees grow tall and thin, like a pillar.",
+      "Their wavy leaves hang down.",
+      "They are often planted in rows."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "rain-tree",
+    "common_name": "Rain tree",
+    "scientific_name": "Samanea saman",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "tree",
+    "facts": [
+      "Rain tree leaves fold up in the evening and on cloudy days.",
+      "It grows into a giant umbrella shape.",
+      "Its fluffy pink flowers look like powder puffs."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "guava",
+    "common_name": "Guava tree",
+    "scientific_name": "Psidium guajava",
+    "local_names": {
+      "mr": "पेरू",
+      "hi": "अमरूद"
+    },
+    "kind": "tree",
+    "facts": [
+      "Guava trees have smooth bark that peels off.",
+      "Parakeets and squirrels love guavas.",
+      "Its flowers have many white threads."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "palm-squirrel",
+      "rose-ringed-parakeet"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "banana-plant",
+    "common_name": "Banana plant",
+    "scientific_name": "Musa sp.",
+    "local_names": {
+      "mr": "केळी",
+      "hi": "केला"
+    },
+    "kind": "plant",
+    "facts": [
+      "A banana plant is not really a tree; it has no wood.",
+      "Its leaves are huge and tear easily in the wind.",
+      "Bananas grow in big bunches."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "hibiscus",
+    "common_name": "Hibiscus",
+    "scientific_name": "Hibiscus rosa-sinensis",
+    "local_names": {
+      "mr": "जास्वंद",
+      "hi": "गुड़हल"
+    },
+    "kind": "plant",
+    "facts": [
+      "Hibiscus flowers come in red, pink, yellow and white.",
+      "Each flower lasts for only about a day.",
+      "Bees and sunbirds visit hibiscus flowers."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "indian-honey-bee",
+      "ladybird-beetle",
+      "purple-sunbird"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "marigold",
+    "common_name": "Marigold",
+    "scientific_name": "Tagetes sp.",
+    "local_names": {
+      "mr": "झेंडू",
+      "hi": "गेंदा"
+    },
+    "kind": "plant",
+    "facts": [
+      "Marigolds are bright orange or yellow.",
+      "Their leaves have a strong smell.",
+      "They are used to make garlands for festivals."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "indian-honey-bee"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "tulsi",
+    "common_name": "Tulsi",
+    "scientific_name": "Ocimum tenuiflorum",
+    "local_names": {
+      "mr": "तुळस",
+      "hi": "तुलसी"
+    },
+    "kind": "plant",
+    "facts": [
+      "Tulsi leaves smell strong and fresh.",
+      "Many homes grow tulsi in a pot.",
+      "It has small purple or white flowers on spikes."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "curry-leaf",
+    "common_name": "Curry leaf plant",
+    "scientific_name": "Murraya koenigii",
+    "local_names": {
+      "mr": "कडीपत्ता",
+      "hi": "कड़ी पत्ता"
+    },
+    "kind": "plant",
+    "facts": [
+      "Curry leaves smell strong when crushed.",
+      "Butterflies lay their eggs on curry leaf plants.",
+      "Many families grow one in a pot."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "common-mormon",
+      "leaf-eating-caterpillar"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "lemon-plant",
+    "common_name": "Lemon plant",
+    "scientific_name": "Citrus limon",
+    "local_names": {
+      "mr": "लिंबू",
+      "hi": "नींबू"
+    },
+    "kind": "plant",
+    "facts": [
+      "Lemon plants have shiny leaves and small thorns.",
+      "Their white flowers smell sweet.",
+      "Butterflies lay eggs on lemon leaves."
+    ],
+    "risk": true,
+    "risk_reason": "It has small thorns.",
+    "related": [
+      "common-mormon",
+      "lime-butterfly"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "aloe-vera",
+    "common_name": "Aloe vera",
+    "scientific_name": "Aloe vera",
+    "local_names": {
+      "mr": "कोरफड",
+      "hi": "घृतकुमारी"
+    },
+    "kind": "plant",
+    "facts": [
+      "Aloe leaves are thick and store water.",
+      "The leaf edges have small soft spikes.",
+      "It can live with very little water."
+    ],
+    "risk": true,
+    "risk_reason": "Its sap can irritate skin.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "ixora",
+    "common_name": "Ixora",
+    "scientific_name": "Ixora coccinea",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "plant",
+    "facts": [
+      "Ixora has round bunches of small red flowers.",
+      "Each little flower has four petals.",
+      "Sunbirds and butterflies visit ixora."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "purple-sunbird"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "bougainvillea",
+    "common_name": "Bougainvillea",
+    "scientific_name": "Bougainvillea sp.",
+    "local_names": {
+      "mr": "बोगनवेल",
+      "hi": "बोगनवेलिया"
+    },
+    "kind": "plant",
+    "facts": [
+      "The bright 'petals' are really special leaves.",
+      "The real flower is tiny and white, in the middle.",
+      "It has thorns on its stems."
+    ],
+    "risk": true,
+    "risk_reason": "It has sharp thorns.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "periwinkle",
+    "common_name": "Madagascar periwinkle",
+    "scientific_name": "Catharanthus roseus",
+    "local_names": {
+      "mr": "सदाफुली",
+      "hi": "सदाबहार"
+    },
+    "kind": "plant",
+    "facts": [
+      "Its pink or white flowers have five petals.",
+      "It flowers almost all year.",
+      "It grows easily in pots and cracks."
+    ],
+    "risk": true,
+    "risk_reason": "It is poisonous if eaten.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "touch-me-not",
+    "common_name": "Touch-me-not",
+    "scientific_name": "Mimosa pudica",
+    "local_names": {
+      "mr": "लाजाळू",
+      "hi": "छुईमुई"
+    },
+    "kind": "plant",
+    "facts": [
+      "Its leaves fold up quickly when something brushes them.",
+      "It has fluffy pink ball-shaped flowers.",
+      "Its stems have small prickles."
+    ],
+    "risk": true,
+    "risk_reason": "It has prickles on its stems.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "tridax-daisy",
+    "common_name": "Coat buttons",
+    "scientific_name": "Tridax procumbens",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "plant",
+    "facts": [
+      "It is a small wild daisy with a yellow middle.",
+      "Its seeds have fluffy tops that float in the wind.",
+      "It grows along roads and in empty plots."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "common-grass-yellow"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "grass-seeds-generic",
+    "common_name": "Wild grass",
+    "scientific_name": "Poaceae",
+    "local_names": {
+      "mr": "गवत",
+      "hi": "घास"
+    },
+    "kind": "plant",
+    "facts": [
+      "Grass grows from the bottom, so it keeps growing after it is cut.",
+      "Many small birds eat grass seeds.",
+      "Grass roots hold soil together."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [
+      "house-sparrow",
+      "scaly-breasted-munia",
+      "spotted-dove"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "lantana",
+    "common_name": "Lantana",
+    "scientific_name": "Lantana camara",
+    "local_names": {
+      "mr": "घाणेरी",
+      "hi": null
+    },
+    "kind": "plant",
+    "facts": [
+      "Lantana has small flowers in many colours on one bunch.",
+      "Butterflies love lantana flowers.",
+      "It spreads quickly and can take over other plants."
+    ],
+    "risk": true,
+    "risk_reason": "Its berries and leaves are poisonous.",
+    "related": [
+      "red-vented-bulbul"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "crown-flower",
+    "common_name": "Crown flower",
+    "scientific_name": "Calotropis gigantea",
+    "local_names": {
+      "mr": "रुई",
+      "hi": "आक"
+    },
+    "kind": "plant",
+    "facts": [
+      "It has thick grey-green leaves and purple-white flowers.",
+      "Its seeds float away on silky white hairs.",
+      "Plain tiger caterpillars feed on it."
+    ],
+    "risk": true,
+    "risk_reason": "Its milky sap is poisonous and hurts eyes and skin.",
+    "related": [
+      "plain-tiger"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "oleander",
+    "common_name": "Oleander",
+    "scientific_name": "Nerium oleander",
+    "local_names": {
+      "mr": "कण्हेर",
+      "hi": "कनेर"
+    },
+    "kind": "plant",
+    "facts": [
+      "Oleander has pink, white or red flowers.",
+      "It is often planted along roads.",
+      "Common crow caterpillars feed on it."
+    ],
+    "risk": true,
+    "risk_reason": "Every part of it is poisonous.",
+    "related": [
+      "common-crow-butterfly"
+    ],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "castor",
+    "common_name": "Castor plant",
+    "scientific_name": "Ricinus communis",
+    "local_names": {
+      "mr": "एरंड",
+      "hi": "अरंडी"
+    },
+    "kind": "plant",
+    "facts": [
+      "Castor plants have big leaves shaped like a hand.",
+      "Its seed pods are spiky.",
+      "It grows quickly in empty land."
+    ],
+    "risk": true,
+    "risk_reason": "Its seeds are very poisonous.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "datura",
+    "common_name": "Datura",
+    "scientific_name": "Datura sp.",
+    "local_names": {
+      "mr": "धोत्रा",
+      "hi": "धतूरा"
+    },
+    "kind": "plant",
+    "facts": [
+      "Datura has big, trumpet-shaped white flowers.",
+      "Its seed pods are round and spiky.",
+      "Its flowers often open in the evening."
+    ],
+    "risk": true,
+    "risk_reason": "Every part of it is very poisonous.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "parthenium",
+    "common_name": "Congress grass",
+    "scientific_name": "Parthenium hysterophorus",
+    "local_names": {
+      "mr": "गाजर गवत",
+      "hi": "गाजर घास"
+    },
+    "kind": "plant",
+    "facts": [
+      "It has many tiny white flowers.",
+      "Its leaves look a bit like carrot leaves.",
+      "It spreads very fast in empty land."
+    ],
+    "risk": true,
+    "risk_reason": "It can cause itchy skin and sneezing.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "money-plant",
+    "common_name": "Money plant",
+    "scientific_name": "Epipremnum aureum",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "plant",
+    "facts": [
+      "Money plants climb using little roots on their stems.",
+      "Their leaves are heart-shaped and shiny.",
+      "They can grow in a jar of water."
+    ],
+    "risk": true,
+    "risk_reason": "It is poisonous if eaten.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "rose",
+    "common_name": "Rose",
+    "scientific_name": "Rosa sp.",
+    "local_names": {
+      "mr": "गुलाब",
+      "hi": "गुलाब"
+    },
+    "kind": "plant",
+    "facts": [
+      "Roses have soft petals and thorny stems.",
+      "Bees visit roses for pollen.",
+      "Roses come in many colours."
+    ],
+    "risk": true,
+    "risk_reason": "It has sharp thorns.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "jasmine",
+    "common_name": "Jasmine",
+    "scientific_name": "Jasminum sambac",
+    "local_names": {
+      "mr": "मोगरा",
+      "hi": "मोगरा"
+    },
+    "kind": "plant",
+    "facts": [
+      "Jasmine flowers are white and smell very sweet.",
+      "They often open in the evening.",
+      "People make hair garlands from jasmine."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "moss",
+    "common_name": "Moss",
+    "scientific_name": "Bryophyta",
+    "local_names": {
+      "mr": "शेवाळ",
+      "hi": "काई"
+    },
+    "kind": "plant",
+    "facts": [
+      "Moss is a tiny plant that grows like a soft carpet.",
+      "It has no flowers.",
+      "It grows on damp walls and stones."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "fern",
+    "common_name": "Fern",
+    "scientific_name": "Polypodiopsida",
+    "local_names": {
+      "mr": "नेचे",
+      "hi": "फर्न"
+    },
+    "kind": "plant",
+    "facts": [
+      "Ferns have no flowers or seeds.",
+      "Their new leaves unroll like a curl.",
+      "Look for tiny brown dots under their leaves."
+    ],
+    "risk": false,
+    "risk_reason": null,
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "wild-mushroom",
+    "common_name": "Wild mushroom",
+    "scientific_name": "Agaricales",
+    "local_names": {
+      "mr": "अळंबी",
+      "hi": "कुकुरमुत्ता"
+    },
+    "kind": "fungus",
+    "facts": [
+      "Mushrooms pop up after rain.",
+      "A mushroom is not a plant; it is a fungus.",
+      "Most of a fungus lives hidden under the ground."
+    ],
+    "risk": true,
+    "risk_reason": "Many wild mushrooms are poisonous.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  },
+  {
+    "id": "bracket-fungus",
+    "common_name": "Bracket fungus",
+    "scientific_name": "Polyporales",
+    "local_names": {
+      "mr": null,
+      "hi": null
+    },
+    "kind": "fungus",
+    "facts": [
+      "Bracket fungus grows like shelves on tree trunks.",
+      "It helps break down old wood.",
+      "Some bracket fungi live for many years."
+    ],
+    "risk": true,
+    "risk_reason": "Wild fungi can be poisonous.",
+    "related": [],
+    "review": {
+      "status": "draft",
+      "source": "AI draft. Needs checking by a person.",
+      "reviewed_by": null
+    }
+  }
+]

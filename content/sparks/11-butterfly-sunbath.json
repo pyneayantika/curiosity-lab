@@ -1,0 +1,26 @@
+{
+  "id": "butterfly-sunbath",
+  "day": 11,
+  "title": "Butterfly Sunbath",
+  "emoji": "🦋",
+  "story": [
+    "Butterflies cannot make their own heat like you can. So on a cool morning, they need the sun to warm up.",
+    "Watch a butterfly in the morning. It may land on a leaf or a wall and open its wings wide, facing the sun. This is a butterfly sunbath! When its body is warm, it can fly fast.",
+    "Look for the plain tiger butterfly. It is orange with black edges and white spots. Its bright colours are a warning to birds. Birds have learnt that plain tigers taste bad, so they leave them alone.",
+    "The plain tiger lays its eggs on the crown flower plant. That plant has thick grey-green leaves and milky sap. The sap can hurt our skin and eyes, so we never break its leaves.",
+    "Butterflies taste with their feet. When they land on a flower, they know right away if it is good to drink."
+  ],
+  "mission": "On a sunny morning, find a butterfly. Are its wings open or closed? What colours can you see?",
+  "wonder_question": "Why do you think butterflies have such bright colours?",
+  "related_species": [
+    "plain-tiger",
+    "crown-flower",
+    "common-grass-yellow",
+    "lantana"
+  ],
+  "review": {
+    "status": "draft",
+    "source": "AI draft. Needs checking by a person.",
+    "reviewed_by": null
+  }
+}

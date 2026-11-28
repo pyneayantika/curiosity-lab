@@ -1,0 +1,27 @@
+{
+  "id": "squirrel-stripes",
+  "day": 7,
+  "title": "Three Stripes",
+  "emoji": "🐿️",
+  "story": [
+    "Look at the trees and walls near you. Can you see a small, fast animal with a fluffy tail?",
+    "It might be an Indian palm squirrel. Palm squirrels have three white stripes running down their back.",
+    "Squirrels are very busy. They run up tree trunks headfirst and run down headfirst too. Their sharp claws hold on to the bark.",
+    "When a squirrel eats, it sits up and holds its food in its front paws, like little hands. It nibbles seeds, fruits and flowers.",
+    "Squirrels talk too. When they feel unsafe, they make a fast 'chip-chip-chip' sound and flick their tail up and down. It is a warning to other squirrels.",
+    "Squirrels are wild animals, and they can bite if they feel scared. So we watch them quietly from a distance.",
+    "If you sit very still, a squirrel might come closer by itself."
+  ],
+  "mission": "Find a squirrel. From far away, count its stripes. What is it doing?",
+  "wonder_question": "Why do you think a squirrel flicks its tail?",
+  "related_species": [
+    "palm-squirrel",
+    "guava",
+    "peepal"
+  ],
+  "review": {
+    "status": "draft",
+    "source": "AI draft. Needs checking by a person.",
+    "reviewed_by": null
+  }
+}

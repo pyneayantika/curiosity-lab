@@ -1,0 +1,2 @@
+id,common_name,scientific_name,marathi_name,hindi_name,kind,fact_1,fact_2,fact_3,risky_to_touch,risk_reason,related_ids,source,reviewed,reviewed_by
+example-id,Example common name,Genus species,मराठी नाव,हिंदी नाम,bird,"First short fact, for a child.",Second fact.,,no,,house-sparrow; neem,Name of book or expert,no,

@@ -1,0 +1,26 @@
+{
+  "id": "sparrow-chatter",
+  "day": 2,
+  "title": "Sparrow Chatter",
+  "emoji": "🐦",
+  "story": [
+    "Cheep! Cheep! Cheep!",
+    "Have you heard that sound? It might be a house sparrow. House sparrows are small brown birds that like to live near people. They build nests in holes in walls, in pipes, and under roofs.",
+    "Look closely at a sparrow. If it has a black patch on its throat, like a little bib, it is a boy sparrow. Girl sparrows are plain brown and grey.",
+    "Sparrows love grass seeds and grains. They hop on the ground in little groups, chatting all the time.",
+    "Here is something funny. Sparrows take baths in dust! They flutter their wings in dry soil. The dust helps keep their feathers clean.",
+    "Long ago, there were sparrows on almost every balcony in India. Today, there are fewer of them in big cities. When we notice sparrows, we can help them.",
+    "Let's be bird listeners today."
+  ],
+  "mission": "Sit by a window or on a balcony for two minutes. Count how many birds you see or hear.",
+  "wonder_question": "Why do you think sparrows like to live near people?",
+  "related_species": [
+    "house-sparrow",
+    "grass-seeds-generic"
+  ],
+  "review": {
+    "status": "draft",
+    "source": "AI draft. Needs checking by a person.",
+    "reviewed_by": null
+  }
+}

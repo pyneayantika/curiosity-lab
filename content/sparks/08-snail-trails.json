@@ -1,0 +1,26 @@
+{
+  "id": "snail-trails",
+  "day": 8,
+  "title": "Shiny Snail Trails",
+  "emoji": "🐌",
+  "story": [
+    "Early in the morning, after the plants are watered, look carefully at walls and flower pots.",
+    "Do you see a shiny, silvery line? That is a snail trail!",
+    "Snails carry their house on their back. Their shell keeps them safe and stops them drying out. When it is hot and dry, snails hide inside their shells. When it is wet, they come out.",
+    "A snail moves on one big, flat foot. To help it slide, it makes slime. The slime leaves the shiny trail behind.",
+    "Snails have two pairs of feelers on their head. The longer pair has tiny eyes at the tips.",
+    "Some snails can carry germs, so we look at them but never pick them up. And if you are near snails, wash your hands afterwards.",
+    "Snail trails are like a map. They show where the snail went in the night."
+  ],
+  "mission": "Look for a shiny snail trail on a wall, path or pot. Follow it with your eyes. Where did the snail go?",
+  "wonder_question": "Why do you think snails come out when it is wet?",
+  "related_species": [
+    "garden-snail",
+    "giant-african-snail"
+  ],
+  "review": {
+    "status": "draft",
+    "source": "AI draft. Needs checking by a person.",
+    "reviewed_by": null
+  }
+}

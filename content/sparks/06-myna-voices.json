@@ -1,0 +1,26 @@
+{
+  "id": "myna-voices",
+  "day": 6,
+  "title": "The Myna's Many Voices",
+  "emoji": "🗣️",
+  "story": [
+    "Walk outside in Pune and you will probably meet a common myna.",
+    "Mynas are brown birds with a black head and bright yellow skin around their eyes. They have yellow legs too. When they fly, you can see white patches on their wings, like flashing lights.",
+    "Watch how a myna moves. Most small birds hop. But mynas walk, one foot after the other, just like you!",
+    "Mynas are very good at sounds. They can whistle, chatter, squeak and click. Some mynas can even copy the sounds they hear around them.",
+    "Mynas often walk on grass looking for grasshoppers and other insects. They are smart and brave, and they live close to people.",
+    "Mynas usually live in pairs. If you see one myna, look around. Its partner is often nearby.",
+    "Listen carefully today. How many different bird sounds can you hear?"
+  ],
+  "mission": "Find a myna. Watch it for one minute. Is it walking or hopping? Is its partner nearby?",
+  "wonder_question": "Why do you think some birds walk and others hop?",
+  "related_species": [
+    "common-myna",
+    "field-grasshopper"
+  ],
+  "review": {
+    "status": "draft",
+    "source": "AI draft. Needs checking by a person.",
+    "reviewed_by": null
+  }
+}

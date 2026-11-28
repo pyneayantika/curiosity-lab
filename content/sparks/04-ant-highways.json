@@ -1,0 +1,25 @@
+{
+  "id": "ant-highways",
+  "day": 4,
+  "title": "Ant Highways",
+  "emoji": "🐜",
+  "story": [
+    "Have you ever seen a long line of ants, marching one behind the other?",
+    "That line is like a highway. But how do the ants know where to go? They follow a smell!",
+    "When an ant finds food, it walks home and leaves a smell trail on the ground. Other ants sniff the trail with their feelers. The feelers are the two long things on an ant's head. Then they follow it to the food.",
+    "Ants are very strong for their size. One ant can carry a crumb much bigger than itself. Ants live in big families called colonies. Each ant has a job. Some ants find food. Some look after babies. Some guard the nest.",
+    "Some ants can bite, so we watch them without putting our hands near.",
+    "If you see ants in a line, look carefully. Are they carrying something? Which way are they going?"
+  ],
+  "mission": "Find a line of ants. Watch from a safe distance. Where do you think they are going?",
+  "wonder_question": "If you were an ant, what job would you choose?",
+  "related_species": [
+    "black-ant",
+    "red-weaver-ant"
+  ],
+  "review": {
+    "status": "draft",
+    "source": "AI draft. Needs checking by a person.",
+    "reviewed_by": null
+  }
+}

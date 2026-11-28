@@ -1,0 +1,26 @@
+{
+  "id": "clever-crow",
+  "day": 12,
+  "title": "Clever Crow",
+  "emoji": "⬛",
+  "story": [
+    "Caw! Caw!",
+    "You have seen crows many times. But did you know that crows are some of the cleverest birds in the world?",
+    "The house crow has a black body and a grey neck, like it is wearing a scarf. Crows live in groups, and they talk to each other all day long. A loud caw can mean, 'Come here, there is food!' or 'Watch out, danger!'",
+    "Crows remember faces. If someone is kind to them, they remember. If someone scares them, they remember that too.",
+    "Crows are also helpers. They eat leftover food and keep our streets cleaner.",
+    "Some birds play tricks on crows. The koel lays its eggs in a crow's nest, and the crow raises the koel babies as its own!",
+    "Next time you see a crow, watch it closely. What do you think it is thinking?"
+  ],
+  "mission": "Watch a crow for two minutes. What is it doing? Is it alone or with friends?",
+  "wonder_question": "If a crow could talk to you, what would it say?",
+  "related_species": [
+    "house-crow",
+    "asian-koel"
+  ],
+  "review": {
+    "status": "draft",
+    "source": "AI draft. Needs checking by a person.",
+    "reviewed_by": null
+  }
+}
