@@ -30,3 +30,12 @@ export function getPublicEnv(): PublicEnv {
     NEXT_PUBLIC_SUPABASE_ANON_KEY: process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY,
   });
 }
+
+/** Like getPublicEnv, but returns null instead of throwing when settings are missing. */
+export function readPublicEnv(): PublicEnv | null {
+  try {
+    return getPublicEnv();
+  } catch {
+    return null;
+  }
+}
