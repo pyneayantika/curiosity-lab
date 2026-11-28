@@ -4,6 +4,13 @@ One line per product or technical decision: date, decision, reason. Newest first
 
 | Date | Decision | Reason |
 | --- | --- | --- |
+| 2026-11-28 | Content review gate: species and Sparks start as drafts; the live app shows only reviewed items, previews show drafts with a label | Never show children unchecked facts (CLAUDE.md section 10) while still letting us test the screens |
+| 2026-11-28 | Content comes from both an AI draft (112 species, 14 Sparks) and the owner's own list, merged by spreadsheet | Owner chose A + B: fast start, plus trusted local sources |
+| 2026-11-28 | Unsure Marathi or Hindi names are left blank rather than guessed | A wrong local name would break trust with families |
+| 2026-11-28 | Each child starts at Spark 1 on their first day and gets the next one each day (Pune time); after Spark 14 they repeat with a "coming soon" note | Every child gets the full series in order |
+| 2026-11-28 | Parent taps "Start <child>'s Spark" to hand over the phone; only the child's random id is remembered (12 hours) | Shared family phone, no child login, no extra data |
+| 2026-11-28 | "I found it" is stored in `mission_completions` (date set by the database in Pune time; one per child per Spark per day) | This is the north-star metric; photos and notes come with finds in Session 5 |
+| 2026-11-28 | Read aloud uses the phone's built-in voice at 0.9 speed, only when the child taps | Free, works offline, and no autoplay (CLAUDE.md principle 3) |
 | 2026-11-28 | Consent v1: 86 words, one checkbox ("parent or guardian, and I agree"), extra detail behind "Full details" | Readable in under 30 seconds by a busy parent; version saved so we can ask again if wording changes |
 | 2026-11-28 | Child data is kept until the parent deletes it (no automatic expiry yet) | Simplest promise for the pilot; owner to confirm, and revisit after legal (DPDP) review |
 | 2026-11-28 | "No child before consent" and "one parent cannot see another" are enforced by the database, not only the app | A bug in app code cannot leak or create child data |

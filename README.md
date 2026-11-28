@@ -27,6 +27,7 @@ All on free tiers (budget is zero):
 - [docs/build-plan.md](docs/build-plan.md): build order and acceptance criteria
 - [docs/ai-safety.md](docs/ai-safety.md): rules and test cases for AI answers to children
 - [docs/decisions.md](docs/decisions.md): log of product and technical decisions
+- [docs/content-review.md](docs/content-review.md): how species and Sparks are checked before children see them
 
 ## Run it locally
 
