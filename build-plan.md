@@ -1,0 +1,70 @@
+# Build plan: Phase 1 web MVP
+
+Build one session at a time, in this order. Each session = one feature branch, one pull request,
+tested on the Vercel preview link before merging. Do not start a session until the previous one is merged.
+
+## Session 1: Project setup
+
+**Goal:** an empty app that builds, deploys and passes all checks.
+- Next.js + TypeScript (strict) + Tailwind; ESLint; Vitest; scripts `lint`, `typecheck`, `test`, `build`
+- `.env.example` with variable names only; `.gitignore` covers `.env*`
+- Supabase browser and server clients in `lib/supabase/`
+- `docs/decisions.md` created
+
+**Done when:** a "Hello, Curiosity Lab" page is live on the Vercel preview, and all checks pass.
+
+## Session 2: Parent sign-up, consent and child profile
+
+- Parent signs up with email (Supabase Auth, magic link)
+- Consent screen: plain-language summary of what is stored and why; consent saved with a timestamp
+- Child profile: nickname, age band, avatar, city
+- Tables `parents`, `consents`, `children` with RLS
+
+**Done when:** a parent can sign up, consent and create a child; a second test account cannot see the first
+account's child (proved by a test or SQL check).
+
+## Session 3: Content and the Today screen
+
+- `content/species.json` with about 100 Pune species (id, common name, local names, short facts, risk flag)
+- `content/sparks/` with the first 14 Sparks (title, 60 to 90 second story text, mission, related species)
+- Today screen: today's Spark, audio via the browser's text-to-speech, mission card, "I found it" button
+
+**Done when:** a child sees a new Spark each day and can mark the mission as found.
+
+## Session 4: Ask Anything (AI)
+
+- `/api/ask` server route: validation, EXIF stripping, rate limit, prompt, schema check, safety filter
+- Ask screen: camera, voice (browser speech-to-text) and text input; answer card with read-aloud
+- All test cases in `docs/ai-safety.md` implemented and passing
+
+**Done when:** all AI safety tests pass and answers show correctly on a phone.
+
+## Session 5: Find cards and My Nature Map
+
+- Saving a find (photo optional, species, date) to `finds` with RLS
+- My Map: grid of find cards; species linked by relationships from `species.json` shown as connections
+
+**Done when:** a child's finds appear on their map and related finds are linked.
+
+## Session 6: Parent Evening Card
+
+- Parent page showing today's discoveries, a short answer for the parent and one conversation starter
+- "We talked about it" button and "This answer seemed wrong" flag
+- Optional daily email using a free-tier email service; a shareable link that opens the card
+
+**Done when:** a parent sees today's card in under 2 minutes and both buttons record events.
+
+## Session 7: Analytics, settings and launch checks
+
+- PostHog events (anonymous IDs only): `spark_opened`, `spark_completed`, `mission_found`, `question_asked`,
+  `wonder_answered`, `card_viewed`, `card_talked`, `answer_flagged`, `ai_fallback`
+- Settings: notification time, delete child data (real deletion), sign out
+- Launch checklist: privacy page, error pages, 360 px test on a real Android phone, Lighthouse
+  performance and accessibility scores of 90 or above on Today and Ask
+
+**Done when:** all events fire on the preview link, deletion removes rows and files, and the checklist passes.
+
+## After launch
+
+Track the metrics in `docs/prd.md` (north star, leading, lagging, guardrails) weekly. Any change to AI
+behaviour goes through the tests in `docs/ai-safety.md` first.

@@ -1,0 +1,158 @@
+# PRD: Curiosity Lab, Phase 1 web MVP
+
+| Field | Value |
+| --- | --- |
+| Product | Curiosity Lab (working name) |
+| Owner | Ayantika Pyne (Product) |
+| Status | Draft v1 |
+| Last updated | 2026-11-28 |
+| Related | `docs/brief.md` (problem), `docs/build-plan.md` (build order), `docs/ai-safety.md` (AI rules) |
+
+## 1. Summary
+
+Curiosity Lab is a mobile-first web app that turns a child's everyday observations into fun, structured science
+discovery. Phase 1 covers nature only, for children aged 6 to 11 in Pune, with a 2-minute daily touchpoint for
+their working parents. The goal of Phase 1 is to learn whether the daily habit forms and whether parents engage,
+measured with real families.
+
+## 2. Problem
+
+See `docs/brief.md`. In short: children's questions about the world around them go unanswered because working
+parents lack time and knowledge, and existing tools stop at naming things or feel like schoolwork.
+
+## 3. Goals and non-goals
+
+**Goals (Phase 1)**
+1. Children complete real-world nature missions as a habit (north star: 3+ per active child per week).
+2. Parents stay involved in about 2 minutes a day through the Evening Card.
+3. Every AI answer a child sees is age-appropriate and safe.
+4. Collect enough usage and feedback to judge product-market fit signals.
+
+**Non-goals (Phase 1)**
+- Domains other than nature (body, weather, space, money come later).
+- Children under 6 or over 11, schools and teachers.
+- Payments, leaderboards, social features, native mobile apps.
+- A full knowledge graph (a curated species list is enough for now).
+
+## 4. Users
+
+| User | Description | Main need |
+| --- | --- | --- |
+| Child (primary user) | Aged 6 to 11, uses a parent's phone with light help | Get answers when curious, have fun, go outside |
+| Parent (decision-maker) | Dual-income, urban Pune, 2 to 15 minutes a day | Stay involved without being an expert; trust the app is safe |
+
+**Persona:** Riya, 8, Pune apartment with a balcony garden and a society park; both parents work in IT.
+
+## 5. User stories and acceptance criteria
+
+### Epic A: Onboarding and trust
+
+**A1. As a parent, I want to sign up and understand what data is stored, so that I can trust the app.**
+- Parent signs up with email (magic link).
+- A consent screen explains, in plain language, what is stored and why; consent is saved with a timestamp.
+- No child data can be created before consent is recorded.
+
+**A2. As a parent, I want to create a profile for my child, so that the experience fits their age.**
+- Fields: nickname, age band (6 to 8 or 9 to 11), avatar, city. No full name, birth date or school.
+- A parent can only see and edit their own child's data.
+
+### Epic B: Daily Nature Spark
+
+**B1. As a child, I want a new short nature story each day, so that I have something fun to discover.**
+- The Today screen shows one Spark per day (title, 60 to 90 second story, read aloud by the browser).
+- The Spark ends with one real-world mission ("Find a leaf with holes. Who ate it?").
+
+**B2. As a child, I want to tell the app I found it, so that I feel proud of my discovery.**
+- An "I found it" button lets the child add a photo (of the thing, not people) or a short description.
+- The find is saved and shown as a find card.
+
+### Epic C: Ask Anything
+
+**C1. As a child, I want to ask about something I see using a photo, my voice or typing, so that my question gets answered right away.**
+- Accepts a photo (JPEG or PNG under 4 MB), voice (browser speech-to-text) or text.
+- The answer card shows: name (if confident), 2 to 4 simple sentences, one fun fact, one question back, and a
+  safety note when needed. The answer can be read aloud.
+- If not confident, the app says "I'm not sure" and asks a helpful question instead of guessing.
+- All rules and tests in `docs/ai-safety.md` pass.
+
+**C2. As a parent, I want questions limited per day, so that screen time stays short.**
+- Default limit: 30 questions per child per day, then a friendly "come back tomorrow" message.
+
+### Epic D: My Nature Map
+
+**D1. As a child, I want to see everything I have found, so that I can watch my collection grow.**
+- A grid of find cards, newest first.
+- Finds that are related (for example, bee and hibiscus) are shown as connected, using `content/species.json`.
+
+### Epic E: Parent Evening Card
+
+**E1. As a parent, I want a 2-minute summary of what my child discovered today, so that I can talk about it at dinner.**
+- Shows today's finds and questions, a 2-line answer for the parent, and one conversation starter.
+- Available as a page in the parent space and as an optional daily email.
+
+**E2. As a parent, I want to tell the app we talked about it, or flag a wrong answer, so that the product improves.**
+- "We talked about it" and "This answer seemed wrong" buttons record events.
+- Flagged answers are reviewed by the product owner within 48 hours.
+
+### Epic F: Settings and privacy
+
+**F1. As a parent, I want to delete my child's data, so that I stay in control.**
+- Deletion removes all of the child's rows and files, and cannot be undone.
+
+## 6. Non-functional requirements
+
+| Area | Requirement |
+| --- | --- |
+| Privacy | Only nickname, age band, avatar and city stored for a child; photo location data removed; no face photos; no public sharing |
+| Security | Secrets only in environment variables; Row Level Security on every table; all inputs validated |
+| Safety | Server-side filter on every AI answer, per `docs/ai-safety.md` |
+| Performance | Today and Ask screens load in under 3 seconds on a mid-range Android phone on 4G |
+| Accessibility | Tap targets at least 44 px, readable contrast, works with screen readers; Lighthouse 90+ |
+| Device | Mobile-first at 360 px width; no app install needed |
+| Cost | Free tiers only (Vercel, Supabase, Gemini API, PostHog, a free email service) |
+
+## 7. Success metrics
+
+**North star:** real-world missions completed per week (tracked per active child; target 3+).
+
+| Type | Metric | Pilot target |
+| --- | --- | --- |
+| Leading | Spark completion rate | 70% |
+| Leading | Mission completion rate | 50% |
+| Leading | Questions per active child per week | 3+ |
+| Leading | Evening Card "we talked" rate | 35% |
+| Leading | Day-7 child retention | 45% |
+| Lagging | Day-30 child retention | 25% |
+| Lagging | Self-initiated sessions | 40% |
+| Lagging | Sean Ellis PMF score ("very disappointed") | 40% |
+| Lagging | Parent confidence uplift (1 to 5 scale) | +1 point |
+| Guardrail | In-app time per child per day | Under 15 minutes |
+| Guardrail | Unsafe or wrong AI answers flagged | Each reviewed; trend to zero |
+
+Not success metrics: sign-ups, page views, species count, time in app, badges.
+
+## 8. Analytics events
+
+`spark_opened`, `spark_completed`, `mission_found`, `question_asked`, `wonder_answered`, `card_viewed`,
+`card_talked`, `answer_flagged`, `ai_fallback`. Anonymous IDs only; never send child content.
+
+## 9. Release plan
+
+| Phase | What | Gate to move on |
+| --- | --- | --- |
+| 0 | 2-week WhatsApp pilot, no code, 10 to 15 families | 50% of children complete missions on 4+ days a week; 50% of parents use the card twice a week |
+| 1 | Web MVP built in 7 sessions (`docs/build-plan.md`) | All acceptance criteria met; definition of done in `CLAUDE.md` passes |
+| 2 | 50 to 100 families, PMF survey, parent interviews | Day-30 retention 25%+ and PMF score 40%+ |
+
+## 10. Risks and open questions
+
+| Risk | Mitigation |
+| --- | --- |
+| Parents ignore the Evening Card | Tested in Phase 0 before building; keep it under 2 minutes |
+| More screen time instead of less | Every Spark ends offline; question limit; time guardrail |
+| Wrong or unsafe AI answer | Curated species list, server-side filter, parent flag, 48-hour review |
+| Children's data | Parent consent, minimal data, real deletion; check India's DPDP rules for children |
+| Free-tier limits | Rate limits per child; monitor usage weekly |
+
+**Open questions:** Which age band retains better (6 to 8 or 9 to 11)? English only, or add Hindi and Marathi
+audio? Will parents pay once the habit exists, and how much?
