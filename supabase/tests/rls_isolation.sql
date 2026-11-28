@@ -1,0 +1,159 @@
+-- Isolation check for parents, consents and children (CLAUDE.md section 5).
+--
+-- Proves that one parent cannot read, change or delete another parent's data,
+-- and that no child profile can be created before consent.
+--
+-- How to run on Supabase: Dashboard > SQL Editor > paste this file > Run.
+-- It works inside one transaction and ROLLS BACK at the end, so it leaves no data behind.
+-- Success: the last message reads "ALL RLS ISOLATION CHECKS PASSED".
+-- Failure: it stops with an error starting "FAIL:".
+-- Locally: npm run test:db
+
+begin;
+
+-- Two pretend parents (test-only addresses, rolled back at the end).
+insert into auth.users (id, email) values
+  ('00000000-0000-4000-a000-00000000000a', 'parent-a@example.test'),
+  ('00000000-0000-4000-a000-00000000000b', 'parent-b@example.test');
+
+do $$
+begin
+  if (select count(*) from public.parents
+      where id in ('00000000-0000-4000-a000-00000000000a', '00000000-0000-4000-a000-00000000000b')) <> 2 then
+    raise exception 'FAIL: sign-up did not create parent rows';
+  end if;
+end $$;
+
+-- ===================== Act as parent A =====================
+do $$ begin perform set_config('request.jwt.claims', '{"sub":"00000000-0000-4000-a000-00000000000a","role":"authenticated"}', true); end $$;
+set local role authenticated;
+
+-- 1. No child before consent.
+do $$
+begin
+  insert into public.children (parent_id, nickname, age_band, avatar)
+  values ('00000000-0000-4000-a000-00000000000a', 'Riya', '6-8', 'butterfly');
+  raise exception 'FAIL: child was created before consent';
+exception when insufficient_privilege then
+  raise notice 'ok 1: child blocked before consent';
+end $$;
+
+-- 2. Consent, then a child can be created.
+insert into public.consents (parent_id, consent_version, is_guardian)
+values ('00000000-0000-4000-a000-00000000000a', 'v1', true);
+insert into public.children (parent_id, nickname, age_band, avatar)
+values ('00000000-0000-4000-a000-00000000000a', 'Riya', '6-8', 'butterfly');
+
+do $$
+begin
+  if (select count(*) from public.children) <> 1 then
+    raise exception 'FAIL: parent A cannot see their own child';
+  end if;
+  raise notice 'ok 2: parent A sees their own child after consent';
+end $$;
+
+-- 3. Consent time cannot be faked by the app.
+do $$
+begin
+  insert into public.consents (parent_id, consent_version, is_guardian, agreed_at)
+  values ('00000000-0000-4000-a000-00000000000a', 'v1', true, '2000-01-01');
+  raise exception 'FAIL: consent time could be set by the app';
+exception when insufficient_privilege then
+  raise notice 'ok 3: consent time is always the server clock';
+end $$;
+
+-- 4. Consent records cannot be edited.
+do $$
+begin
+  update public.consents set consent_version = 'v9';
+  raise exception 'FAIL: consent record could be edited';
+exception when insufficient_privilege then
+  raise notice 'ok 4: consent records cannot be edited';
+end $$;
+
+-- 5. Data that looks like a phone number is rejected.
+do $$
+begin
+  insert into public.children (parent_id, nickname, age_band, avatar)
+  values ('00000000-0000-4000-a000-00000000000a', '9876543210', '6-8', 'bee');
+  raise exception 'FAIL: a phone-number nickname was accepted';
+exception when check_violation then
+  raise notice 'ok 5: phone-number nickname rejected';
+end $$;
+
+reset role;
+
+-- ===================== Act as parent B =====================
+do $$ begin perform set_config('request.jwt.claims', '{"sub":"00000000-0000-4000-a000-00000000000b","role":"authenticated"}', true); end $$;
+set local role authenticated;
+
+-- 6. B cannot read anything of A's.
+do $$
+begin
+  if (select count(*) from public.children) <> 0 then
+    raise exception 'FAIL: parent B can read parent A''s child';
+  end if;
+  if (select count(*) from public.consents) <> 0 then
+    raise exception 'FAIL: parent B can read parent A''s consent';
+  end if;
+  if (select count(*) from public.parents where id <> '00000000-0000-4000-a000-00000000000b') <> 0 then
+    raise exception 'FAIL: parent B can read other parent rows';
+  end if;
+  raise notice 'ok 6: parent B cannot read parent A''s parent, consent or child rows';
+end $$;
+
+-- 7. B cannot change or delete A's child (rows are invisible, so 0 rows change).
+update public.children set nickname = 'Hacked' where parent_id = '00000000-0000-4000-a000-00000000000a';
+delete from public.children where parent_id = '00000000-0000-4000-a000-00000000000a';
+
+-- 8. B cannot create a child or consent under A's account.
+do $$
+begin
+  insert into public.consents (parent_id, consent_version, is_guardian)
+  values ('00000000-0000-4000-a000-00000000000a', 'v1', true);
+  raise exception 'FAIL: parent B recorded consent for parent A';
+exception when insufficient_privilege then
+  raise notice 'ok 8a: parent B cannot record consent for parent A';
+end $$;
+
+insert into public.consents (parent_id, consent_version, is_guardian)
+values ('00000000-0000-4000-a000-00000000000b', 'v1', true);
+
+do $$
+begin
+  insert into public.children (parent_id, nickname, age_band, avatar)
+  values ('00000000-0000-4000-a000-00000000000a', 'Intruder', '9-11', 'bee');
+  raise exception 'FAIL: parent B added a child to parent A';
+exception when insufficient_privilege then
+  raise notice 'ok 8b: parent B cannot add a child to parent A';
+end $$;
+
+reset role;
+
+-- 9. Signed-out visitors (anon) can read nothing.
+do $$ begin perform set_config('request.jwt.claims', '{"role":"anon"}', true); end $$;
+set local role anon;
+do $$
+begin
+  perform 1 from public.children;
+  raise exception 'FAIL: signed-out visitors can query children';
+exception when insufficient_privilege then
+  raise notice 'ok 9: signed-out visitors cannot query children';
+end $$;
+reset role;
+
+-- Back as admin: confirm step 7 changed nothing.
+do $$
+begin
+  if not exists (select 1 from public.children
+                 where parent_id = '00000000-0000-4000-a000-00000000000a' and nickname = 'Riya') then
+    raise exception 'FAIL: parent B changed or deleted parent A''s child';
+  end if;
+  raise notice 'ok 7: parent B could not change or delete parent A''s child';
+  raise notice 'ALL RLS ISOLATION CHECKS PASSED';
+end $$;
+
+rollback;
+
+-- Shown in the SQL Editor only if every check above passed.
+select 'ALL RLS ISOLATION CHECKS PASSED' as result;
