@@ -1,4 +1,4 @@
--- Isolation check for parents, consents and children (CLAUDE.md section 5).
+-- Isolation check for parents, consents, children and mission_completions (CLAUDE.md section 5).
 --
 -- Proves that one parent cannot read, change or delete another parent's data,
 -- and that no child profile can be created before consent.
@@ -52,6 +52,28 @@ begin
   raise notice 'ok 2: parent A sees their own child after consent';
 end $$;
 
+-- 2b. Parent A records a found mission for their own child.
+insert into public.mission_completions (child_id, spark_id)
+select id, 'leaf-detectives' from public.children where nickname = 'Riya';
+
+do $$
+begin
+  if (select count(*) from public.mission_completions) <> 1 then
+    raise exception 'FAIL: parent A cannot record or see their own child''s mission';
+  end if;
+  raise notice 'ok 2b: parent A records and sees their child''s found mission';
+end $$;
+
+-- 2c. The completion date cannot be set by the app.
+do $$
+begin
+  insert into public.mission_completions (child_id, spark_id, completed_on)
+  select id, 'sparrow-chatter', date '2000-01-01' from public.children where nickname = 'Riya';
+  raise exception 'FAIL: completion date could be set by the app';
+exception when insufficient_privilege then
+  raise notice 'ok 2c: completion date is always the server clock';
+end $$;
+
 -- 3. Consent time cannot be faked by the app.
 do $$
 begin
@@ -83,6 +105,10 @@ end $$;
 
 reset role;
 
+-- Remember parent A's child id for the next checks (admin only).
+do $$ begin perform set_config('test.child_a',
+  (select id::text from public.children where nickname = 'Riya'), true); end $$;
+
 -- ===================== Act as parent B =====================
 do $$ begin perform set_config('request.jwt.claims', '{"sub":"00000000-0000-4000-a000-00000000000b","role":"authenticated"}', true); end $$;
 set local role authenticated;
@@ -100,6 +126,22 @@ begin
     raise exception 'FAIL: parent B can read other parent rows';
   end if;
   raise notice 'ok 6: parent B cannot read parent A''s parent, consent or child rows';
+end $$;
+
+-- 6b. B cannot see or add found missions for A's child.
+do $$
+begin
+  if (select count(*) from public.mission_completions) <> 0 then
+    raise exception 'FAIL: parent B can read parent A''s found missions';
+  end if;
+  begin
+    insert into public.mission_completions (child_id, spark_id)
+    values (current_setting('test.child_a')::uuid, 'ant-highways');
+    raise exception 'FAIL: parent B added a found mission to parent A''s child';
+  exception when insufficient_privilege then
+    null;
+  end;
+  raise notice 'ok 6b: parent B cannot read or add parent A''s found missions';
 end $$;
 
 -- 7. B cannot change or delete A's child (rows are invisible, so 0 rows change).
