@@ -1,0 +1,27 @@
+{
+  "id": "spider-web-wonders",
+  "day": 9,
+  "title": "Spider Web Wonders",
+  "emoji": "🕸️",
+  "story": [
+    "On a cool morning, look between plants or in a corner of a gate. You might see a round web shining with tiny drops of dew.",
+    "A spider made it! Round webs like this are made by orb-weaver spiders.",
+    "How does a spider make a web? It makes silk inside its body. First, it builds lines like the spokes of a wheel. Then it walks round and round, adding a sticky spiral.",
+    "Spider silk is very strong for its size. Insects fly into the web and get stuck. Then the spider comes for its dinner.",
+    "Many orb-weavers make a brand new web every day. That is a lot of work!",
+    "Spiders help us by catching mosquitoes and flies. But spiders can bite, so we look at webs without poking them.",
+    "A web is like a spider's fishing net, waiting in the air."
+  ],
+  "mission": "Find a spider web. From a safe distance, count how many spokes it has.",
+  "wonder_question": "If you could make silk, what would you build?",
+  "related_species": [
+    "garden-spider",
+    "mosquito",
+    "housefly"
+  ],
+  "review": {
+    "status": "draft",
+    "source": "AI draft. Needs checking by a person.",
+    "reviewed_by": null
+  }
+}

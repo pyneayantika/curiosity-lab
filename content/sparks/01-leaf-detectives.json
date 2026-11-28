@@ -1,0 +1,28 @@
+{
+  "id": "leaf-detectives",
+  "day": 1,
+  "title": "The Leaf Detectives",
+  "emoji": "🍃",
+  "story": [
+    "Pip the nature guide has a mystery for you today.",
+    "Yesterday, a curry leaf plant on a Pune balcony looked fresh and green. This morning, some of its leaves had little round holes. Some leaves had bites taken out of the edges, like a tiny moon.",
+    "Who did it?",
+    "Pip looked closely, without touching. Hidden under one leaf was a small green caterpillar. It was munching, munching, munching. Caterpillars eat leaves all day long so they can grow big. When they are big enough, they turn into butterflies or moths.",
+    "Some caterpillars are smooth and green. Some are covered in hairs. The hairy ones can make your skin itchy, so we only look with our eyes.",
+    "Holes in leaves are clues. Clues help detectives solve mysteries. A real detective looks carefully, thinks, and asks questions.",
+    "Today, you are the detective."
+  ],
+  "mission": "Find a leaf with holes in it. Look for clues. Who do you think ate it?",
+  "wonder_question": "If you were a caterpillar, which leaf would you eat first?",
+  "related_species": [
+    "leaf-eating-caterpillar",
+    "hairy-caterpillar",
+    "curry-leaf",
+    "common-mormon"
+  ],
+  "review": {
+    "status": "draft",
+    "source": "AI draft. Needs checking by a person.",
+    "reviewed_by": null
+  }
+}

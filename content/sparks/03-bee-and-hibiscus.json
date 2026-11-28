@@ -1,0 +1,26 @@
+{
+  "id": "bee-and-hibiscus",
+  "day": 3,
+  "title": "The Busy Bee and the Hibiscus",
+  "emoji": "🌺",
+  "story": [
+    "Bzzzz. A honey bee lands on a big red hibiscus flower.",
+    "What is it doing there? It is drinking sweet nectar from deep inside the flower. Nectar is like juice for bees. Bees use it to make honey.",
+    "But something else is happening too. As the bee wiggles inside the flower, yellow dust sticks to its fuzzy body. This dust is called pollen. When the bee flies to the next flower, some pollen falls off. That helps the plant make seeds.",
+    "So the bee helps the flower, and the flower helps the bee. They are a team!",
+    "Bees have a clever way of sharing news. When a bee finds good flowers, it flies home and does a wiggly dance. The dance tells other bees where to go.",
+    "Bees can sting if they feel scared, so we watch them from far away."
+  ],
+  "mission": "Find a flower. Stand a big step away and watch it for two minutes. How many visitors come?",
+  "wonder_question": "What would happen to flowers if there were no bees?",
+  "related_species": [
+    "indian-honey-bee",
+    "hibiscus",
+    "purple-sunbird"
+  ],
+  "review": {
+    "status": "draft",
+    "source": "AI draft. Needs checking by a person.",
+    "reviewed_by": null
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "id": "tree-apartment",
+  "day": 10,
+  "title": "The Tree Apartment",
+  "emoji": "🌳",
+  "story": [
+    "Stand under a big tree and look up. What do you see?",
+    "A big tree is like a tall apartment building. Many neighbours live there!",
+    "High in the branches, birds build nests. Crows, bulbuls and mynas might rest there. Squirrels run along the branches like it is their road. Ants march up and down the trunk. Tiny caterpillars munch on the leaves.",
+    "On the bark, you might find lichen, which looks like pale paint. In the cracks, small insects hide from the sun.",
+    "Under the tree, in the cool shade, fallen leaves slowly turn back into soil. Earthworms help with that.",
+    "Neem, peepal and banyan trees are some of the best homes in Pune. Even at night, the tree is busy. Owls, bats and crickets have their turn.",
+    "One tree can be home to hundreds of living things."
+  ],
+  "mission": "With a grown-up, stand under a big tree. Look up for two minutes. How many living things can you spot?",
+  "wonder_question": "Who do you think lives at the very top of a tree?",
+  "related_species": [
+    "neem",
+    "peepal",
+    "banyan",
+    "red-vented-bulbul"
+  ],
+  "review": {
+    "status": "draft",
+    "source": "AI draft. Needs checking by a person.",
+    "reviewed_by": null
+  }
+}

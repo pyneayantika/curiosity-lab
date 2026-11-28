@@ -1,0 +1,27 @@
+{
+  "id": "night-sounds",
+  "day": 14,
+  "title": "Night Sounds",
+  "emoji": "🌙",
+  "story": [
+    "When the sun goes down in Pune, a whole new world wakes up.",
+    "Listen. Can you hear a soft 'cree-cree-cree'? That might be a cricket. Male crickets sing by rubbing their wings together. They sing more on warm nights.",
+    "Can you hear a screechy chatter from a tree? That might be a spotted owlet. Owlets are small owls with big yellow eyes. They come out at dusk to hunt insects.",
+    "After rain, you might hear frogs and toads calling. Toads have bumpy skin that makes a liquid that can hurt your eyes, so we only listen to them.",
+    "Some animals sleep in the day and wake up at night. We call them nocturnal animals. Bats, owls and many moths are nocturnal.",
+    "The night is not quiet at all. It is full of music, if you listen carefully."
+  ],
+  "mission": "After dark, sit quietly with a grown-up for two minutes. How many different sounds can you hear?",
+  "wonder_question": "Why do you think some animals like to come out at night?",
+  "related_species": [
+    "field-cricket",
+    "spotted-owlet",
+    "common-indian-toad",
+    "fruit-bat"
+  ],
+  "review": {
+    "status": "draft",
+    "source": "AI draft. Needs checking by a person.",
+    "reviewed_by": null
+  }
+}

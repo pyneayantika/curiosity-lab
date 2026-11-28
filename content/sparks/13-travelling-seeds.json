@@ -1,0 +1,27 @@
+{
+  "id": "travelling-seeds",
+  "day": 13,
+  "title": "Seeds That Travel",
+  "emoji": "🌱",
+  "story": [
+    "Plants cannot walk. So how do their seeds travel to new places?",
+    "Plants have clever tricks!",
+    "Some seeds have fluffy tops, like tiny parachutes. The coat buttons plant, a small wild daisy, has seeds like this. When the wind blows, its seeds float away to land somewhere new.",
+    "Some seeds grow inside long pods. The gulmohar tree has big, flat, brown pods. They hang on the tree for a long time.",
+    "Some seeds hide inside tasty fruit. Birds and bats eat the fruit, fly away, and drop the seeds far from the tree. That is how many new trees begin.",
+    "Some seeds even have tiny hooks. They stick to animal fur or your socks and get a free ride!",
+    "Every big tree around you started as a small seed that travelled. Seeds are tiny, but they are great explorers."
+  ],
+  "mission": "Look for a seed or a seed pod on the ground. How do you think it travels: wind, animals, or water?",
+  "wonder_question": "If you were a seed, how would you like to travel?",
+  "related_species": [
+    "tridax-daisy",
+    "gulmohar",
+    "fruit-bat"
+  ],
+  "review": {
+    "status": "draft",
+    "source": "AI draft. Needs checking by a person.",
+    "reviewed_by": null
+  }
+}
