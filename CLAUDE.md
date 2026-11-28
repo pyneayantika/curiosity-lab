@@ -57,7 +57,7 @@ content/
   species.json       curated Pune species list (source of truth for names and safety flags)
   sparks/            one file per daily Spark
 supabase/migrations/ SQL for tables and RLS policies
-docs/                prd.md, build-plan.md, ai-safety.md, decisions.md
+docs/                brief.md, prd.md, build-plan.md, ai-safety.md, decisions.md
 tests/               unit tests (safety filter, schemas) and e2e smoke tests
 ```
 
