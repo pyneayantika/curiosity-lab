@@ -37,3 +37,7 @@ Needs Node.js 20.9 or newer.
 3. `npm run dev`, then open http://localhost:3000
 
 Checks (all must pass before merging): `npm run lint`, `npm run typecheck`, `npm test`, `npm run build`.
+
+Database privacy check: `npm run test:db` runs the migrations and `supabase/tests/rls_isolation.sql`
+on a throwaway local Postgres (needs Postgres 15+ installed). The same SQL file can be pasted into the
+Supabase SQL Editor; it rolls back and leaves no data.
