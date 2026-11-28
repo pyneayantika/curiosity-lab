@@ -27,3 +27,13 @@ All on free tiers (budget is zero):
 - [docs/build-plan.md](docs/build-plan.md): build order and acceptance criteria
 - [docs/ai-safety.md](docs/ai-safety.md): rules and test cases for AI answers to children
 - [docs/decisions.md](docs/decisions.md): log of product and technical decisions
+
+## Run it locally
+
+Needs Node.js 20.9 or newer.
+
+1. `npm install`
+2. Copy `.env.example` to `.env.local` and fill in the values (never commit `.env.local`).
+3. `npm run dev`, then open http://localhost:3000
+
+Checks (all must pass before merging): `npm run lint`, `npm run typecheck`, `npm test`, `npm run build`.
