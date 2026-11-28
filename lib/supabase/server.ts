@@ -7,8 +7,9 @@ import { getPublicEnv } from "@/lib/env";
  * Acts as the signed-in user (anon key + session cookie), so Row Level Security applies.
  */
 export async function createClient() {
-  const env = getPublicEnv();
+  // Read cookies first: this marks every page using it as per-visitor (never pre-rendered).
   const cookieStore = await cookies();
+  const env = getPublicEnv();
 
   return createServerClient(env.NEXT_PUBLIC_SUPABASE_URL, env.NEXT_PUBLIC_SUPABASE_ANON_KEY, {
     cookies: {
