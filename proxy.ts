@@ -34,7 +34,9 @@ export async function proxy(request: NextRequest) {
   const { data } = await supabase.auth.getUser();
 
   // Signed-out visitors go straight to sign-in. Pages check again on the server.
-  if (!data.user && !request.nextUrl.pathname.startsWith("/sign-in")) {
+  // API routes answer with their own friendly JSON error instead of a redirect.
+  const isApi = request.nextUrl.pathname.startsWith("/api/");
+  if (!data.user && !isApi && !request.nextUrl.pathname.startsWith("/sign-in")) {
     const redirect = NextResponse.redirect(new URL("/sign-in", request.url));
     for (const cookie of response.cookies.getAll()) {
       redirect.cookies.set(cookie);
@@ -45,5 +47,5 @@ export async function proxy(request: NextRequest) {
 }
 
 export const config = {
-  matcher: ["/parent/:path*", "/consent", "/child/:path*", "/sign-in", "/today", "/badges"],
+  matcher: ["/parent/:path*", "/consent", "/child/:path*", "/sign-in", "/today", "/badges", "/ask", "/api/ask"],
 };

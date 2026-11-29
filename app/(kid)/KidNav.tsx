@@ -1,27 +1,40 @@
 import Link from "next/link";
 
+type Page = "today" | "ask" | "badges";
+
 type KidNavProps = {
-  current: "today" | "badges";
+  current: Page;
 };
 
-const LINK =
-  "inline-flex min-h-11 flex-1 items-center justify-center rounded-lg px-2 text-base font-semibold focus-visible:outline-4 focus-visible:outline-green-900";
+const TABS: { page: Page | "grown-ups"; href: string; icon: string; label: string }[] = [
+  { page: "today", href: "/today", icon: "🧭", label: "Today" },
+  { page: "ask", href: "/ask", icon: "💬", label: "Ask" },
+  { page: "badges", href: "/badges", icon: "🏅", label: "Badges" },
+  { page: "grown-ups", href: "/parent", icon: "👪", label: "Grown-ups" },
+];
 
-/** Small menu for the kid space. The grown-ups link goes back to the parent page. */
+/** Tab bar for the kid space: icon above a short label, so it fits a 360 px phone. */
 export function KidNav({ current }: KidNavProps) {
-  const style = (page: KidNavProps["current"]) =>
-    page === current ? `${LINK} bg-green-800 text-white` : `${LINK} bg-green-50 text-green-900`;
   return (
-    <nav aria-label="Explorer menu" className="flex gap-2">
-      <Link href="/today" className={style("today")} aria-current={current === "today" ? "page" : undefined}>
-        🧭 Today
-      </Link>
-      <Link href="/badges" className={style("badges")} aria-current={current === "badges" ? "page" : undefined}>
-        🏅 Badges
-      </Link>
-      <Link href="/parent" className={`${LINK} text-slate-700 underline`}>
-        Grown-ups
-      </Link>
+    <nav aria-label="Explorer menu" className="grid grid-cols-4 gap-1.5">
+      {TABS.map((tab) => {
+        const active = tab.page === current;
+        return (
+          <Link
+            key={tab.href}
+            href={tab.href}
+            aria-current={active ? "page" : undefined}
+            className={`flex min-h-14 flex-col items-center justify-center rounded-lg px-1 text-sm font-semibold leading-tight focus-visible:outline-4 focus-visible:outline-green-900 ${
+              active ? "bg-green-800 text-white" : "bg-green-50 text-green-900"
+            }`}
+          >
+            <span aria-hidden="true" className="text-xl">
+              {tab.icon}
+            </span>
+            {tab.label}
+          </Link>
+        );
+      })}
     </nav>
   );
 }
