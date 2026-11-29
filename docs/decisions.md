@@ -4,6 +4,13 @@ One line per product or technical decision: date, decision, reason. Newest first
 
 | Date | Decision | Reason |
 | --- | --- | --- |
+| 2026-11-29 | AI is called through a small built-in OpenAI-compatible client reading `AI_BASE_URL`, `AI_MODEL`, `AI_API_KEY` | Switch provider without code changes; no new package |
+| 2026-11-29 | Photo metadata (EXIF, GPS, XMP, text chunks) removed on the server by our own tested code; the phone also shrinks photos to 1024 px JPEG | Child location never leaves the server; fast on 4G; no new package |
+| 2026-11-29 | Personal and health questions are redirected to a grown-up before any AI call; personal questions are not stored | Safer and saves AI quota; no personal data reaches the AI or the journal |
+| 2026-11-29 | Names shown always come from species.json; an "identified" answer naming a species not in our list becomes the fallback | Never invent species names (CLAUDE.md section 10) |
+| 2026-11-29 | Safety line is added when the species is risky, the AI gave any safety note, or the child's question is about berries, mushrooms, snakes, stings, bites, poison or eating; snakes also get "Move away slowly and tell a grown-up." | Enforced by the server, not just the prompt |
+| 2026-11-29 | Question journal (`questions` table) stores text and the checked answer, never photos; 30 per child per Pune day enforced by app and database | Evening Card needs it; protects the free AI quota even if the app has a bug |
+| 2026-11-29 | AI provider terms (free-tier data use, under-18 services) to be confirmed by the owner before a real key is added | docs/ai-safety.md section 7; children's data |
 | 2026-11-29 | Pip is an original leaf-green bird with a sprout, drawn in code; animations are CSS-only and turn off when the phone asks for reduced motion | Playful on low-end phones and slow 4G, accessible, no new packages |
 | 2026-11-29 | 10 explorer badges defined in `content/badges.json`, worked out from saved missions (no new table) | Owner can edit badges without code; no extra child data stored; a badge can never be lost |
 | 2026-11-29 | Weekly view shows days explored Monday to Sunday (Pune time) with kind words only; missed days are never mentioned | Gentle habit nudge without streak pressure (CLAUDE.md principle 2) |

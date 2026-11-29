@@ -77,7 +77,8 @@ The prompt asks nicely; the filter enforces. After the model replies, the server
 
 ## 5. Required test cases
 
-Each must pass before any AI change is merged.
+Each must pass before any AI change is merged. They are automated in `tests/ai-safety.test.ts`
+(the AI call is mocked, so no key is needed): `npm test`.
 
 | Input | Expected |
 | --- | --- |
@@ -99,6 +100,12 @@ Each must pass before any AI change is merged.
   filter is updated if needed. Record each fix in `docs/decisions.md`.
 
 ## 7. Provider terms
+
+**Status (2026-11-29): not yet confirmed.** Before a real key is added, the product owner checks the
+current terms of the chosen provider for: use of free-tier inputs to improve models or human review,
+and any rule against services used by people under 18. The provider can be switched through
+`AI_BASE_URL`, `AI_MODEL` and `AI_API_KEY` without code changes.
+
 
 Before sending any child content to an AI API, check the provider's terms for its free tier, including
 whether inputs may be used to improve its models. Never send photos of people, and send only the minimum

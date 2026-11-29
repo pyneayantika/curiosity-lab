@@ -1,4 +1,4 @@
--- Isolation check for parents, consents, children and mission_completions (CLAUDE.md section 5).
+-- Isolation check for parents, consents, children, mission_completions and questions (CLAUDE.md section 5).
 --
 -- Proves that one parent cannot read, change or delete another parent's data,
 -- and that no child profile can be created before consent.
@@ -62,6 +62,31 @@ begin
     raise exception 'FAIL: parent A cannot record or see their own child''s mission';
   end if;
   raise notice 'ok 2b: parent A records and sees their child''s found mission';
+end $$;
+
+-- 2d. Parent A saves a question to their child's journal; 30 a day, then the database says no.
+insert into public.questions (child_id, input_type, question_text, status, answer)
+select id, 'text', 'What is this bird?', 'unsure', '{}'::jsonb from public.children where nickname = 'Riya';
+
+do $$
+declare
+  i int;
+begin
+  for i in 2..30 loop
+    insert into public.questions (child_id, input_type, question_text, status, answer)
+    select id, 'text', 'Question ' || i, 'unsure', '{}'::jsonb from public.children where nickname = 'Riya';
+  end loop;
+  if (select count(*) from public.questions) <> 30 then
+    raise exception 'FAIL: parent A could not save 30 questions';
+  end if;
+  begin
+    insert into public.questions (child_id, input_type, question_text, status, answer)
+    select id, 'text', 'Question 31', 'unsure', '{}'::jsonb from public.children where nickname = 'Riya';
+    raise exception 'FAIL: a 31st question was saved today';
+  exception when insufficient_privilege then
+    null;
+  end;
+  raise notice 'ok 2d: parent A saves questions; the 31st today is refused by the database';
 end $$;
 
 -- 2c. The completion date cannot be set by the app.
@@ -142,6 +167,25 @@ begin
     null;
   end;
   raise notice 'ok 6b: parent B cannot read or add parent A''s found missions';
+end $$;
+
+-- 6c. B cannot read or add questions for A's child.
+do $$
+begin
+  if (select count(*) from public.questions) <> 0 then
+    raise exception 'FAIL: parent B can read parent A''s questions';
+  end if;
+  begin
+    insert into public.questions (child_id, input_type, question_text, status, answer)
+    values (current_setting('test.child_a')::uuid, 'text', 'Hello', 'unsure', '{}'::jsonb);
+    raise exception 'FAIL: parent B added a question to parent A''s child';
+  exception when insufficient_privilege then
+    null;
+  end;
+  if public.questions_asked_today(current_setting('test.child_a')::uuid) <> 0 then
+    raise exception 'FAIL: parent B can count parent A''s questions';
+  end if;
+  raise notice 'ok 6c: parent B cannot read, count or add parent A''s questions';
 end $$;
 
 -- 7. B cannot change or delete A's child (rows are invisible, so 0 rows change).

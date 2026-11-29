@@ -10,7 +10,7 @@ import { listCompletions } from "@/lib/kid/completions";
 import { thisWeek } from "@/lib/play/badges";
 import { KidNav } from "../KidNav";
 import { MissionCard } from "./MissionCard";
-import { ReadAloudButton } from "./ReadAloudButton";
+import { ReadAloudButton } from "@/components/ReadAloudButton";
 import { WeekView } from "./WeekView";
 
 export default async function TodayPage() {
