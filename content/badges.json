@@ -1,0 +1,12 @@
+[
+  { "id": "first-find", "emoji": "🌱", "name": "First Find", "hint": "Do any mission.", "rule": { "type": "any_mission" } },
+  { "id": "leaf-detective", "emoji": "🔍", "name": "Leaf Detective", "hint": "Do the Leaf Detectives or Leaf Shapes mission.", "rule": { "type": "sparks", "spark_ids": ["leaf-detectives", "leaf-shapes"], "count": 1 } },
+  { "id": "bird-listener", "emoji": "🐦", "name": "Bird Listener", "hint": "Do 2 bird missions: Sparrow Chatter, Myna's Voices or Clever Crow.", "rule": { "type": "sparks", "spark_ids": ["sparrow-chatter", "myna-voices", "clever-crow"], "count": 2 } },
+  { "id": "minibeast-spotter", "emoji": "🐜", "name": "Minibeast Spotter", "hint": "Do 2 minibeast missions: Ant Highways, Snail Trails or Spider Web Wonders.", "rule": { "type": "sparks", "spark_ids": ["ant-highways", "snail-trails", "spider-web-wonders"], "count": 2 } },
+  { "id": "pollinator-pal", "emoji": "🦋", "name": "Pollinator Pal", "hint": "Do the Busy Bee or Butterfly Sunbath mission.", "rule": { "type": "sparks", "spark_ids": ["bee-and-hibiscus", "butterfly-sunbath"], "count": 1 } },
+  { "id": "tree-friend", "emoji": "🌳", "name": "Tree Friend", "hint": "Do the Tree Apartment or Seeds That Travel mission.", "rule": { "type": "sparks", "spark_ids": ["tree-apartment", "travelling-seeds"], "count": 1 } },
+  { "id": "night-explorer", "emoji": "🌙", "name": "Night Explorer", "hint": "Do the Night Sounds mission with a grown-up.", "rule": { "type": "sparks", "spark_ids": ["night-sounds"], "count": 1 } },
+  { "id": "three-day-explorer", "emoji": "🗓️", "name": "Three-Day Explorer", "hint": "Explore on 3 different days in the same week.", "rule": { "type": "days_in_week", "count": 3 } },
+  { "id": "seven-discoveries", "emoji": "🌟", "name": "Seven Discoveries", "hint": "Do 7 different missions.", "rule": { "type": "distinct_missions", "count": 7 } },
+  { "id": "nature-champion", "emoji": "🏅", "name": "Nature Champion", "hint": "Do all 14 missions.", "rule": { "type": "distinct_missions", "count": 14 } }
+]
