@@ -99,6 +99,16 @@ parents lack time and knowledge, and existing tools stop at naming things or fee
 **F1. As a parent, I want to delete my child's data, so that I stay in control.**
 - Deletion removes all of the child's rows and files, and cannot be undone.
 
+### Epic G: Play (gamified, real-world rewards)
+
+**G1. As a child, I want my exploring to feel like a game, so that I want to go outside again tomorrow.**
+- Pip, a friendly guide character, greets the child and celebrates finds.
+- Explorer badges are earned only by completing real-world missions (for example "Leaf Detective",
+  "Bird Listener"). Badges not yet earned show a hint, never a lock or a penalty.
+- A gentle weekly view shows days explored this week. Missing a day never removes anything.
+- No points, scores, leaderboards, comparisons, timers or "wrong answer" screens (CLAUDE.md principle 2).
+- Animation is light, CSS-only, and switched off for children whose phone asks for reduced motion.
+
 ## 6. Non-functional requirements
 
 | Area | Requirement |
@@ -129,7 +139,7 @@ parents lack time and knowledge, and existing tools stop at naming things or fee
 | Guardrail | In-app time per child per day | Under 15 minutes |
 | Guardrail | Unsafe or wrong AI answers flagged | Each reviewed; trend to zero |
 
-Not success metrics: sign-ups, page views, species count, time in app, badges.
+Not success metrics: sign-ups, page views, species count, time in app, badges earned (badges are a play feature, not a goal).
 
 ## 8. Analytics events
 
@@ -143,6 +153,19 @@ Not success metrics: sign-ups, page views, species count, time in app, badges.
 | 0 | 2-week WhatsApp pilot, no code, 10 to 15 families | 50% of children complete missions on 4+ days a week; 50% of parents use the card twice a week |
 | 1 | Web MVP built in 7 sessions (`docs/build-plan.md`) | All acceptance criteria met; definition of done in `CLAUDE.md` passes |
 | 2 | 50 to 100 families, PMF survey, parent interviews | Day-30 retention 25%+ and PMF score 40%+ |
+
+### Phase 2 product roadmap (after the pilot)
+
+Ideas captured from the product owner; to be prioritised with pilot data.
+
+| Theme | Ideas |
+| --- | --- |
+| Local languages | Marathi and Hindi screens, stories and read-aloud; local-language voice questions |
+| Voice and animation | Voice-enabled, animated Pip (lip-synced talking guide); motion-graphic Spark stories |
+| Knowledge base | Re-check every fact against published field guides (book and page per fact, own words, permission for any images) |
+| Play | "Who am I?" clue game, seasonal quests (monsoon, winter birds), nature collection cards |
+| Curiosity | "Ask Pip" on every Spark and card; a private "My Wonders" journal of the child's own questions |
+| Domains | Body, weather, space, money |
 
 ## 10. Risks and open questions
 

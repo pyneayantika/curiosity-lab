@@ -18,8 +18,8 @@
     "red-weaver-ant"
   ],
   "review": {
-    "status": "draft",
-    "source": "AI draft. Needs checking by a person.",
-    "reviewed_by": null
+    "status": "reviewed",
+    "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
+    "reviewed_by": "Product owner"
   }
 }

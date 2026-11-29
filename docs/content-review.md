@@ -34,4 +34,11 @@ then checks:
 When it is correct, change `"status": "draft"` to `"status": "reviewed"` and fill in `"reviewed_by"`.
 A Spark should be marked reviewed only after the species it links to are reviewed.
 
+## Review rounds
+
+| Round | Date | What was checked | Result |
+| --- | --- | --- | --- |
+| 1 | 2026-11-29 | All 112 species and 14 Sparks, by the product owner (AI-drafted content) | Marked reviewed; live |
+| 2 | Pending | Book check: each fact checked against a published field guide, with book and page | Not started |
+
 Record each review round in `docs/decisions.md`.

@@ -31,6 +31,18 @@ account's child (proved by a test or SQL check).
 
 **Done when:** a child sees a new Spark each day and can mark the mission as found.
 
+## Session 3.5: Play layer
+
+- Pip, an original guide character (inline SVG, light CSS animation, respects reduced motion)
+- Explorer badges defined in `content/badges.json`, earned only from `mission_completions`
+- "My Badges" screen: earned badges, and hints for the rest
+- Gentle weekly view on Today ("You explored 3 days this week"); nothing is lost for missed days
+- Celebration with Pip after "I found it", including any new badge
+- No new tables, no new packages, no points or leaderboards
+
+**Done when:** finishing a mission shows Pip celebrating and any new badge, My Badges shows earned and
+upcoming badges, and everything works at 360 px with reduced motion respected.
+
 ## Session 4: Ask Anything (AI)
 
 - `/api/ask` server route: validation, EXIF stripping, rate limit, prompt, schema check, safety filter
