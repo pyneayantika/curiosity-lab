@@ -4,6 +4,10 @@ One line per product or technical decision: date, decision, reason. Newest first
 
 | Date | Decision | Reason |
 | --- | --- | --- |
+| 2026-11-29 | The app is gamified, but rewards come only from real-world exploring; never points, scores, leaderboards, penalties or timers (CLAUDE.md principle 2 updated) | Owner wants a playful platform; keeps children outdoors and avoids exam pressure and screen-time traps |
+| 2026-11-29 | Add Session 3.5 (play layer: Pip, explorer badges, gentle weekly view) before Session 4 | Makes the pilot feel alive at low cost; no new tables or packages |
+| 2026-11-29 | All 112 species and 14 Sparks marked reviewed by the product owner, with "book check pending" | Unblocks the live app for the pilot; a second round will check facts against published field guides |
+| 2026-11-29 | Phase 2 roadmap captured: Marathi and Hindi, voice-enabled animated Pip, motion-graphic stories, book-sourced knowledge base, clue game, seasonal quests | Owner priorities for after the pilot, to be ranked with pilot data |
 | 2026-11-28 | Content review gate: species and Sparks start as drafts; the live app shows only reviewed items, previews show drafts with a label | Never show children unchecked facts (CLAUDE.md section 10) while still letting us test the screens |
 | 2026-11-28 | Content comes from both an AI draft (112 species, 14 Sparks) and the owner's own list, merged by spreadsheet | Owner chose A + B: fast start, plus trusted local sources |
 | 2026-11-28 | Unsure Marathi or Hindi names are left blank rather than guessed | A wrong local name would break trust with families |

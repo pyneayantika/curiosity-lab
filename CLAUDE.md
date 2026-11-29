@@ -20,7 +20,10 @@ Full product plan: `docs/prd.md`. Build order: `docs/build-plan.md`. AI rules: `
 ## 2. Product principles (apply to every screen)
 
 1. The screen sparks, the real world completes. Every Spark ends with an offline mission.
-2. Fun, never exams. No scores, no "wrong answer" screens, no leaderboards.
+2. Playful, never exams. The app is gamified, but every reward comes from exploring the real world
+   (missions done outside): badges, a nature collection, gentle weekly progress, Pip the guide.
+   Never points, scores, leaderboards, comparing children, penalties, timers, rewards for screen time,
+   or "wrong answer" screens. Missing a day never takes anything away.
 3. Short sessions. A child session should take about 5 minutes. Never add infinite feeds or autoplay.
 4. The parent is a guide, not replaced. Parent views are calm, short, and text-first.
 5. Accessible by default: works on a low-end Android phone on a slow 4G connection.
