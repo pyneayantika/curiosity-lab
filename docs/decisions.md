@@ -4,6 +4,9 @@ One line per product or technical decision: date, decision, reason. Newest first
 
 | Date | Decision | Reason |
 | --- | --- | --- |
+| 2026-11-29 | Pip is an original leaf-green bird with a sprout, drawn in code; animations are CSS-only and turn off when the phone asks for reduced motion | Playful on low-end phones and slow 4G, accessible, no new packages |
+| 2026-11-29 | 10 explorer badges defined in `content/badges.json`, worked out from saved missions (no new table) | Owner can edit badges without code; no extra child data stored; a badge can never be lost |
+| 2026-11-29 | Weekly view shows days explored Monday to Sunday (Pune time) with kind words only; missed days are never mentioned | Gentle habit nudge without streak pressure (CLAUDE.md principle 2) |
 | 2026-11-29 | The app is gamified, but rewards come only from real-world exploring; never points, scores, leaderboards, penalties or timers (CLAUDE.md principle 2 updated) | Owner wants a playful platform; keeps children outdoors and avoids exam pressure and screen-time traps |
 | 2026-11-29 | Add Session 3.5 (play layer: Pip, explorer badges, gentle weekly view) before Session 4 | Makes the pilot feel alive at low cost; no new tables or packages |
 | 2026-11-29 | All 112 species and 14 Sparks marked reviewed by the product owner, with "book check pending" | Unblocks the live app for the pilot; a second round will check facts against published field guides |
