@@ -1,1 +1,28 @@
 @import "tailwindcss";
+
+/* Pip and celebration animations. Only when the phone allows motion (accessibility). */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes pip-bob {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-4px); }
+  }
+  @keyframes pip-hop {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    30% { transform: translateY(-14px) rotate(-6deg); }
+    60% { transform: translateY(0) rotate(4deg); }
+  }
+  @keyframes pop-in {
+    0% { transform: scale(0.6); opacity: 0; }
+    70% { transform: scale(1.08); opacity: 1; }
+    100% { transform: scale(1); }
+  }
+  @keyframes float-up {
+    0% { transform: translateY(0); opacity: 0; }
+    20% { opacity: 1; }
+    100% { transform: translateY(-36px); opacity: 0; }
+  }
+  .pip-hello { animation: pip-bob 1.6s ease-in-out 3; }
+  .pip-celebrate { animation: pip-hop 0.7s ease-in-out 3; }
+  .pop-in { animation: pop-in 0.45s ease-out both; }
+  .float-up { animation: float-up 1.4s ease-out 2 both; }
+}
