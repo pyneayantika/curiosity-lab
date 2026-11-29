@@ -1,13 +1,17 @@
-import Link from "next/link";
 import { redirect } from "next/navigation";
 import { requireConsentedParent } from "@/lib/auth/parent";
 import { findAvatar } from "@/lib/children/profile";
 import { ALL_SPARKS } from "@/lib/content/sparks";
 import { needsSafetyLine, pickTodaySpark, puneDate } from "@/lib/content/today";
 import { showDrafts, visible } from "@/lib/content/visibility";
+import { PipSays } from "@/components/PipSays";
 import { getActiveChild } from "@/lib/kid/active-child";
+import { listCompletions } from "@/lib/kid/completions";
+import { thisWeek } from "@/lib/play/badges";
+import { KidNav } from "../KidNav";
 import { MissionCard } from "./MissionCard";
 import { ReadAloudButton } from "./ReadAloudButton";
+import { WeekView } from "./WeekView";
 
 export default async function TodayPage() {
   const { supabase } = await requireConsentedParent();
@@ -21,16 +25,11 @@ export default async function TodayPage() {
   const avatar = findAvatar(child.avatar)?.emoji ?? "🌱";
 
   const header = (
-    <header className="flex items-center justify-between gap-3">
+    <header className="flex flex-col gap-3">
+      <KidNav current="today" />
       <p className="text-2xl font-bold">
         <span aria-hidden="true">{avatar}</span> Hi, {child.nickname}!
       </p>
-      <Link
-        href="/parent"
-        className="inline-flex min-h-11 items-center rounded-lg px-3 text-base text-slate-700 underline focus-visible:outline-4 focus-visible:outline-green-900"
-      >
-        Grown-ups
-      </Link>
     </header>
   );
 
@@ -38,25 +37,23 @@ export default async function TodayPage() {
     return (
       <main className="mx-auto flex min-h-screen max-w-md flex-col gap-6 px-4 py-6">
         {header}
-        <p className="rounded-xl bg-green-50 p-4 text-xl">🌱 New Sparks are on the way. Come back soon!</p>
+        <PipSays>New Sparks are on the way. Come back soon!</PipSays>
       </main>
     );
   }
 
   const { spark } = today;
-  const { count, error } = await supabase
-    .from("mission_completions")
-    .select("id", { count: "exact", head: true })
-    .eq("child_id", child.id)
-    .eq("spark_id", spark.id)
-    .eq("completed_on", puneDate(now));
-  if (error) {
-    throw new Error("Could not load today's mission.");
-  }
+  const completions = await listCompletions(supabase, child.id);
+  const todayDate = puneDate(now);
+  const alreadyFound = completions.some((c) => c.spark_id === spark.id && c.completed_on === todayDate);
 
   return (
     <main className="mx-auto flex min-h-screen max-w-md flex-col gap-6 px-4 py-6">
       {header}
+      <PipSays>
+        {alreadyFound ? "You did today's mission! See you tomorrow." : "Ready to explore? Let's go!"}
+      </PipSays>
+      <WeekView days={thisWeek(todayDate, completions)} />
       {spark.review.status === "draft" ? (
         <p className="self-start rounded bg-slate-200 px-2 py-1 text-sm font-semibold text-slate-800">
           Draft, not yet checked
@@ -85,7 +82,7 @@ export default async function TodayPage() {
         mission={spark.mission}
         showSafetyLine={needsSafetyLine(spark)}
         nickname={child.nickname}
-        alreadyFound={(count ?? 0) > 0}
+        alreadyFound={alreadyFound}
       />
       {today.repeating ? (
         <p className="text-base text-slate-700">You have seen all our Sparks! New ones are coming soon.</p>

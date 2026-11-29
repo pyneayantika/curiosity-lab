@@ -6,6 +6,8 @@ export type FormState = {
   fieldErrors?: Record<string, string>;
   /** What the parent typed, so the form keeps it after an error. */
   values?: Record<string, string>;
+  /** Badges just earned, as "emoji name" labels (kid space only). */
+  newBadges?: string[];
   done?: boolean;
 };
 
