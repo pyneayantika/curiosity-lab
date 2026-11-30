@@ -1,6 +1,6 @@
 import { redirect } from "next/navigation";
 import { PipSays } from "@/components/PipSays";
-import { requireConsentedParent } from "@/lib/auth/parent";
+import { requireConsentedParentWith } from "@/lib/auth/parent";
 import { getActiveChild } from "@/lib/kid/active-child";
 import { listCompletions } from "@/lib/kid/completions";
 import { ALL_BADGES, earnedBadges } from "@/lib/play/badges";
@@ -8,8 +8,7 @@ import { KidNav } from "../KidNav";
 import { BadgeTile } from "./BadgeTile";
 
 export default async function BadgesPage() {
-  const { supabase } = await requireConsentedParent();
-  const child = await getActiveChild(supabase);
+  const { supabase, value: child } = await requireConsentedParentWith((sb) => getActiveChild(sb));
   if (!child) {
     redirect("/parent");
   }

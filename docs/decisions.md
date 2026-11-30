@@ -4,6 +4,7 @@ One line per product or technical decision: date, decision, reason. Newest first
 
 | Date | Decision | Reason |
 | --- | --- | --- |
+| 2026-11-30 | App server runs in Vercel's Mumbai region (bom1), next to the Supabase database (ap-south-1) | Each page makes several database calls; Washington-to-Mumbai round trips made buttons feel stuck |
 | 2026-11-29 | AI is called through a small built-in OpenAI-compatible client reading `AI_BASE_URL`, `AI_MODEL`, `AI_API_KEY` | Switch provider without code changes; no new package |
 | 2026-11-29 | Photo metadata (EXIF, GPS, XMP, text chunks) removed on the server by our own tested code; the phone also shrinks photos to 1024 px JPEG | Child location never leaves the server; fast on 4G; no new package |
 | 2026-11-29 | Personal and health questions are redirected to a grown-up before any AI call; personal questions are not stored | Safer and saves AI quota; no personal data reaches the AI or the journal |

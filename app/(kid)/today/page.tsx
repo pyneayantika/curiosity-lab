@@ -1,5 +1,5 @@
 import { redirect } from "next/navigation";
-import { requireConsentedParent } from "@/lib/auth/parent";
+import { requireConsentedParentWith } from "@/lib/auth/parent";
 import { findAvatar } from "@/lib/children/profile";
 import { ALL_SPARKS } from "@/lib/content/sparks";
 import { needsSafetyLine, pickTodaySpark, puneDate } from "@/lib/content/today";
@@ -14,8 +14,7 @@ import { ReadAloudButton } from "@/components/ReadAloudButton";
 import { WeekView } from "./WeekView";
 
 export default async function TodayPage() {
-  const { supabase } = await requireConsentedParent();
-  const child = await getActiveChild(supabase);
+  const { supabase, value: child } = await requireConsentedParentWith((sb) => getActiveChild(sb));
   if (!child) {
     redirect("/parent");
   }

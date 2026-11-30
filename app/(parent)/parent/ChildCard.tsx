@@ -1,5 +1,6 @@
 import type { ChildSummary } from "@/lib/auth/parent";
 import { AGE_BANDS, findAvatar } from "@/lib/children/profile";
+import { SubmitButton } from "@/components/SubmitButton";
 import { startSpark } from "./actions";
 
 export function ChildCard({ child }: { child: ChildSummary }) {
@@ -18,12 +19,7 @@ export function ChildCard({ child }: { child: ChildSummary }) {
       </div>
       <form action={startSpark}>
         <input type="hidden" name="childId" value={child.id} />
-        <button
-          type="submit"
-          className="min-h-12 w-full rounded-lg bg-green-800 px-5 text-lg font-semibold text-white focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-green-900"
-        >
-          Start {child.nickname}&apos;s Spark
-        </button>
+        <SubmitButton label={`Start ${child.nickname}'s Spark`} pendingLabel="Starting..." />
       </form>
     </li>
   );

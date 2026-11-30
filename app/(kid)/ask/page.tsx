@@ -1,13 +1,12 @@
 import { redirect } from "next/navigation";
 import { PipSays } from "@/components/PipSays";
-import { requireConsentedParent } from "@/lib/auth/parent";
+import { requireConsentedParentWith } from "@/lib/auth/parent";
 import { getActiveChild } from "@/lib/kid/active-child";
 import { KidNav } from "../KidNav";
 import { AskForm } from "./AskForm";
 
 export default async function AskPage() {
-  const { supabase } = await requireConsentedParent();
-  const child = await getActiveChild(supabase);
+  const { value: child } = await requireConsentedParentWith((sb) => getActiveChild(sb));
   if (!child) {
     redirect("/parent");
   }
