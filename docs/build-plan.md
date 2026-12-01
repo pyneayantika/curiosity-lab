@@ -71,6 +71,26 @@ icon; today's Spark still shows with the connection off; Lighthouse PWA checks p
 **Done when:** a parent sees all subjects and can tap "Notify me"; a child never sees a locked tile; a second
 parent cannot see the first parent's choices.
 
+## Session 4.7: Content trust (sources on every fact)
+
+Every fact a child sees must come from a named, authoritative source and be checked by a qualified person.
+AI may help with wording, but is never the source of a fact.
+
+- Content format: each fact becomes `{ text, source, page_or_url, checked_by, checked_on }` in
+  `content/species.json` and Spark files; safety facts (`risk_reason`, safety missions) need two sources
+- Review Sheet and `scripts/species-csv.mjs`: source and checker columns per fact
+- Tests that block unverified content: nothing can be `reviewed` unless every fact has a source and a checker;
+  risky species need two safety sources
+- Parent page "How we check facts": sources, reviewers and how to report a mistake
+- Corrections log (`docs/content-corrections.md`): date, what was wrong, fix, who checked
+- `docs/content-review.md`: the source list per subject and the round 2 (expert book check) process
+
+**Done when:** every live species and Spark fact shows a source and a checker; tests fail if any reviewed item is
+missing one; the parent page explains how facts are checked; round 2 review can be recorded without code changes.
+
+**Outside the code (owner):** recruit a Pune naturalist (round 2 for nature facts) and a primary EVS or maths
+teacher (age level and later subjects). Complete round 2 before families beyond the first test group use the app.
+
 ## Session 5: Find cards and My Nature Map
 
 - Saving a find (photo optional, species, date) to `finds` with RLS

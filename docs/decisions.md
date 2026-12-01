@@ -4,6 +4,8 @@ One line per product or technical decision: date, decision, reason. Newest first
 
 | Date | Decision | Reason |
 | --- | --- | --- |
+| 2026-12-01 | Add Session 4.7 Content trust: every fact carries a named source and a checker; AI is never the source of a fact; safety facts need two sources | Owner requires authentic, correct content; parents trust traceable facts and quick corrections |
+| 2026-12-01 | Round 2 expert review (Pune naturalist, primary teacher) must be done before families beyond the first test group use the app | AI-drafted content is acceptable only for the owner's own testing |
 | 2026-12-01 | Installed app opens at `/launch`: Today if a child is already picked, otherwise the parent page | Children go straight to their Spark; parents land where they choose a child |
 | 2026-12-01 | Offline: only the Today page is saved on the phone, and it is deleted when a parent signs out; nothing else with child data is saved | Today's Spark works on a weak connection without keeping child data on the device after sign-out |
 | 2026-12-01 | App icon is Pip on a soft green background, with a maskable version for Android | Recognisable on the home screen; no outside image assets |
