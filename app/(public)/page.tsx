@@ -1,4 +1,5 @@
 import { ButtonLink } from "@/components/ButtonLink";
+import { ClearSavedPages } from "@/components/ClearSavedPages";
 
 export default function HomePage() {
   return (
@@ -8,6 +9,7 @@ export default function HomePage() {
         Your child&apos;s questions get answered and turned into discovery.
       </p>
       <ButtonLink href="/sign-in">Parents: get started</ButtonLink>
+      <ClearSavedPages />
     </main>
   );
 }

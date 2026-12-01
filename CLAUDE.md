@@ -5,10 +5,14 @@ If a request conflicts with this file, stop and ask before writing code.
 
 ## 1. What we are building
 
-Curiosity Lab is a mobile-first web app that turns a child's everyday observations into fun, structured
-science discovery. The pilot covers **nature only** (plants, insects, birds around the child in Pune).
+Curiosity Lab is a mobile-first web app, installable on phones as an app (PWA now; store apps later, one
+codebase), that turns a child's everyday observations into fun, structured, real-world learning. The pilot is
+**nature first**: Nature Discovery (plants, insects, birds around the child in Pune) is the live subject; other
+subjects (for example Nature Maths, Think Like a Scientist, Earth Care Habits) are added later through the same
+real-world loop and appear only as "coming soon" until built.
 
-- **Primary user:** children aged 6 to 11, using a parent's phone with light help.
+- **Primary user:** children aged 6 to 11, using a parent's phone with light help. (Ages 3 to 6 are a later
+  phase; do not build for them unless asked.)
 - **Decision-maker:** a working parent who has about 2 minutes a day.
 - **Core promise:** "Your child's questions get answered and turned into discovery."
 - **Core loop:** Notice, Know, Wonder, Do (real-world mission), Connect (nature map), Care, then a
@@ -38,7 +42,9 @@ Full product plan: `docs/prd.md`. Build order: `docs/build-plan.md`. AI rules: `
 | AI (vision + text) | Gemini API free tier, called only from server routes | See `docs/ai-safety.md` |
 | Validation | zod | Validate every request body and AI response |
 | Analytics | PostHog free tier | Events listed in `docs/build-plan.md` |
-| Hosting | Vercel free tier | Preview URL for every branch |
+| Hosting | Vercel free tier | Preview URL for every branch; functions in Mumbai (`bom1`) next to the database |
+| Installable app | PWA: Next.js web manifest + a small hand-written service worker | No extra package. Works offline for today's Spark |
+| Store apps (Phase 1.5) | Capacitor shell around the same app; Google Play first | Ask before adding. Must pass Google Play Families and Apple Kids Category rules |
 
 Do not add paid services, new frameworks or large libraries without asking first.
 Before adding any npm package, state why it is needed and confirm it is actively maintained.
@@ -154,3 +160,5 @@ when it did not run.
 - Never invent species facts. Names and safety flags come from `content/species.json`; anything else the AI says
   must pass the rules in `docs/ai-safety.md`.
 - Never build features marked "Won't (pilot)" in `docs/prd.md` unless asked.
+- Never show children a padlock, paywall or "locked" screen. Unbuilt subjects are shown to parents as
+  "coming soon"; children see only what works.

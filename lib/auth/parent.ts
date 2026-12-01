@@ -41,6 +41,21 @@ export async function requireConsentedParent() {
   return ctx;
 }
 
+/**
+ * Like requireConsentedParent, but also runs another lookup at the same time as the
+ * consent check, saving a round trip to the database on every kid page.
+ */
+export async function requireConsentedParentWith<T>(
+  lookup: (supabase: Supabase, userId: string) => Promise<T>,
+) {
+  const ctx = await requireParent();
+  const [consented, value] = await Promise.all([hasConsent(ctx.supabase, ctx.user.id), lookup(ctx.supabase, ctx.user.id)]);
+  if (!consented) {
+    redirect("/consent");
+  }
+  return { ...ctx, value };
+}
+
 export async function listChildren(supabase: Supabase): Promise<ChildSummary[]> {
   const { data, error } = await supabase
     .from("children")

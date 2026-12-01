@@ -10,9 +10,10 @@
 
 ## 1. Summary
 
-Curiosity Lab is a mobile-first web app that turns a child's everyday observations into fun, structured science
-discovery. Phase 1 covers nature only, for children aged 6 to 11 in Pune, with a 2-minute daily touchpoint for
-their working parents. The goal of Phase 1 is to learn whether the daily habit forms and whether parents engage,
+Curiosity Lab is a mobile-first web app, installable on phones as an app (one codebase: web, PWA, and later store
+apps), that turns a child's everyday observations into fun, structured, real-world learning. Phase 1 is nature
+first, for children aged 6 to 11 in Pune, with a 2-minute daily touchpoint for their working parents. More
+subjects are shown as "coming soon" and added after the pilot. The goal of Phase 1 is to learn whether the daily habit forms and whether parents engage,
 measured with real families.
 
 ## 2. Problem
@@ -29,9 +30,11 @@ parents lack time and knowledge, and existing tools stop at naming things or fee
 4. Collect enough usage and feedback to judge product-market fit signals.
 
 **Non-goals (Phase 1)**
-- Domains other than nature (body, weather, space, money come later).
-- Children under 6 or over 11, schools and teachers.
-- Payments, leaderboards, social features, native mobile apps.
+- Live subjects other than Nature Discovery (other subjects appear only as "coming soon" tiles for parents).
+- Children under 6 (ages 3 to 6 are a Phase 2 product) or over 11, schools and teachers.
+- Payments, leaderboards, social features.
+- Store apps (Google Play is Phase 1.5 after the pilot; Apple App Store later). The installable web app (PWA) is
+  in scope now.
 - A full knowledge graph (a curated species list is enough for now).
 
 ## 4. Users
@@ -109,6 +112,41 @@ parents lack time and knowledge, and existing tools stop at naming things or fee
 - No points, scores, leaderboards, comparisons, timers or "wrong answer" screens (CLAUDE.md principle 2).
 - Animation is light, CSS-only, and switched off for children whose phone asks for reduced motion.
 
+### Epic H: Installable app (PWA)
+
+**H1. As a parent, I want Curiosity Lab as an app on my phone, so that my child can open it in one tap.**
+- Chrome on Android offers "Install app" / "Add to Home screen"; iPhone Safari supports "Add to Home Screen".
+- Opens full screen with the Curiosity Lab name, icon and splash colour; no browser bar.
+- Today's Spark (text and mission) is readable when the connection drops; actions that need the internet say so
+  kindly.
+- A gentle "Install the app" tip appears on the parent page, never on kid screens, and can be dismissed.
+
+### Epic I: Explore subjects (coming soon)
+
+**I1. As a parent, I want to see what else my child will be able to learn, so that I know the app will grow.**
+- An Explore page shows subject tiles: Nature Discovery (live) and the proposed subjects (coming soon).
+- Parents can tap "Notify me" on a coming-soon subject; the count per subject is our demand signal
+  (anonymous in analytics; one row per parent and subject in the database, with RLS).
+- Children see only live subjects. No padlocks, no paywall look; at most Pip says "I'm getting this ready!".
+
+### Subjects for ages 6 to 11 (proposed, owner to confirm)
+
+Every subject uses the same loop: Pip sparks, the child does something real, the parent hears about it.
+
+| Subject | Example missions | Status |
+| --- | --- | --- |
+| Nature Discovery | Leaf Detectives, Ant Highways, Night Sounds | Live |
+| Nature Maths | Estimate then count leaves; petal patterns; measure with your hand span; tally birds into a chart | After pilot, round 1 |
+| Think Like a Scientist | Predict, test, observe: ice in sun or shade, seed sprouting, shadow tracking | After pilot, round 1 |
+| Earth Care Habits | 7-day quests: water a plant, save water, sort wet and dry waste; parent taps "We did it" | Round 2 |
+| Build & Invent | Imagine, make, test, improve: plant shade, paper boat, bottle feeder (grown-up for scissors) | Round 3 |
+| Create | Leaf rubbing, nature mandala, stone painting | Round 3 |
+| Words & Stories | Describing words, a story about the ant, Marathi and Hindi names | Phase 2, with local languages |
+| Feelings & Kindness | Pip's feelings, kindness missions | Later, designed with a child psychologist; feelings not stored by default |
+
+**Proposed delivery:** a weekly rhythm in the same Today screen (Mon Discover, Tue Maths, Wed Scientist, Thu Build,
+Fri Earth Care, Sat Create, Sun family story), so sessions stay about 5 minutes and novelty supports retention.
+
 ## 6. Non-functional requirements
 
 | Area | Requirement |
@@ -118,7 +156,7 @@ parents lack time and knowledge, and existing tools stop at naming things or fee
 | Safety | Server-side filter on every AI answer, per `docs/ai-safety.md` |
 | Performance | Today and Ask screens load in under 3 seconds on a mid-range Android phone on 4G |
 | Accessibility | Tap targets at least 44 px, readable contrast, works with screen readers; Lighthouse 90+ |
-| Device | Mobile-first at 360 px width; no app install needed |
+| Device | Mobile-first at 360 px width; works in any browser and installs as an app (PWA); kid screens stay phone-sized on tablets and laptops, parent screens may use a wider layout |
 | Cost | Free tiers only (Vercel, Supabase, Gemini API, PostHog, a free email service) |
 
 ## 7. Success metrics
@@ -166,6 +204,8 @@ Ideas captured from the product owner; to be prioritised with pilot data.
 | Play | "Who am I?" clue game, seasonal quests (monsoon, winter birds), nature collection cards |
 | Curiosity | "Ask Pip" on every Spark and card; a private "My Wonders" journal of the child's own questions |
 | Domains | Body, weather, space, money |
+| Ages 3 to 6 | Audio-first, picture-first, parent-led version; shorter stories; Ask Pip through the parent only |
+| Store apps | Google Play (Phase 1.5, one-time fee approved), then Apple App Store; native reminders and voice |
 
 ## 10. Risks and open questions
 
@@ -176,6 +216,8 @@ Ideas captured from the product owner; to be prioritised with pilot data.
 | Wrong or unsafe AI answer | Curated species list, server-side filter, parent flag, 48-hour review |
 | Children's data | Parent consent, minimal data, real deletion; check India's DPDP rules for children |
 | Free-tier limits | Rate limits per child; monitor usage weekly |
+| Store rules for children's apps | Google Play Families and Apple Kids Category limit trackers, links and data; keep analytics privacy-safe; start with Google Play |
+| Too many subjects dilute the product | Every subject must use the real-world loop; ship one subject at a time after the pilot |
 
 **Open questions:** Which age band retains better (6 to 8 or 9 to 11)? English only, or add Hindi and Marathi
 audio? Will parents pay once the habit exists, and how much?

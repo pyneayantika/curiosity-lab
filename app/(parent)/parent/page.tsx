@@ -1,4 +1,5 @@
 import { ButtonLink } from "@/components/ButtonLink";
+import { InstallTip } from "@/components/InstallTip";
 import { PageShell } from "@/components/PageShell";
 import { listChildren, requireConsentedParent } from "@/lib/auth/parent";
 import { signOut } from "./actions";
@@ -27,6 +28,7 @@ export default async function ParentHomePage() {
           </ButtonLink>
         </>
       )}
+      <InstallTip />
       <form action={signOut} className="mt-6">
         <button
           type="submit"

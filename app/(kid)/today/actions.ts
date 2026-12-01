@@ -1,7 +1,7 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
-import { requireConsentedParent } from "@/lib/auth/parent";
+import { requireConsentedParentWith } from "@/lib/auth/parent";
 import { ALL_SPARKS } from "@/lib/content/sparks";
 import { puneDate } from "@/lib/content/today";
 import { textField, type FormState } from "@/lib/forms";
@@ -18,8 +18,7 @@ export async function markMissionFound(_prev: FormState, formData: FormData): Pr
     return { error: "Oops! Let's try that again." };
   }
 
-  const { supabase } = await requireConsentedParent();
-  const child = await getActiveChild(supabase);
+  const { supabase, value: child } = await requireConsentedParentWith((sb) => getActiveChild(sb));
   if (!child) {
     return { error: "Ask a grown-up to pick your name first." };
   }

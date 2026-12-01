@@ -51,6 +51,26 @@ upcoming badges, and everything works at 360 px with reduced motion respected.
 
 **Done when:** all AI safety tests pass and answers show correctly on a phone.
 
+## Session 4.5: Installable app (PWA)
+
+- Web app manifest (name, short name, icons, theme colour, start URL `/today`, display standalone)
+- A small hand-written service worker: cache the app shell and today's Spark; friendly offline page
+- Parent page tip: "Install Curiosity Lab on your phone", dismissible; never shown on kid screens
+- No new packages
+
+**Done when:** on an Android phone, Chrome offers "Install app"; the installed app opens full screen with our
+icon; today's Spark still shows with the connection off; Lighthouse PWA checks pass.
+
+## Session 4.6: Explore and coming-soon subjects
+
+- `content/subjects.json`: subjects, status (live or coming soon), short description, emoji
+- Parent Explore page: tiles, "Notify me" on coming-soon subjects (table `subject_interest` with RLS)
+- Kid space shows only live subjects; no padlocks
+- Anonymous count of "Notify me" taps per subject (PostHog in Session 7)
+
+**Done when:** a parent sees all subjects and can tap "Notify me"; a child never sees a locked tile; a second
+parent cannot see the first parent's choices.
+
 ## Session 5: Find cards and My Nature Map
 
 - Saving a find (photo optional, species, date) to `finds` with RLS
@@ -75,6 +95,14 @@ upcoming badges, and everything works at 360 px with reduced motion respected.
   performance and accessibility scores of 90 or above on Today and Ask
 
 **Done when:** all events fire on the preview link, deletion removes rows and files, and the checklist passes.
+
+## After the pilot (proposed order, owner to confirm)
+
+1. Subject round 1: Nature Maths and Think Like a Scientist (content plus a Spark "type"; weekly rhythm on Today)
+2. Store app: Google Play via Capacitor (native reminders, voice add-on, Families policy review)
+3. Subject round 2: Earth Care Habits (7-day habit quests)
+4. Subject round 3: Build & Invent and Create (uses photos from Session 5)
+5. Phase 2: Marathi and Hindi, ages 3 to 6, Apple App Store
 
 ## After launch
 
