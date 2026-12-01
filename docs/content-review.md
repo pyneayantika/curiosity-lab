@@ -34,6 +34,33 @@ then checks:
 When it is correct, change `"status": "draft"` to `"status": "reviewed"` and fill in `"reviewed_by"`.
 A Spark should be marked reviewed only after the species it links to are reviewed.
 
+## Trusted sources by subject
+
+Facts are written in our own words; we cite sources and never copy their wording or images.
+Check current editions and access before use.
+
+| Subject | Primary sources |
+| --- | --- |
+| Birds | Salim Ali, *The Book of Indian Birds* (BNHS); Grimmett, Inskipp & Inskipp, *Birds of the Indian Subcontinent*; eBird / Bird Count India for which birds occur in Pune |
+| Butterflies and insects | Kehimkar, *The Book of Indian Butterflies* (BNHS); Kunte, *Butterflies of Peninsular India*; Butterflies of India (ifoundbutterflies.org) |
+| Plants and trees | Ingalhalikar, *Flowers of Sahyadri*; Flowers of India (flowersofindia.net); Botanical Survey of India checklists |
+| Animals and reptiles | Zoological Survey of India; India Biodiversity Portal; Whitaker & Captain, *Snakes of India* |
+| Safety (poisonous, stinging, snakes) | National Poisons Information Centre (AIIMS); the national snakebite management protocol. Two sources for every safety fact |
+| Maths | NCERT mathematics textbooks (classes 1 to 5); NCF 2023 learning outcomes; NIPUN Bharat numeracy goals |
+| Science and experiments | NCERT EVS and Science; Arvind Gupta's low-cost experiments; Vigyan Prasar |
+| Earth Care habits | Pune Municipal Corporation waste segregation rules; Swachh Bharat guidelines |
+| Feelings and kindness | CASEL framework, adapted with a child psychologist |
+| Marathi and Hindi names | Local naturalists and the Maharashtra State Biodiversity Board, checked by a native speaker |
+
+## Review roles
+
+| Role | Checks |
+| --- | --- |
+| Pune naturalist | Names, facts and local presence of species |
+| Primary teacher (EVS, maths) | Age level and curriculum fit; later subjects |
+| Safety check | Every risk flag and safety line against two sources; when in doubt, mark it risky |
+| Child psychologist (later) | Feelings & Kindness subject, before it is built |
+
 ## Review rounds
 
 | Round | Date | What was checked | Result |

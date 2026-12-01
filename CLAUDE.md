@@ -157,7 +157,7 @@ when it did not run.
 - Never push to `main`, force-push, or delete branches without being asked.
 - Never disable a test, lint rule or RLS policy to make something pass.
 - Never add tracking, ads or third-party scripts beyond those listed in section 3.
-- Never invent species facts. Names and safety flags come from `content/species.json`; anything else the AI says
+- Never use AI as the source of a fact; AI may only help with wording. Never invent species facts. Names and safety flags come from `content/species.json`; anything else the AI says
   must pass the rules in `docs/ai-safety.md`.
 - Never build features marked "Won't (pilot)" in `docs/prd.md` unless asked.
 - Never show children a padlock, paywall or "locked" screen. Unbuilt subjects are shown to parents as
