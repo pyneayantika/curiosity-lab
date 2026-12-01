@@ -5,6 +5,7 @@ import { FormError } from "@/components/FormError";
 import { PipSays } from "@/components/PipSays";
 import { ERROR_LINE, MAX_QUESTION_CHARS, type AskResponse } from "@/lib/ai/schema";
 import { shrinkPhoto } from "@/lib/kid/shrink-photo";
+import { OFFLINE_LINE } from "@/lib/pwa/use-online";
 import { AnswerCard } from "./AnswerCard";
 import { PhotoPicker } from "./PhotoPicker";
 import { VoiceButton } from "./VoiceButton";
@@ -47,6 +48,10 @@ export function AskForm() {
     event.preventDefault();
     if (!question.trim() && !photo) {
       setError("Ask Pip a question or take a photo first!");
+      return;
+    }
+    if (!navigator.onLine) {
+      setError(OFFLINE_LINE);
       return;
     }
     setError(undefined);
