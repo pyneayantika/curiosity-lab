@@ -4,6 +4,10 @@ One line per product or technical decision: date, decision, reason. Newest first
 
 | Date | Decision | Reason |
 | --- | --- | --- |
+| 2026-12-01 | Installed app opens at `/launch`: Today if a child is already picked, otherwise the parent page | Children go straight to their Spark; parents land where they choose a child |
+| 2026-12-01 | Offline: only the Today page is saved on the phone, and it is deleted when a parent signs out; nothing else with child data is saved | Today's Spark works on a weak connection without keeping child data on the device after sign-out |
+| 2026-12-01 | App icon is Pip on a soft green background, with a maskable version for Android | Recognisable on the home screen; no outside image assets |
+| 2026-12-01 | Install tip only on the parent page, dismissible ("Not now" remembered on that phone) | Parents decide; children are never prompted |
 | 2026-12-01 | One codebase for web and mobile: installable PWA now, Google Play app (Capacitor) after the pilot, Apple App Store later | Gives families an app icon for free now; pay store fees only once the habit is proven |
 | 2026-12-01 | Owner approved the one-time Google Play developer fee when we reach the store step | Needed to publish on Google Play |
 | 2026-12-01 | Build the PWA before the Explore screen | Owner priority: app-like experience first |
