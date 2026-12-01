@@ -1,4 +1,5 @@
 import { redirect } from "next/navigation";
+import { ClearSavedPages } from "@/components/ClearSavedPages";
 import { FormError } from "@/components/FormError";
 import { PageShell } from "@/components/PageShell";
 import { createClient } from "@/lib/supabase/server";
@@ -23,6 +24,7 @@ export default async function SignInPage({ searchParams }: SignInPageProps) {
         <FormError message="That link did not work or has expired. Please ask for a new one." />
       ) : null}
       <SignInForm />
+      <ClearSavedPages />
     </PageShell>
   );
 }
