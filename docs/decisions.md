@@ -4,6 +4,9 @@ One line per product or technical decision: date, decision, reason. Newest first
 
 | Date | Decision | Reason |
 | --- | --- | --- |
+| 2026-12-01 | Content has three levels: draft, owner_checked, verified; the live app shows what CONTENT_LEVEL allows and fails safe to verified | Lets the first test group use owner-checked content now while making 'experts before wider families' enforceable in code |
+| 2026-12-01 | All current content moved from 'reviewed' to owner_checked; no sources were filled in by AI | Sources must come from real books and experts in round 2, never invented |
+| 2026-12-01 | Parent page 'How we check facts' shows the source list and honest progress numbers | Trust comes from transparency, including what is not yet expert-checked |
 | 2026-12-01 | Add Session 4.7 Content trust: every fact carries a named source and a checker; AI is never the source of a fact; safety facts need two sources | Owner requires authentic, correct content; parents trust traceable facts and quick corrections |
 | 2026-12-01 | Round 2 expert review (Pune naturalist, primary teacher) must be done before families beyond the first test group use the app | AI-drafted content is acceptable only for the owner's own testing |
 | 2026-12-01 | Installed app opens at `/launch`: Today if a child is already picked, otherwise the parent page | Children go straight to their Spark; parents land where they choose a child |
