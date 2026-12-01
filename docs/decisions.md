@@ -4,6 +4,12 @@ One line per product or technical decision: date, decision, reason. Newest first
 
 | Date | Decision | Reason |
 | --- | --- | --- |
+| 2026-12-01 | One codebase for web and mobile: installable PWA now, Google Play app (Capacitor) after the pilot, Apple App Store later | Gives families an app icon for free now; pay store fees only once the habit is proven |
+| 2026-12-01 | Owner approved the one-time Google Play developer fee when we reach the store step | Needed to publish on Google Play |
+| 2026-12-01 | Build the PWA before the Explore screen | Owner priority: app-like experience first |
+| 2026-12-01 | Stay with ages 6 to 11 for the pilot; ages 3 to 6 move to the Phase 2 roadmap | Keep focus; the younger group needs an audio-first, parent-led design |
+| 2026-12-01 | Add more subjects through the same real-world loop, shown to parents as "coming soon" with "Notify me"; children never see locked tiles | Product grows without diluting it; Notify me taps measure demand; no frustration for children |
+| 2026-12-01 | Subject list, weekly rhythm and order are proposed, not yet confirmed by the owner | Owner to confirm before any subject is built |
 | 2026-11-30 | App server runs in Vercel's Mumbai region (bom1), next to the Supabase database (ap-south-1) | Each page makes several database calls; Washington-to-Mumbai round trips made buttons feel stuck |
 | 2026-11-29 | AI is called through a small built-in OpenAI-compatible client reading `AI_BASE_URL`, `AI_MODEL`, `AI_API_KEY` | Switch provider without code changes; no new package |
 | 2026-11-29 | Photo metadata (EXIF, GPS, XMP, text chunks) removed on the server by our own tested code; the phone also shrinks photos to 1024 px JPEG | Child location never leaves the server; fast on 4G; no new package |
