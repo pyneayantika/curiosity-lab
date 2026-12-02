@@ -12,14 +12,15 @@ type FoundButtonProps = {
   sparkId: string;
   nickname: string;
   alreadyFound: boolean;
+  teaser: string;
 };
 
-export function FoundButton({ sparkId, nickname, alreadyFound }: FoundButtonProps) {
+export function FoundButton({ sparkId, nickname, alreadyFound, teaser }: FoundButtonProps) {
   const [state, formAction] = useActionState(markMissionFound, initialFormState);
   const [offline, setOffline] = useState(false);
 
   if (alreadyFound || state.done) {
-    return <Celebration nickname={nickname} newBadges={state.newBadges} />;
+    return <Celebration nickname={nickname} newBadges={state.newBadges} teaser={teaser} />;
   }
 
   return (
@@ -35,7 +36,7 @@ export function FoundButton({ sparkId, nickname, alreadyFound }: FoundButtonProp
     >
       <input type="hidden" name="sparkId" value={sparkId} />
       <FormError message={offline ? OFFLINE_LINE : state.error} />
-      <SubmitButton label="I found it!" pendingLabel="Saving..." />
+      <SubmitButton label="I found it! 🎉" pendingLabel="Saving..." />
     </form>
   );
 }

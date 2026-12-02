@@ -3,6 +3,7 @@
 import { revalidatePath } from "next/cache";
 import { requireConsentedParentWith } from "@/lib/auth/parent";
 import { ALL_SPARKS } from "@/lib/content/sparks";
+import { WARMUP } from "@/lib/content/warmup";
 import { puneDate } from "@/lib/content/today";
 import { textField, type FormState } from "@/lib/forms";
 import { getActiveChild } from "@/lib/kid/active-child";
@@ -14,7 +15,7 @@ const UNIQUE_VIOLATION = "23505";
 /** "I found it!": saves one completed mission for today, then reports any new badge. */
 export async function markMissionFound(_prev: FormState, formData: FormData): Promise<FormState> {
   const sparkId = textField(formData, "sparkId");
-  if (!sparkId || !ALL_SPARKS.some((spark) => spark.id === sparkId)) {
+  if (!sparkId || !(sparkId === WARMUP.id || ALL_SPARKS.some((spark) => spark.id === sparkId))) {
     return { error: "Oops! Let's try that again." };
   }
 

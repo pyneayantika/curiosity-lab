@@ -65,7 +65,7 @@ export function VoiceButton({ onHeard }: VoiceButtonProps) {
       type="button"
       onClick={toggle}
       aria-pressed={listening}
-      className="min-h-12 flex-1 rounded-lg border-2 border-green-800 bg-white px-3 text-lg font-semibold text-green-900 focus-visible:outline-4 focus-visible:outline-green-900"
+      className="btn btn-secondary"
     >
       {listening ? "👂 Listening... tap to stop" : "🎤 Speak"}
     </button>
