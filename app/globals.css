@@ -1,6 +1,88 @@
 @import "tailwindcss";
 
-/* Pip and celebration animations. Only when the phone allows motion (accessibility). */
+/* ---------------------------------------------------------------------------
+ * Curiosity Lab design tokens (docs/design.md section 5).
+ * ------------------------------------------------------------------------- */
+@theme inline {
+  --font-display: var(--font-baloo), "Baloo 2", system-ui, sans-serif;
+  --font-sans: var(--font-nunito), "Nunito", system-ui, sans-serif;
+
+  --color-mint-50: #ecfdf5;
+  --color-mint-100: #d1fae5;
+  --color-mint-200: #a7f3d0;
+  --color-teal-300: #5eead4;
+  --color-teal-200: #99f6e4;
+  --color-forest-900: #14532d;
+  --color-forest-800: #166534;
+  --color-leaf-600: #16a34a;
+  --color-sunset-700: #c2410c;
+  --color-sunset-800: #9a3412;
+  --color-sunset-900: #7c2d12;
+  --color-sunset-100: #ffedd5;
+  --color-sky-100: #e0f2fe;
+  --color-sky-900: #0c4a6e;
+  --color-sun-100: #fef3c7;
+  --color-sun-300: #fcd34d;
+  --color-sun-900: #78350f;
+  --color-ink-900: #0f172a;
+  --color-slate-600: #475569;
+
+  --radius-card: 1.25rem;
+  --radius-hero: 1.75rem;
+}
+
+/* ---------------------------------------------------------------------------
+ * Shared building blocks.
+ * ------------------------------------------------------------------------- */
+@layer components {
+  /* "Toy" buttons: a solid shadow underneath; pressing moves the button down. */
+  .btn {
+    @apply inline-flex min-h-12 w-full items-center justify-center gap-2 rounded-full px-6 font-display text-xl font-bold leading-tight transition-transform duration-75 select-none;
+    @apply focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-forest-900;
+    @apply disabled:cursor-not-allowed disabled:opacity-70;
+  }
+  .btn:active:not(:disabled) {
+    transform: translateY(4px);
+    box-shadow: none;
+  }
+  .btn-primary {
+    @apply bg-sunset-700 text-white;
+    box-shadow: 0 4px 0 var(--color-sunset-900);
+  }
+  .btn-green {
+    @apply bg-forest-800 text-white;
+    box-shadow: 0 4px 0 var(--color-forest-900);
+  }
+  .btn-secondary {
+    @apply border-2 border-forest-800 bg-white text-forest-900;
+    box-shadow: 0 4px 0 var(--color-mint-200);
+  }
+  .btn-ghost {
+    @apply min-h-11 w-auto rounded-lg px-3 font-sans text-base font-semibold text-slate-600 underline underline-offset-4;
+  }
+  .card {
+    @apply rounded-[var(--radius-card)] bg-white p-5 shadow-[0_2px_0_rgba(20,83,45,0.08),0_8px_24px_rgba(20,83,45,0.06)] ring-1 ring-forest-900/5;
+  }
+  .kid-heading {
+    @apply font-display text-3xl font-extrabold leading-tight text-forest-900;
+  }
+  .parent-heading {
+    @apply font-display text-2xl font-bold leading-tight text-forest-900;
+  }
+  .field {
+    @apply min-h-12 w-full rounded-2xl border-2 border-slate-300 bg-white px-4 text-lg focus:border-forest-800 focus:outline-none;
+  }
+}
+
+/* Soft leaf-and-dot texture for kid screens (inline SVG, under 1 KB). */
+.bg-leaves {
+  background-color: var(--color-mint-50);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 120 120'%3E%3Cg fill='%2316a34a' fill-opacity='0.06'%3E%3Cpath d='M20 30c10-14 26-12 30-2-12 8-22 8-30 2z'/%3E%3Cpath d='M80 88c8-12 22-10 26-2-10 7-19 7-26 2z'/%3E%3Ccircle cx='96' cy='26' r='3'/%3E%3Ccircle cx='30' cy='96' r='2.5'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* ---------------------------------------------------------------------------
+ * Motion: only when the phone allows it (docs/design.md section 5.5).
+ * ------------------------------------------------------------------------- */
 @media (prefers-reduced-motion: no-preference) {
   @keyframes pip-bob {
     0%, 100% { transform: translateY(0); }
@@ -21,8 +103,40 @@
     20% { opacity: 1; }
     100% { transform: translateY(-36px); opacity: 0; }
   }
+  @keyframes rise-in {
+    0% { transform: translateY(8px); opacity: 0; }
+    100% { transform: translateY(0); opacity: 1; }
+  }
+  @keyframes wiggle {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-4deg); }
+    75% { transform: rotate(4deg); }
+  }
+  @keyframes leaf-fly {
+    0% { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+    100% { transform: translate(var(--fly-x, 40px), -90px) rotate(160deg); opacity: 0; }
+  }
+  @keyframes stamp {
+    0% { transform: scale(2.2) rotate(-18deg); opacity: 0; }
+    60% { transform: scale(0.92) rotate(-10deg); opacity: 1; }
+    100% { transform: scale(1) rotate(-10deg); opacity: 1; }
+  }
+  @keyframes zzz {
+    0% { transform: translate(0, 0); opacity: 0; }
+    30% { opacity: 1; }
+    100% { transform: translate(14px, -26px); opacity: 0; }
+  }
   .pip-hello { animation: pip-bob 1.6s ease-in-out 3; }
   .pip-celebrate { animation: pip-hop 0.7s ease-in-out 3; }
   .pop-in { animation: pop-in 0.45s ease-out both; }
   .float-up { animation: float-up 1.4s ease-out 2 both; }
+  .rise-in { animation: rise-in 0.2s ease-out both; }
+  .wiggle { animation: wiggle 0.9s ease-in-out 3; }
+  .leaf-fly { animation: leaf-fly 0.8s ease-out both; }
+  .stamp { animation: stamp 0.45s ease-out both; }
+  .zzz { animation: zzz 2.4s ease-in-out infinite; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .stamp { transform: rotate(-10deg); }
+  .leaf-fly { opacity: 0; }
 }
