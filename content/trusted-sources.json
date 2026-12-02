@@ -1,0 +1,8 @@
+[
+  { "subject": "Birds", "sources": ["Salim Ali, The Book of Indian Birds (BNHS)", "Grimmett, Inskipp & Inskipp, Birds of the Indian Subcontinent", "eBird / Bird Count India (which birds live in Pune)"] },
+  { "subject": "Butterflies and insects", "sources": ["Kehimkar, The Book of Indian Butterflies (BNHS)", "Kunte, Butterflies of Peninsular India", "Butterflies of India (ifoundbutterflies.org)"] },
+  { "subject": "Plants and trees", "sources": ["Ingalhalikar, Flowers of Sahyadri", "Flowers of India (flowersofindia.net)", "Botanical Survey of India checklists"] },
+  { "subject": "Animals and reptiles", "sources": ["Zoological Survey of India", "India Biodiversity Portal", "Whitaker & Captain, Snakes of India"] },
+  { "subject": "Safety", "sources": ["National Poisons Information Centre (AIIMS)", "India's national snakebite management protocol", "Every safety fact needs two sources"] },
+  { "subject": "Maths and science (coming soon)", "sources": ["NCERT textbooks (classes 1 to 5)", "National Curriculum Framework 2023", "NIPUN Bharat numeracy goals"] }
+]

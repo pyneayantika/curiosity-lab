@@ -29,6 +29,9 @@ export default async function ParentHomePage() {
         </>
       )}
       <InstallTip />
+      <ButtonLink href="/how-we-check" variant="secondary">
+        How we check facts
+      </ButtonLink>
       <form action={signOut} className="mt-6">
         <button
           type="submit"

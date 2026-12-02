@@ -4,7 +4,7 @@ import { describe, expect, it } from "vitest";
 import { ALL_SPARKS } from "@/lib/content/sparks";
 import { ALL_SPECIES, findSpecies } from "@/lib/content/species";
 import { needsSafetyLine } from "@/lib/content/today";
-import { showDrafts, visible } from "@/lib/content/visibility";
+
 
 /** Phrases the AI rules ban (docs/ai-safety.md section 4). Content must not use them either. */
 const BANNED_PHRASES = ["safe to eat", "edible", "you can touch", "pick it up", "harmless", "safe to touch"];
@@ -33,8 +33,7 @@ describe("species.json", () => {
 
   it("gives a reason for every risky species, and none for safe ones", () => {
     for (const s of ALL_SPECIES) {
-      expect(s.risk ? s.risk_reason : null, s.id).toBe(s.risk_reason);
-      if (s.risk) expect(s.risk_reason, s.id).toBeTruthy();
+      expect(s.risk_reason !== null, s.id).toBe(s.risk);
     }
   });
 
@@ -46,7 +45,7 @@ describe("species.json", () => {
 
   it("never uses banned phrases in facts", () => {
     for (const s of ALL_SPECIES) {
-      const text = allText(...s.facts);
+      const text = allText(...s.facts.map((f) => f.text), s.risk_reason?.text ?? "");
       for (const phrase of BANNED_PHRASES) expect(text, `${s.id}: "${phrase}"`).not.toContain(phrase);
     }
   });
@@ -83,23 +82,5 @@ describe("Sparks", () => {
     }
     expect(needsSafetyLine(ALL_SPARKS.find((s) => s.id === "bee-and-hibiscus")!)).toBe(true);
     expect(needsSafetyLine(ALL_SPARKS.find((s) => s.id === "sparrow-chatter")!)).toBe(false);
-  });
-});
-
-describe("review gate", () => {
-  const items = [
-    { id: "a", review: { status: "draft" as const } },
-    { id: "b", review: { status: "reviewed" as const } },
-  ];
-
-  it("live app shows only reviewed content", () => {
-    expect(showDrafts("production")).toBe(false);
-    expect(visible(items, showDrafts("production")).map((i) => i.id)).toEqual(["b"]);
-  });
-
-  it("previews and local development also show drafts", () => {
-    expect(showDrafts("preview")).toBe(true);
-    expect(showDrafts(undefined)).toBe(true);
-    expect(visible(items, true).map((i) => i.id)).toEqual(["a", "b"]);
   });
 });

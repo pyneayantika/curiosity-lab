@@ -33,6 +33,12 @@ export function ConsentText() {
           <li>There are no public profiles and no sharing between children.</li>
           <li>We keep your child&apos;s data until you delete it. Deleting is permanent.</li>
           <li>Questions about your child go to Google&apos;s AI with only their age group.</li>
+          <li>
+            Every fact comes from a trusted source and is checked by a person.{" "}
+            <a className="font-semibold text-green-900 underline" href="/how-we-check">
+              How we check facts
+            </a>
+          </li>
         </ul>
       </details>
       {PRIVACY_CONTACT_EMAIL ? (

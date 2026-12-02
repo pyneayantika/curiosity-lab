@@ -9,9 +9,24 @@
     },
     "kind": "bird",
     "facts": [
-      "House sparrows like to live near people.",
-      "Male sparrows have a black patch on their throat.",
-      "They love to take dust baths to keep their feathers clean."
+      {
+        "text": "House sparrows like to live near people.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Male sparrows have a black patch on their throat.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They love to take dust baths to keep their feathers clean.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -19,9 +34,10 @@
       "grass-seeds-generic"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -34,9 +50,24 @@
     },
     "kind": "bird",
     "facts": [
-      "Crows are very clever birds.",
-      "A house crow has a grey neck and a black body.",
-      "Crows call to each other to share news."
+      {
+        "text": "Crows are very clever birds.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "A house crow has a grey neck and a black body.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Crows call to each other to share news.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -44,9 +75,10 @@
       "asian-koel"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -59,9 +91,24 @@
     },
     "kind": "bird",
     "facts": [
-      "Mynas have yellow skin around their eyes.",
-      "They walk on the ground instead of hopping.",
-      "Mynas can copy many different sounds."
+      {
+        "text": "Mynas have yellow skin around their eyes.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They walk on the ground instead of hopping.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Mynas can copy many different sounds.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -69,9 +116,10 @@
       "field-grasshopper"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -84,9 +132,24 @@
     },
     "kind": "bird",
     "facts": [
-      "It has a small crest on its head, like a tiny hat.",
-      "Look for a red patch under its tail.",
-      "Bulbuls love to eat small fruits and berries."
+      {
+        "text": "It has a small crest on its head, like a tiny hat.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Look for a red patch under its tail.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Bulbuls love to eat small fruits and berries.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -95,9 +158,10 @@
       "neem"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -110,17 +174,33 @@
     },
     "kind": "bird",
     "facts": [
-      "It has a tall, pointed crest on its head.",
-      "It has a red patch near each eye, like whiskers.",
-      "It sings cheerful, bubbly songs."
+      {
+        "text": "It has a tall, pointed crest on its head.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It has a red patch near each eye, like whiskers.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It sings cheerful, bubbly songs.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -133,9 +213,24 @@
     },
     "kind": "bird",
     "facts": [
-      "The koel's song sounds like 'ko-el, ko-el'.",
-      "Male koels are shiny black with red eyes.",
-      "Koels sing most in the hot months before the rains."
+      {
+        "text": "The koel's song sounds like 'ko-el, ko-el'.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Male koels are shiny black with red eyes.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Koels sing most in the hot months before the rains.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -144,9 +239,10 @@
       "mango"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -159,9 +255,24 @@
     },
     "kind": "bird",
     "facts": [
-      "Parakeets are bright green with a red, curved beak.",
-      "Males have a dark ring around their neck.",
-      "They fly in noisy groups."
+      {
+        "text": "Parakeets are bright green with a red, curved beak.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Males have a dark ring around their neck.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They fly in noisy groups.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -170,9 +281,10 @@
       "mango"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -185,17 +297,33 @@
     },
     "kind": "bird",
     "facts": [
-      "Pigeons can find their way home from very far away.",
-      "Their necks shine green and purple in the sun.",
-      "They nod their heads when they walk."
+      {
+        "text": "Pigeons can find their way home from very far away.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Their necks shine green and purple in the sun.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They nod their heads when they walk.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -208,9 +336,24 @@
     },
     "kind": "bird",
     "facts": [
-      "It has a pattern of white spots on the back of its neck.",
-      "Its soft call sounds like 'croo-croo-croo'.",
-      "Doves often walk on the ground looking for seeds."
+      {
+        "text": "It has a pattern of white spots on the back of its neck.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its soft call sounds like 'croo-croo-croo'.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Doves often walk on the ground looking for seeds.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -218,9 +361,10 @@
       "grass-seeds-generic"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -233,9 +377,24 @@
     },
     "kind": "bird",
     "facts": [
-      "Sunbirds are tiny birds with long, curved beaks.",
-      "They drink nectar from flowers.",
-      "Male purple sunbirds shine dark purple in the sun."
+      {
+        "text": "Sunbirds are tiny birds with long, curved beaks.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They drink nectar from flowers.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Male purple sunbirds shine dark purple in the sun.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -244,9 +403,10 @@
       "ixora"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -259,17 +419,33 @@
     },
     "kind": "bird",
     "facts": [
-      "Tailorbirds sew leaves together to make a nest.",
-      "They often hold their tail straight up.",
-      "They are small but have a very loud call."
+      {
+        "text": "Tailorbirds sew leaves together to make a nest.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They often hold their tail straight up.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They are small but have a very loud call.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -282,17 +458,33 @@
     },
     "kind": "bird",
     "facts": [
-      "It is black and white, and often lifts its tail.",
-      "It is one of the best singers in the city.",
-      "It likes to sing from a high, open perch."
+      {
+        "text": "It is black and white, and often lifts its tail.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It is one of the best singers in the city.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It likes to sing from a high, open perch.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -305,17 +497,33 @@
     },
     "kind": "bird",
     "facts": [
-      "Black kites glide in circles high in the sky.",
-      "Their tail has a small V-shaped notch.",
-      "They rarely flap; they ride on warm air."
+      {
+        "text": "Black kites glide in circles high in the sky.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Their tail has a small V-shaped notch.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They rarely flap; they ride on warm air.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -328,9 +536,24 @@
     },
     "kind": "bird",
     "facts": [
-      "Cattle egrets are white birds that walk near cows and buffaloes.",
-      "They catch insects that jump up from the grass.",
-      "In summer they get orange feathers on their head."
+      {
+        "text": "Cattle egrets are white birds that walk near cows and buffaloes.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They catch insects that jump up from the grass.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "In summer they get orange feathers on their head.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -338,9 +561,10 @@
       "field-grasshopper"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -353,9 +577,24 @@
     },
     "kind": "bird",
     "facts": [
-      "It has a bright blue back and a big red beak.",
-      "It has a white patch on its chest.",
-      "It sits still, then dives to catch its food."
+      {
+        "text": "It has a bright blue back and a big red beak.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It has a white patch on its chest.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It sits still, then dives to catch its food.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -363,9 +602,10 @@
       "common-indian-toad"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -378,17 +618,33 @@
     },
     "kind": "bird",
     "facts": [
-      "It has red eyes and chestnut-brown wings.",
-      "Its deep call sounds like 'hoop-hoop-hoop'.",
-      "It walks through bushes more than it flies."
+      {
+        "text": "It has red eyes and chestnut-brown wings.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its deep call sounds like 'hoop-hoop-hoop'.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It walks through bushes more than it flies.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -401,17 +657,33 @@
     },
     "kind": "bird",
     "facts": [
-      "It has a red patch of skin in front of its eyes.",
-      "Its loud call sounds like 'did-he-do-it'.",
-      "It lays its eggs on bare ground."
+      {
+        "text": "It has a red patch of skin in front of its eyes.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its loud call sounds like 'did-he-do-it'.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It lays its eggs on bare ground.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -424,9 +696,24 @@
     },
     "kind": "bird",
     "facts": [
-      "Spotted owlets are small owls with big yellow eyes.",
-      "They come out at dusk to hunt.",
-      "They are covered in little white spots."
+      {
+        "text": "Spotted owlets are small owls with big yellow eyes.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They come out at dusk to hunt.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They are covered in little white spots.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -434,9 +721,10 @@
       "field-cricket"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -449,17 +737,33 @@
     },
     "kind": "bird",
     "facts": [
-      "The peacock is India's national bird.",
-      "Only the males have the long, shiny tail feathers.",
-      "Peafowl sleep up in tall trees at night."
+      {
+        "text": "The peacock is India's national bird.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Only the males have the long, shiny tail feathers.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Peafowl sleep up in tall trees at night.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -472,9 +776,24 @@
     },
     "kind": "bird",
     "facts": [
-      "Its call sounds like someone tapping metal: 'tuk-tuk-tuk'.",
-      "It has a red forehead and a green body.",
-      "It loves figs from peepal and banyan trees."
+      {
+        "text": "Its call sounds like someone tapping metal: 'tuk-tuk-tuk'.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It has a red forehead and a green body.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It loves figs from peepal and banyan trees.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -483,9 +802,10 @@
       "peepal"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -498,17 +818,33 @@
     },
     "kind": "bird",
     "facts": [
-      "Prinias are small birds with long tails.",
-      "They flick their tail up and down.",
-      "They often sing from the top of a bush."
+      {
+        "text": "Prinias are small birds with long tails.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They flick their tail up and down.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They often sing from the top of a bush.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -521,9 +857,24 @@
     },
     "kind": "bird",
     "facts": [
-      "Drongos are shiny black with a forked tail.",
-      "They catch insects in the air.",
-      "They are brave and chase away bigger birds."
+      {
+        "text": "Drongos are shiny black with a forked tail.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They catch insects in the air.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They are brave and chase away bigger birds.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -532,9 +883,10 @@
       "field-grasshopper"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -547,17 +899,33 @@
     },
     "kind": "bird",
     "facts": [
-      "Babblers live in noisy family groups.",
-      "People sometimes call them 'seven sisters'.",
-      "They hop on the ground, turning over leaves."
+      {
+        "text": "Babblers live in noisy family groups.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "People sometimes call them 'seven sisters'.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They hop on the ground, turning over leaves.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -570,17 +938,33 @@
     },
     "kind": "bird",
     "facts": [
-      "The male is black with a white patch on its wing.",
-      "It has a rusty-red patch under its tail.",
-      "It often holds its tail straight up."
+      {
+        "text": "The male is black with a white patch on its wing.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It has a rusty-red patch under its tail.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It often holds its tail straight up.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -593,9 +977,24 @@
     },
     "kind": "bird",
     "facts": [
-      "Munias are tiny birds with thick, strong beaks.",
-      "Their chest has a pattern like fish scales.",
-      "They live in small flocks and eat grass seeds."
+      {
+        "text": "Munias are tiny birds with thick, strong beaks.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Their chest has a pattern like fish scales.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They live in small flocks and eat grass seeds.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -603,9 +1002,10 @@
       "grass-seeds-generic"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -618,9 +1018,24 @@
     },
     "kind": "bird",
     "facts": [
-      "Swifts spend almost all day flying.",
-      "They have long, thin wings shaped like a boomerang.",
-      "They often nest on palm leaves."
+      {
+        "text": "Swifts spend almost all day flying.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They have long, thin wings shaped like a boomerang.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They often nest on palm leaves.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -628,9 +1043,10 @@
       "coconut-palm"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -643,21 +1059,42 @@
     },
     "kind": "insect",
     "facts": [
-      "Honey bees make honey from flower nectar.",
-      "Bees do a 'waggle dance' to tell friends where flowers are.",
-      "Bees carry pollen on their back legs."
+      {
+        "text": "Honey bees make honey from flower nectar.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Bees do a 'waggle dance' to tell friends where flowers are.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Bees carry pollen on their back legs.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It can sting.",
+    "risk_reason": {
+      "text": "It can sting.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [
       "drumstick-tree",
       "hibiscus",
       "marigold"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -670,19 +1107,40 @@
     },
     "kind": "insect",
     "facts": [
-      "Carpenter bees are big, shiny black bees.",
-      "They make their homes inside dry wood.",
-      "They make a loud buzz when they fly."
+      {
+        "text": "Carpenter bees are big, shiny black bees.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They make their homes inside dry wood.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They make a loud buzz when they fly.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It can sting.",
+    "risk_reason": {
+      "text": "It can sting.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [
       "drumstick-tree"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -695,17 +1153,38 @@
     },
     "kind": "insect",
     "facts": [
-      "Paper wasps build nests that look like paper.",
-      "They chew wood to make the paper.",
-      "Their nests have many little rooms."
+      {
+        "text": "Paper wasps build nests that look like paper.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They chew wood to make the paper.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Their nests have many little rooms.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It can sting.",
+    "risk_reason": {
+      "text": "It can sting.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -718,17 +1197,38 @@
     },
     "kind": "insect",
     "facts": [
-      "Ants leave a smell trail for their friends to follow.",
-      "An ant can carry things much heavier than itself.",
-      "Ants live together in big groups called colonies."
+      {
+        "text": "Ants leave a smell trail for their friends to follow.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "An ant can carry things much heavier than itself.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Ants live together in big groups called colonies.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It can bite.",
+    "risk_reason": {
+      "text": "It can bite.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -741,19 +1241,40 @@
     },
     "kind": "insect",
     "facts": [
-      "Weaver ants build nests by joining leaves together.",
-      "They use silk from their babies to glue leaves.",
-      "They live high up in trees."
+      {
+        "text": "Weaver ants build nests by joining leaves together.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They use silk from their babies to glue leaves.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They live high up in trees.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It can bite.",
+    "risk_reason": {
+      "text": "It can bite.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [
       "mango"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -766,17 +1287,33 @@
     },
     "kind": "insect",
     "facts": [
-      "Termites eat dead wood and dry leaves.",
-      "Some termites build tall mounds of mud.",
-      "Termites help turn old plants back into soil."
+      {
+        "text": "Termites eat dead wood and dry leaves.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Some termites build tall mounds of mud.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Termites help turn old plants back into soil.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -789,9 +1326,24 @@
     },
     "kind": "insect",
     "facts": [
-      "Dragonflies have four see-through wings.",
-      "Their big eyes can see almost all around them.",
-      "Baby dragonflies live in water."
+      {
+        "text": "Dragonflies have four see-through wings.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Their big eyes can see almost all around them.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Baby dragonflies live in water.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -799,9 +1351,10 @@
       "black-drongo"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -814,17 +1367,33 @@
     },
     "kind": "insect",
     "facts": [
-      "Damselflies look like thin dragonflies.",
-      "They fold their wings over their back when they rest.",
-      "They live near ponds and wet places."
+      {
+        "text": "Damselflies look like thin dragonflies.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They fold their wings over their back when they rest.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They live near ponds and wet places.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -837,9 +1406,24 @@
     },
     "kind": "insect",
     "facts": [
-      "Grasshoppers can jump many times their own length.",
-      "They make sounds by rubbing their legs on their wings.",
-      "Their ears are on their tummy!"
+      {
+        "text": "Grasshoppers can jump many times their own length.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They make sounds by rubbing their legs on their wings.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Their ears are on their tummy!",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -850,9 +1434,10 @@
       "garden-lizard"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -865,9 +1450,24 @@
     },
     "kind": "insect",
     "facts": [
-      "Crickets chirp by rubbing their wings together.",
-      "They chirp more on warm nights.",
-      "Only the male crickets sing."
+      {
+        "text": "Crickets chirp by rubbing their wings together.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They chirp more on warm nights.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Only the male crickets sing.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -875,9 +1475,10 @@
       "spotted-owlet"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -890,17 +1491,33 @@
     },
     "kind": "insect",
     "facts": [
-      "A mantis holds its front legs like it is praying.",
-      "It can turn its head to look over its shoulder.",
-      "It stays very still and waits for insects."
+      {
+        "text": "A mantis holds its front legs like it is praying.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It can turn its head to look over its shoulder.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It stays very still and waits for insects.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -913,9 +1530,24 @@
     },
     "kind": "insect",
     "facts": [
-      "Ladybirds are small, round, and often red with spots.",
-      "They eat tiny insects called aphids that harm plants.",
-      "Gardeners are happy to see ladybirds."
+      {
+        "text": "Ladybirds are small, round, and often red with spots.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They eat tiny insects called aphids that harm plants.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Gardeners are happy to see ladybirds.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -923,9 +1555,10 @@
       "hibiscus"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -938,17 +1571,33 @@
     },
     "kind": "insect",
     "facts": [
-      "Fireflies make their own light.",
-      "They flash to talk to other fireflies.",
-      "They glow most just after the rains."
+      {
+        "text": "Fireflies make their own light.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They flash to talk to other fireflies.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They glow most just after the rains.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -961,9 +1610,24 @@
     },
     "kind": "insect",
     "facts": [
-      "Flies taste with their feet.",
-      "Their big eyes are made of thousands of tiny eyes.",
-      "Flies can carry germs, so we cover our food."
+      {
+        "text": "Flies taste with their feet.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Their big eyes are made of thousands of tiny eyes.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Flies can carry germs, so we cover our food.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -971,9 +1635,10 @@
       "house-gecko"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -986,20 +1651,41 @@
     },
     "kind": "insect",
     "facts": [
-      "Baby mosquitoes grow in still water.",
-      "Only female mosquitoes bite.",
-      "Emptying water from pots stops mosquitoes from growing."
+      {
+        "text": "Baby mosquitoes grow in still water.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Only female mosquitoes bite.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Emptying water from pots stops mosquitoes from growing.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It can bite.",
+    "risk_reason": {
+      "text": "It can bite.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [
       "common-indian-toad",
       "house-gecko"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1012,17 +1698,33 @@
     },
     "kind": "insect",
     "facts": [
-      "Cicadas make a loud, buzzing song in trees.",
-      "Young cicadas live under the ground for a long time.",
-      "You hear them more often than you see them."
+      {
+        "text": "Cicadas make a loud, buzzing song in trees.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Young cicadas live under the ground for a long time.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "You hear them more often than you see them.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1035,17 +1737,33 @@
     },
     "kind": "insect",
     "facts": [
-      "Stick insects look just like twigs.",
-      "They stay very still so birds cannot find them.",
-      "They eat leaves at night."
+      {
+        "text": "Stick insects look just like twigs.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They stay very still so birds cannot find them.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They eat leaves at night.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1058,17 +1776,38 @@
     },
     "kind": "insect",
     "facts": [
-      "Some caterpillars are covered in long hairs.",
-      "The hairs protect them from birds.",
-      "One day a caterpillar will turn into a moth or butterfly."
+      {
+        "text": "Some caterpillars are covered in long hairs.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "The hairs protect them from birds.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "One day a caterpillar will turn into a moth or butterfly.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "Its hairs can make skin itchy and sore.",
+    "risk_reason": {
+      "text": "Its hairs can make skin itchy and sore.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1081,21 +1820,42 @@
     },
     "kind": "insect",
     "facts": [
-      "Caterpillars eat leaves all day long to grow.",
-      "They change their skin many times as they grow.",
-      "Holes in leaves can be a sign a caterpillar is near."
+      {
+        "text": "Caterpillars eat leaves all day long to grow.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They change their skin many times as they grow.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Holes in leaves can be a sign a caterpillar is near.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "Some caterpillars can make skin itchy.",
+    "risk_reason": {
+      "text": "Some caterpillars can make skin itchy.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [
       "common-mormon",
       "curry-leaf",
       "lime-butterfly"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1108,9 +1868,24 @@
     },
     "kind": "insect",
     "facts": [
-      "Its caterpillars eat the leaves of lemon and orange plants.",
-      "It has yellow and black patterns on its wings.",
-      "Young caterpillars look like bird droppings to stay safe."
+      {
+        "text": "Its caterpillars eat the leaves of lemon and orange plants.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It has yellow and black patterns on its wings.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Young caterpillars look like bird droppings to stay safe.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -1119,9 +1894,10 @@
       "lemon-plant"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1134,9 +1910,24 @@
     },
     "kind": "insect",
     "facts": [
-      "It is a big black butterfly with white spots.",
-      "Its caterpillars eat curry leaves and lemon leaves.",
-      "Some females look like other butterflies to fool birds."
+      {
+        "text": "It is a big black butterfly with white spots.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its caterpillars eat curry leaves and lemon leaves.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Some females look like other butterflies to fool birds.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -1146,9 +1937,10 @@
       "lemon-plant"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1161,9 +1953,24 @@
     },
     "kind": "insect",
     "facts": [
-      "It is an orange butterfly with black edges and white spots.",
-      "Birds stay away because it tastes bad to them.",
-      "Its caterpillars feed on the crown flower plant."
+      {
+        "text": "It is an orange butterfly with black edges and white spots.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Birds stay away because it tastes bad to them.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its caterpillars feed on the crown flower plant.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -1171,9 +1978,10 @@
       "crown-flower"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1186,9 +1994,24 @@
     },
     "kind": "insect",
     "facts": [
-      "It is a dark brown butterfly with white spots on the edges.",
-      "It flies slowly because birds leave it alone.",
-      "Its caterpillars eat oleander leaves."
+      {
+        "text": "It is a dark brown butterfly with white spots on the edges.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It flies slowly because birds leave it alone.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its caterpillars eat oleander leaves.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -1196,9 +2019,10 @@
       "oleander"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1211,9 +2035,24 @@
     },
     "kind": "insect",
     "facts": [
-      "It is a small, bright yellow butterfly.",
-      "It flies low over grass.",
-      "It often sips water from damp ground."
+      {
+        "text": "It is a small, bright yellow butterfly.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It flies low over grass.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It often sips water from damp ground.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -1221,9 +2060,10 @@
       "tridax-daisy"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1236,17 +2076,33 @@
     },
     "kind": "insect",
     "facts": [
-      "It has pale blue patterns on dark wings.",
-      "Many blue tigers travel together at certain times of year.",
-      "It likes to sip nectar from flowers."
+      {
+        "text": "It has pale blue patterns on dark wings.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Many blue tigers travel together at certain times of year.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It likes to sip nectar from flowers.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1259,17 +2115,33 @@
     },
     "kind": "insect",
     "facts": [
-      "Its underwings are yellow with bright red spots.",
-      "It flies high around treetops.",
-      "Its bright colours warn birds to stay away."
+      {
+        "text": "Its underwings are yellow with bright red spots.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It flies high around treetops.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its bright colours warn birds to stay away.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1282,17 +2154,38 @@
     },
     "kind": "minibeast",
     "facts": [
-      "Snails carry their home on their back.",
-      "They leave a shiny, slimy trail.",
-      "Snails come out after rain or watering."
+      {
+        "text": "Snails carry their home on their back.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They leave a shiny, slimy trail.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Snails come out after rain or watering.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "Snails can carry germs. Wash hands if you are near them.",
+    "risk_reason": {
+      "text": "Snails can carry germs. Wash hands if you are near them.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1305,17 +2198,38 @@
     },
     "kind": "minibeast",
     "facts": [
-      "It is a very big snail with a tall, pointed shell.",
-      "It eats many kinds of garden plants.",
-      "It came to India from far away."
+      {
+        "text": "It is a very big snail with a tall, pointed shell.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It eats many kinds of garden plants.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It came to India from far away.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It can carry germs that make people sick.",
+    "risk_reason": {
+      "text": "It can carry germs that make people sick.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1328,17 +2242,33 @@
     },
     "kind": "minibeast",
     "facts": [
-      "Earthworms make soil healthy for plants.",
-      "They have no eyes but can feel light.",
-      "They come up when the ground is very wet."
+      {
+        "text": "Earthworms make soil healthy for plants.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They have no eyes but can feel light.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They come up when the ground is very wet.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1351,17 +2281,38 @@
     },
     "kind": "minibeast",
     "facts": [
-      "Orb-weavers make round webs like wheels.",
-      "They often build a new web every day.",
-      "Spider silk is very strong for its size."
+      {
+        "text": "Orb-weavers make round webs like wheels.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They often build a new web every day.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Spider silk is very strong for its size.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It can bite.",
+    "risk_reason": {
+      "text": "It can bite.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1374,17 +2325,38 @@
     },
     "kind": "minibeast",
     "facts": [
-      "Jumping spiders have big front eyes.",
-      "They jump to catch insects instead of using a web.",
-      "They can see very well."
+      {
+        "text": "Jumping spiders have big front eyes.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They jump to catch insects instead of using a web.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They can see very well.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It can bite.",
+    "risk_reason": {
+      "text": "It can bite.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1397,17 +2369,38 @@
     },
     "kind": "minibeast",
     "facts": [
-      "Centipedes have one pair of legs on each body part.",
-      "They hide under stones and leaves in the day.",
-      "They hunt small insects at night."
+      {
+        "text": "Centipedes have one pair of legs on each body part.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They hide under stones and leaves in the day.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They hunt small insects at night.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It can bite.",
+    "risk_reason": {
+      "text": "It can bite.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1420,17 +2413,38 @@
     },
     "kind": "minibeast",
     "facts": [
-      "Millipedes have two pairs of legs on each body part.",
-      "They curl into a spiral when scared.",
-      "They eat dead leaves and help make soil."
+      {
+        "text": "Millipedes have two pairs of legs on each body part.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They curl into a spiral when scared.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They eat dead leaves and help make soil.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It can leave a liquid that hurts skin and eyes.",
+    "risk_reason": {
+      "text": "It can leave a liquid that hurts skin and eyes.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1443,17 +2457,38 @@
     },
     "kind": "minibeast",
     "facts": [
-      "Scorpions have a curved tail with a stinger.",
-      "They hide in cracks and under stones in the day.",
-      "They glow under special purple light."
+      {
+        "text": "Scorpions have a curved tail with a stinger.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They hide in cracks and under stones in the day.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They glow under special purple light.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It can sting.",
+    "risk_reason": {
+      "text": "It can sting.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1466,20 +2501,41 @@
     },
     "kind": "reptile",
     "facts": [
-      "Geckos can walk up walls and on ceilings.",
-      "They come out at night to catch insects near lights.",
-      "A gecko can drop its tail to escape, then grow a new one."
+      {
+        "text": "Geckos can walk up walls and on ceilings.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They come out at night to catch insects near lights.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "A gecko can drop its tail to escape, then grow a new one.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It can bite.",
+    "risk_reason": {
+      "text": "It can bite.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [
       "housefly",
       "mosquito"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1492,19 +2548,40 @@
     },
     "kind": "reptile",
     "facts": [
-      "Males can turn their head bright red or orange.",
-      "They sit on fences and tree trunks in the sun.",
-      "They nod their heads to signal to others."
+      {
+        "text": "Males can turn their head bright red or orange.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They sit on fences and tree trunks in the sun.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They nod their heads to signal to others.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It can bite.",
+    "risk_reason": {
+      "text": "It can bite.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [
       "field-grasshopper"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1517,17 +2594,38 @@
     },
     "kind": "reptile",
     "facts": [
-      "Rat snakes are long and fast.",
-      "They help people by eating rats.",
-      "They often move in the daytime."
+      {
+        "text": "Rat snakes are long and fast.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They help people by eating rats.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They often move in the daytime.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "All snakes should be left alone. Move away and tell a grown-up.",
+    "risk_reason": {
+      "text": "All snakes should be left alone. Move away and tell a grown-up.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1540,17 +2638,38 @@
     },
     "kind": "reptile",
     "facts": [
-      "Cobras spread a hood when they feel scared.",
-      "The hood has a pattern like a pair of glasses.",
-      "Cobras are dangerous and must be left alone."
+      {
+        "text": "Cobras spread a hood when they feel scared.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "The hood has a pattern like a pair of glasses.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Cobras are dangerous and must be left alone.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It is venomous. Move away at once and tell a grown-up.",
+    "risk_reason": {
+      "text": "It is venomous. Move away at once and tell a grown-up.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1563,20 +2682,41 @@
     },
     "kind": "amphibian",
     "facts": [
-      "Toads have bumpy, dry skin.",
-      "They come out on rainy nights to catch insects.",
-      "Toads lay long strings of eggs in water."
+      {
+        "text": "Toads have bumpy, dry skin.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They come out on rainy nights to catch insects.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Toads lay long strings of eggs in water.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "Its skin makes a liquid that can hurt eyes and mouth.",
+    "risk_reason": {
+      "text": "Its skin makes a liquid that can hurt eyes and mouth.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [
       "mosquito",
       "white-throated-kingfisher"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1589,17 +2729,38 @@
     },
     "kind": "amphibian",
     "facts": [
-      "Male bullfrogs turn bright yellow in the rainy season.",
-      "They have big blue sacs that puff out when they call.",
-      "They are big frogs that live near ponds."
+      {
+        "text": "Male bullfrogs turn bright yellow in the rainy season.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They have big blue sacs that puff out when they call.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They are big frogs that live near ponds.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "Leave frogs alone. Wash hands if you are near them.",
+    "risk_reason": {
+      "text": "Leave frogs alone. Wash hands if you are near them.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1612,20 +2773,41 @@
     },
     "kind": "mammal",
     "facts": [
-      "Palm squirrels have three white stripes on their back.",
-      "They squeak and flick their tail when they feel unsafe.",
-      "They hold food in their front paws to eat."
+      {
+        "text": "Palm squirrels have three white stripes on their back.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They squeak and flick their tail when they feel unsafe.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They hold food in their front paws to eat.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It can bite.",
+    "risk_reason": {
+      "text": "It can bite.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [
       "guava",
       "peepal"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1638,17 +2820,38 @@
     },
     "kind": "mammal",
     "facts": [
-      "Bonnet macaques have hair on their head shaped like a cap.",
-      "They live in big family groups.",
-      "They are clever and can open bags to find food."
+      {
+        "text": "Bonnet macaques have hair on their head shaped like a cap.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They live in big family groups.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They are clever and can open bags to find food.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "Monkeys can bite. Keep away and do not show food.",
+    "risk_reason": {
+      "text": "Monkeys can bite. Keep away and do not show food.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1661,20 +2864,41 @@
     },
     "kind": "mammal",
     "facts": [
-      "Flying foxes are big bats that eat fruit.",
-      "They hang upside down in trees during the day.",
-      "They help new trees grow by spreading seeds."
+      {
+        "text": "Flying foxes are big bats that eat fruit.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They hang upside down in trees during the day.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They help new trees grow by spreading seeds.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "Bats can carry germs. Never go near one.",
+    "risk_reason": {
+      "text": "Bats can carry germs. Never go near one.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [
       "banyan",
       "mango"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1687,17 +2911,38 @@
     },
     "kind": "mammal",
     "facts": [
-      "Mongooses are fast and brave.",
-      "They have a long, bushy tail.",
-      "They hunt insects, rats and even snakes."
+      {
+        "text": "Mongooses are fast and brave.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They have a long, bushy tail.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They hunt insects, rats and even snakes.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It can bite.",
+    "risk_reason": {
+      "text": "It can bite.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1710,17 +2955,38 @@
     },
     "kind": "mammal",
     "facts": [
-      "Hares have long ears and strong back legs.",
-      "They rest in shallow dips in the grass during the day.",
-      "They can run very fast in zig-zags."
+      {
+        "text": "Hares have long ears and strong back legs.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They rest in shallow dips in the grass during the day.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They can run very fast in zig-zags.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It can bite.",
+    "risk_reason": {
+      "text": "It can bite.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1733,9 +2999,24 @@
     },
     "kind": "tree",
     "facts": [
-      "Neem leaves taste very bitter.",
-      "Neem trees give cool shade in hot weather.",
-      "Many birds rest in neem trees."
+      {
+        "text": "Neem leaves taste very bitter.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Neem trees give cool shade in hot weather.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Many birds rest in neem trees.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -1743,9 +3024,10 @@
       "red-vented-bulbul"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1758,9 +3040,24 @@
     },
     "kind": "tree",
     "facts": [
-      "Peepal leaves are shaped like a heart with a long tip.",
-      "The leaves flutter in even a gentle breeze.",
-      "Birds love its small figs."
+      {
+        "text": "Peepal leaves are shaped like a heart with a long tip.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "The leaves flutter in even a gentle breeze.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Birds love its small figs.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -1769,9 +3066,10 @@
       "palm-squirrel"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1784,9 +3082,24 @@
     },
     "kind": "tree",
     "facts": [
-      "Banyan trees grow roots that hang down from their branches.",
-      "One banyan can grow as big as a whole garden.",
-      "It is India's national tree."
+      {
+        "text": "Banyan trees grow roots that hang down from their branches.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "One banyan can grow as big as a whole garden.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It is India's national tree.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -1795,9 +3108,10 @@
       "fruit-bat"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1810,9 +3124,24 @@
     },
     "kind": "tree",
     "facts": [
-      "Young mango leaves are pink or red before turning green.",
-      "Mango trees flower in the cool season.",
-      "Many birds and bats visit mango trees."
+      {
+        "text": "Young mango leaves are pink or red before turning green.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Mango trees flower in the cool season.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Many birds and bats visit mango trees.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -1823,9 +3152,10 @@
       "rose-ringed-parakeet"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1838,17 +3168,33 @@
     },
     "kind": "tree",
     "facts": [
-      "Tamarind leaves are made of many tiny leaflets.",
-      "Its brown pods hang from the branches.",
-      "Tamarind leaves fold up at night."
+      {
+        "text": "Tamarind leaves are made of many tiny leaflets.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its brown pods hang from the branches.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Tamarind leaves fold up at night.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1861,17 +3207,33 @@
     },
     "kind": "tree",
     "facts": [
-      "Gulmohar has bright red-orange flowers in summer.",
-      "Its long, flat pods turn dark brown.",
-      "Its leaves look like soft feathers."
+      {
+        "text": "Gulmohar has bright red-orange flowers in summer.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its long, flat pods turn dark brown.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its leaves look like soft feathers.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1884,17 +3246,38 @@
     },
     "kind": "tree",
     "facts": [
-      "It has bright red flowers when its leaves fall.",
-      "Many birds come to drink from its flowers.",
-      "Its branches have small thorns."
+      {
+        "text": "It has bright red flowers when its leaves fall.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Many birds come to drink from its flowers.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its branches have small thorns.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It has thorns and its seeds can be harmful.",
+    "risk_reason": {
+      "text": "It has thorns and its seeds can be harmful.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1907,9 +3290,24 @@
     },
     "kind": "tree",
     "facts": [
-      "Its long pods look like drumsticks.",
-      "Its leaves are made of many small, round leaflets.",
-      "Bees visit its small white flowers."
+      {
+        "text": "Its long pods look like drumsticks.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its leaves are made of many small, round leaflets.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Bees visit its small white flowers.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -1918,9 +3316,10 @@
       "indian-honey-bee"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1933,19 +3332,40 @@
     },
     "kind": "tree",
     "facts": [
-      "Coconut palms have no branches, just a crown of big leaves.",
-      "A coconut can float in the sea for a long time.",
-      "Its leaves are used to make brooms."
+      {
+        "text": "Coconut palms have no branches, just a crown of big leaves.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "A coconut can float in the sea for a long time.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its leaves are used to make brooms.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "Coconuts can fall. Never stand under a coconut tree.",
+    "risk_reason": {
+      "text": "Coconuts can fall. Never stand under a coconut tree.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [
       "asian-palm-swift"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1958,17 +3378,38 @@
     },
     "kind": "tree",
     "facts": [
-      "Babool trees have long, sharp white thorns.",
-      "They have small, round yellow flowers.",
-      "They can grow in very dry places."
+      {
+        "text": "Babool trees have long, sharp white thorns.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They have small, round yellow flowers.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They can grow in very dry places.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It has sharp thorns.",
+    "risk_reason": {
+      "text": "It has sharp thorns.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -1981,17 +3422,33 @@
     },
     "kind": "tree",
     "facts": [
-      "Jamun fruits are dark purple.",
-      "Its leaves are shiny and smell nice when crushed.",
-      "Birds and bats love its fruit."
+      {
+        "text": "Jamun fruits are dark purple.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its leaves are shiny and smell nice when crushed.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Birds and bats love its fruit.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2004,17 +3461,33 @@
     },
     "kind": "tree",
     "facts": [
-      "The Ashoka tree has bunches of orange flowers.",
-      "Its young leaves hang down soft and pink.",
-      "It is often planted near temples and gardens."
+      {
+        "text": "The Ashoka tree has bunches of orange flowers.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its young leaves hang down soft and pink.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It is often planted near temples and gardens.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2027,17 +3500,33 @@
     },
     "kind": "tree",
     "facts": [
-      "Mast trees grow tall and thin, like a pillar.",
-      "Their wavy leaves hang down.",
-      "They are often planted in rows."
+      {
+        "text": "Mast trees grow tall and thin, like a pillar.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Their wavy leaves hang down.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They are often planted in rows.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2050,17 +3539,33 @@
     },
     "kind": "tree",
     "facts": [
-      "Rain tree leaves fold up in the evening and on cloudy days.",
-      "It grows into a giant umbrella shape.",
-      "Its fluffy pink flowers look like powder puffs."
+      {
+        "text": "Rain tree leaves fold up in the evening and on cloudy days.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It grows into a giant umbrella shape.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its fluffy pink flowers look like powder puffs.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2073,9 +3578,24 @@
     },
     "kind": "tree",
     "facts": [
-      "Guava trees have smooth bark that peels off.",
-      "Parakeets and squirrels love guavas.",
-      "Its flowers have many white threads."
+      {
+        "text": "Guava trees have smooth bark that peels off.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Parakeets and squirrels love guavas.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its flowers have many white threads.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -2084,9 +3604,10 @@
       "rose-ringed-parakeet"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2099,17 +3620,33 @@
     },
     "kind": "plant",
     "facts": [
-      "A banana plant is not really a tree; it has no wood.",
-      "Its leaves are huge and tear easily in the wind.",
-      "Bananas grow in big bunches."
+      {
+        "text": "A banana plant is not really a tree; it has no wood.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its leaves are huge and tear easily in the wind.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Bananas grow in big bunches.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2122,9 +3659,24 @@
     },
     "kind": "plant",
     "facts": [
-      "Hibiscus flowers come in red, pink, yellow and white.",
-      "Each flower lasts for only about a day.",
-      "Bees and sunbirds visit hibiscus flowers."
+      {
+        "text": "Hibiscus flowers come in red, pink, yellow and white.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Each flower lasts for only about a day.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Bees and sunbirds visit hibiscus flowers.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -2134,9 +3686,10 @@
       "purple-sunbird"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2149,9 +3702,24 @@
     },
     "kind": "plant",
     "facts": [
-      "Marigolds are bright orange or yellow.",
-      "Their leaves have a strong smell.",
-      "They are used to make garlands for festivals."
+      {
+        "text": "Marigolds are bright orange or yellow.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Their leaves have a strong smell.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They are used to make garlands for festivals.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -2159,9 +3727,10 @@
       "indian-honey-bee"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2174,17 +3743,33 @@
     },
     "kind": "plant",
     "facts": [
-      "Tulsi leaves smell strong and fresh.",
-      "Many homes grow tulsi in a pot.",
-      "It has small purple or white flowers on spikes."
+      {
+        "text": "Tulsi leaves smell strong and fresh.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Many homes grow tulsi in a pot.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It has small purple or white flowers on spikes.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2197,9 +3782,24 @@
     },
     "kind": "plant",
     "facts": [
-      "Curry leaves smell strong when crushed.",
-      "Butterflies lay their eggs on curry leaf plants.",
-      "Many families grow one in a pot."
+      {
+        "text": "Curry leaves smell strong when crushed.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Butterflies lay their eggs on curry leaf plants.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Many families grow one in a pot.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -2208,9 +3808,10 @@
       "leaf-eating-caterpillar"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2223,20 +3824,41 @@
     },
     "kind": "plant",
     "facts": [
-      "Lemon plants have shiny leaves and small thorns.",
-      "Their white flowers smell sweet.",
-      "Butterflies lay eggs on lemon leaves."
+      {
+        "text": "Lemon plants have shiny leaves and small thorns.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Their white flowers smell sweet.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Butterflies lay eggs on lemon leaves.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It has small thorns.",
+    "risk_reason": {
+      "text": "It has small thorns.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [
       "common-mormon",
       "lime-butterfly"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2249,17 +3871,38 @@
     },
     "kind": "plant",
     "facts": [
-      "Aloe leaves are thick and store water.",
-      "The leaf edges have small soft spikes.",
-      "It can live with very little water."
+      {
+        "text": "Aloe leaves are thick and store water.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "The leaf edges have small soft spikes.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It can live with very little water.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "Its sap can irritate skin.",
+    "risk_reason": {
+      "text": "Its sap can irritate skin.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2272,9 +3915,24 @@
     },
     "kind": "plant",
     "facts": [
-      "Ixora has round bunches of small red flowers.",
-      "Each little flower has four petals.",
-      "Sunbirds and butterflies visit ixora."
+      {
+        "text": "Ixora has round bunches of small red flowers.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Each little flower has four petals.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Sunbirds and butterflies visit ixora.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -2282,9 +3940,10 @@
       "purple-sunbird"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2297,17 +3956,38 @@
     },
     "kind": "plant",
     "facts": [
-      "The bright 'petals' are really special leaves.",
-      "The real flower is tiny and white, in the middle.",
-      "It has thorns on its stems."
+      {
+        "text": "The bright 'petals' are really special leaves.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "The real flower is tiny and white, in the middle.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It has thorns on its stems.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It has sharp thorns.",
+    "risk_reason": {
+      "text": "It has sharp thorns.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2320,17 +4000,38 @@
     },
     "kind": "plant",
     "facts": [
-      "Its pink or white flowers have five petals.",
-      "It flowers almost all year.",
-      "It grows easily in pots and cracks."
+      {
+        "text": "Its pink or white flowers have five petals.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It flowers almost all year.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It grows easily in pots and cracks.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It is poisonous if eaten.",
+    "risk_reason": {
+      "text": "It is poisonous if eaten.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2343,17 +4044,38 @@
     },
     "kind": "plant",
     "facts": [
-      "Its leaves fold up quickly when something brushes them.",
-      "It has fluffy pink ball-shaped flowers.",
-      "Its stems have small prickles."
+      {
+        "text": "Its leaves fold up quickly when something brushes them.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It has fluffy pink ball-shaped flowers.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its stems have small prickles.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It has prickles on its stems.",
+    "risk_reason": {
+      "text": "It has prickles on its stems.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2366,9 +4088,24 @@
     },
     "kind": "plant",
     "facts": [
-      "It is a small wild daisy with a yellow middle.",
-      "Its seeds have fluffy tops that float in the wind.",
-      "It grows along roads and in empty plots."
+      {
+        "text": "It is a small wild daisy with a yellow middle.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its seeds have fluffy tops that float in the wind.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It grows along roads and in empty plots.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -2376,9 +4113,10 @@
       "common-grass-yellow"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2391,9 +4129,24 @@
     },
     "kind": "plant",
     "facts": [
-      "Grass grows from the bottom, so it keeps growing after it is cut.",
-      "Many small birds eat grass seeds.",
-      "Grass roots hold soil together."
+      {
+        "text": "Grass grows from the bottom, so it keeps growing after it is cut.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Many small birds eat grass seeds.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Grass roots hold soil together.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
@@ -2403,9 +4156,10 @@
       "spotted-dove"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2418,19 +4172,40 @@
     },
     "kind": "plant",
     "facts": [
-      "Lantana has small flowers in many colours on one bunch.",
-      "Butterflies love lantana flowers.",
-      "It spreads quickly and can take over other plants."
+      {
+        "text": "Lantana has small flowers in many colours on one bunch.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Butterflies love lantana flowers.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It spreads quickly and can take over other plants.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "Its berries and leaves are poisonous.",
+    "risk_reason": {
+      "text": "Its berries and leaves are poisonous.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [
       "red-vented-bulbul"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2443,19 +4218,40 @@
     },
     "kind": "plant",
     "facts": [
-      "It has thick grey-green leaves and purple-white flowers.",
-      "Its seeds float away on silky white hairs.",
-      "Plain tiger caterpillars feed on it."
+      {
+        "text": "It has thick grey-green leaves and purple-white flowers.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its seeds float away on silky white hairs.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Plain tiger caterpillars feed on it.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "Its milky sap is poisonous and hurts eyes and skin.",
+    "risk_reason": {
+      "text": "Its milky sap is poisonous and hurts eyes and skin.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [
       "plain-tiger"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2468,19 +4264,40 @@
     },
     "kind": "plant",
     "facts": [
-      "Oleander has pink, white or red flowers.",
-      "It is often planted along roads.",
-      "Common crow caterpillars feed on it."
+      {
+        "text": "Oleander has pink, white or red flowers.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It is often planted along roads.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Common crow caterpillars feed on it.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "Every part of it is poisonous.",
+    "risk_reason": {
+      "text": "Every part of it is poisonous.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [
       "common-crow-butterfly"
     ],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2493,17 +4310,38 @@
     },
     "kind": "plant",
     "facts": [
-      "Castor plants have big leaves shaped like a hand.",
-      "Its seed pods are spiky.",
-      "It grows quickly in empty land."
+      {
+        "text": "Castor plants have big leaves shaped like a hand.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its seed pods are spiky.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It grows quickly in empty land.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "Its seeds are very poisonous.",
+    "risk_reason": {
+      "text": "Its seeds are very poisonous.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2516,17 +4354,38 @@
     },
     "kind": "plant",
     "facts": [
-      "Datura has big, trumpet-shaped white flowers.",
-      "Its seed pods are round and spiky.",
-      "Its flowers often open in the evening."
+      {
+        "text": "Datura has big, trumpet-shaped white flowers.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its seed pods are round and spiky.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its flowers often open in the evening.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "Every part of it is very poisonous.",
+    "risk_reason": {
+      "text": "Every part of it is very poisonous.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2539,17 +4398,38 @@
     },
     "kind": "plant",
     "facts": [
-      "It has many tiny white flowers.",
-      "Its leaves look a bit like carrot leaves.",
-      "It spreads very fast in empty land."
+      {
+        "text": "It has many tiny white flowers.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Its leaves look a bit like carrot leaves.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It spreads very fast in empty land.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It can cause itchy skin and sneezing.",
+    "risk_reason": {
+      "text": "It can cause itchy skin and sneezing.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2562,17 +4442,38 @@
     },
     "kind": "plant",
     "facts": [
-      "Money plants climb using little roots on their stems.",
-      "Their leaves are heart-shaped and shiny.",
-      "They can grow in a jar of water."
+      {
+        "text": "Money plants climb using little roots on their stems.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Their leaves are heart-shaped and shiny.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They can grow in a jar of water.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It is poisonous if eaten.",
+    "risk_reason": {
+      "text": "It is poisonous if eaten.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2585,17 +4486,38 @@
     },
     "kind": "plant",
     "facts": [
-      "Roses have soft petals and thorny stems.",
-      "Bees visit roses for pollen.",
-      "Roses come in many colours."
+      {
+        "text": "Roses have soft petals and thorny stems.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Bees visit roses for pollen.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Roses come in many colours.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "It has sharp thorns.",
+    "risk_reason": {
+      "text": "It has sharp thorns.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2608,17 +4530,33 @@
     },
     "kind": "plant",
     "facts": [
-      "Jasmine flowers are white and smell very sweet.",
-      "They often open in the evening.",
-      "People make hair garlands from jasmine."
+      {
+        "text": "Jasmine flowers are white and smell very sweet.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "They often open in the evening.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "People make hair garlands from jasmine.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2631,17 +4569,33 @@
     },
     "kind": "plant",
     "facts": [
-      "Moss is a tiny plant that grows like a soft carpet.",
-      "It has no flowers.",
-      "It grows on damp walls and stones."
+      {
+        "text": "Moss is a tiny plant that grows like a soft carpet.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It has no flowers.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It grows on damp walls and stones.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2654,17 +4608,33 @@
     },
     "kind": "plant",
     "facts": [
-      "Ferns have no flowers or seeds.",
-      "Their new leaves unroll like a curl.",
-      "Look for tiny brown dots under their leaves."
+      {
+        "text": "Ferns have no flowers or seeds.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Their new leaves unroll like a curl.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Look for tiny brown dots under their leaves.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": false,
     "risk_reason": null,
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2677,17 +4647,38 @@
     },
     "kind": "fungus",
     "facts": [
-      "Mushrooms pop up after rain.",
-      "A mushroom is not a plant; it is a fungus.",
-      "Most of a fungus lives hidden under the ground."
+      {
+        "text": "Mushrooms pop up after rain.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "A mushroom is not a plant; it is a fungus.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Most of a fungus lives hidden under the ground.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "Many wild mushrooms are poisonous.",
+    "risk_reason": {
+      "text": "Many wild mushrooms are poisonous.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   },
   {
@@ -2700,17 +4691,38 @@
     },
     "kind": "fungus",
     "facts": [
-      "Bracket fungus grows like shelves on tree trunks.",
-      "It helps break down old wood.",
-      "Some bracket fungi live for many years."
+      {
+        "text": "Bracket fungus grows like shelves on tree trunks.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "It helps break down old wood.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      },
+      {
+        "text": "Some bracket fungi live for many years.",
+        "sources": [],
+        "checked_by": "Product owner",
+        "checked_on": "2026-11-29"
+      }
     ],
     "risk": true,
-    "risk_reason": "Wild fungi can be poisonous.",
+    "risk_reason": {
+      "text": "Wild fungi can be poisonous.",
+      "sources": [],
+      "checked_by": "Product owner",
+      "checked_on": "2026-11-29"
+    },
     "related": [],
     "review": {
-      "status": "reviewed",
-      "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-      "reviewed_by": "Product owner"
+      "status": "owner_checked",
+      "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+      "reviewed_by": "Product owner",
+      "reviewed_on": "2026-11-29"
     }
   }
 ]

@@ -1,2 +1,2 @@
-id,common_name,scientific_name,marathi_name,hindi_name,kind,fact_1,fact_2,fact_3,risky_to_touch,risk_reason,related_ids,source,reviewed,reviewed_by
-example-id,Example common name,Genus species,मराठी नाव,हिंदी नाम,bird,"First short fact, for a child.",Second fact.,,no,,house-sparrow; neem,Name of book or expert,no,
+id,common_name,scientific_name,marathi_name,hindi_name,kind,fact_1,fact_1_source,fact_1_page_or_url,fact_2,fact_2_source,fact_2_page_or_url,fact_3,fact_3_source,fact_3_page_or_url,risky_to_touch,risk_reason,risk_source_1,risk_page_or_url_1,risk_source_2,risk_page_or_url_2,related_ids,origin,status,checked_by,checked_on
+example-id,Example common name,Genus species,मराठी नाव,हिंदी नाम,bird,"First short fact, for a child.",Book or website name,p. 42 or https://...,Second fact.,Book or website name,p. 43,,,,no,,,,,,house-sparrow; neem,Owner list,draft,,

@@ -19,9 +19,11 @@
     "mosquito",
     "housefly"
   ],
+  "sources": [],
   "review": {
-    "status": "reviewed",
-    "source": "AI draft, checked by the product owner on 2026-11-29. Book check pending.",
-    "reviewed_by": "Product owner"
+    "status": "owner_checked",
+    "origin": "AI draft, checked by the product owner on 2026-11-29. Sources to be added in round 2.",
+    "reviewed_by": "Product owner",
+    "reviewed_on": "2026-11-29"
   }
 }

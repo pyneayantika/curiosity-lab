@@ -47,7 +47,7 @@ const AGE_WORDS: Record<AgeBand, string> = { "6-8": "6 to 8", "9-11": "9 to 11" 
 
 /** Compact reference list: id, name and risk only, so the model can name only curated species. */
 export function speciesReference(species: readonly Species[]): string {
-  return visible(species, false)
+  return visible(species)
     .map((s) => `${s.id} | ${s.common_name}${s.risk ? " | RISKY" : ""}`)
     .join("\n");
 }

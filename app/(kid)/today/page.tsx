@@ -3,7 +3,7 @@ import { requireConsentedParentWith } from "@/lib/auth/parent";
 import { findAvatar } from "@/lib/children/profile";
 import { ALL_SPARKS } from "@/lib/content/sparks";
 import { needsSafetyLine, pickTodaySpark, puneDate } from "@/lib/content/today";
-import { showDrafts, visible } from "@/lib/content/visibility";
+import { visible } from "@/lib/content/visibility";
 import { PipSays } from "@/components/PipSays";
 import { getActiveChild } from "@/lib/kid/active-child";
 import { listCompletions } from "@/lib/kid/completions";
@@ -20,7 +20,7 @@ export default async function TodayPage() {
   }
 
   const now = new Date();
-  const today = pickTodaySpark(visible(ALL_SPARKS, showDrafts()), new Date(child.created_at), now);
+  const today = pickTodaySpark(visible(ALL_SPARKS), new Date(child.created_at), now);
   const avatar = findAvatar(child.avatar)?.emoji ?? "🌱";
 
   const header = (
