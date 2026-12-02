@@ -70,8 +70,8 @@ export function InstallTip() {
   }
 
   return (
-    <section aria-label="Install the app" className="flex flex-col gap-3 rounded-lg bg-green-50 p-4">
-      <p className="text-lg font-semibold text-green-900">📲 Install Curiosity Lab on your phone</p>
+    <section aria-label="Install the app" className="card flex flex-col gap-3">
+      <p className="font-display text-xl font-bold text-forest-900">📲 Install Curiosity Lab on your phone</p>
       {mode === "android" ? (
         <p className="text-base">One tap to open it, like any other app.</p>
       ) : (
@@ -84,7 +84,7 @@ export function InstallTip() {
           <button
             type="button"
             onClick={install}
-            className="min-h-11 flex-1 rounded-lg bg-green-800 px-4 text-base font-semibold text-white focus-visible:outline-4 focus-visible:outline-green-900"
+            className="btn btn-green flex-1 text-lg"
           >
             Install app
           </button>
@@ -92,7 +92,7 @@ export function InstallTip() {
         <button
           type="button"
           onClick={dismiss}
-          className="min-h-11 flex-1 rounded-lg px-4 text-base text-slate-700 underline focus-visible:outline-4 focus-visible:outline-green-900"
+          className="btn-ghost flex-1"
         >
           Not now
         </button>

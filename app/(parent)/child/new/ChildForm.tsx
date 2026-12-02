@@ -17,7 +17,7 @@ export function ChildForm() {
   return (
     <form action={formAction} className="flex flex-col gap-6" noValidate>
       <div className="flex flex-col gap-2">
-        <label htmlFor="nickname" className="text-lg font-medium">
+        <label htmlFor="nickname" className="font-display text-xl font-bold text-forest-900">
           Nickname
         </label>
         <p id="nickname-hint" className="text-base text-slate-700">
@@ -33,7 +33,7 @@ export function ChildForm() {
           required
           aria-invalid={Boolean(errors.nickname)}
           aria-describedby={errors.nickname ? "nickname-hint nickname-error" : "nickname-hint"}
-          className="min-h-12 rounded-lg border-2 border-slate-400 px-3 text-lg focus:border-green-800 focus:outline-none"
+          className="field"
         />
         <FormError id="nickname-error" message={errors.nickname} />
       </div>

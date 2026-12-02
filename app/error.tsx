@@ -1,5 +1,7 @@
 "use client";
 
+import { Pip } from "@/components/Pip";
+
 type ErrorPageProps = {
   reset: () => void;
 };
@@ -7,16 +9,15 @@ type ErrorPageProps = {
 /** Shown when something breaks. Never shows technical details to the user. */
 export default function ErrorPage({ reset }: ErrorPageProps) {
   return (
-    <main className="mx-auto flex min-h-screen max-w-md flex-col justify-center gap-4 px-4 py-8">
-      <h1 className="text-2xl font-bold text-green-900">Oops, something went wrong</h1>
-      <p className="text-lg">Let&apos;s try that again.</p>
-      <button
-        type="button"
-        onClick={reset}
-        className="min-h-11 rounded-lg bg-green-800 px-5 text-lg font-semibold text-white focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-green-900"
-      >
-        Try again
-      </button>
+    <main className="bg-leaves flex min-h-screen flex-col items-center justify-center gap-5 px-4 py-8 text-center">
+      <Pip mood="sleepy" size={120} />
+      <h1 className="kid-heading">Oops, something went wrong</h1>
+      <p className="text-xl">Let&apos;s try that again.</p>
+      <div className="w-full max-w-xs">
+        <button type="button" onClick={reset} className="btn btn-primary">
+          Try again
+        </button>
+      </div>
     </main>
   );
 }

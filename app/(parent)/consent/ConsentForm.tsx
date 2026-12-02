@@ -12,14 +12,14 @@ export function ConsentForm() {
 
   return (
     <form action={formAction} className="flex flex-col gap-4" noValidate>
-      <label className="flex min-h-11 items-start gap-3 text-lg font-medium">
+      <label className="card flex min-h-11 cursor-pointer items-start gap-3 text-lg font-semibold">
         <input
           type="checkbox"
           name="guardian"
           required
           aria-invalid={Boolean(guardianError)}
           aria-describedby={guardianError ? "guardian-error" : undefined}
-          className="mt-1 size-6 shrink-0 accent-green-800"
+          className="mt-1 size-6 shrink-0 accent-forest-800"
         />
         <span>I am this child&apos;s parent or guardian, and I agree.</span>
       </label>

@@ -16,7 +16,7 @@ export default function HowWeCheckPage() {
       </p>
 
       <section aria-labelledby="steps" className="flex flex-col gap-2">
-        <h2 id="steps" className="text-xl font-semibold text-green-900">Our three checks</h2>
+        <h2 id="steps" className="font-display text-2xl font-bold text-forest-900">Our three checks</h2>
         <ol className="flex list-decimal flex-col gap-2 pl-6 text-lg">
           <li>Each fact is written in our own words, with the book or website it comes from.</li>
           <li>A naturalist or teacher checks it. Anything about touching, eating, stings or snakes needs two sources.</li>
@@ -24,8 +24,8 @@ export default function HowWeCheckPage() {
         </ol>
       </section>
 
-      <section aria-labelledby="progress" className="flex flex-col gap-2 rounded-lg bg-green-50 p-4">
-        <h2 id="progress" className="text-xl font-semibold text-green-900">Where we are today</h2>
+      <section aria-labelledby="progress" className="card flex flex-col gap-2 bg-mint-100">
+        <h2 id="progress" className="font-display text-2xl font-bold text-forest-900">Where we are today</h2>
         <p className="text-base">
           Expert-checked with sources: {progress.species.verified} of {progress.species.total} plants and animals,{" "}
           {progress.sparks.verified} of {progress.sparks.total} daily Sparks.
@@ -37,7 +37,7 @@ export default function HowWeCheckPage() {
       </section>
 
       <section aria-labelledby="sources" className="flex flex-col gap-3">
-        <h2 id="sources" className="text-xl font-semibold text-green-900">Sources we use</h2>
+        <h2 id="sources" className="font-display text-2xl font-bold text-forest-900">Sources we use</h2>
         {TRUSTED_SOURCES.map((group) => (
           <div key={group.subject}>
             <h3 className="text-lg font-semibold">{group.subject}</h3>
@@ -51,11 +51,11 @@ export default function HowWeCheckPage() {
       </section>
 
       <section aria-labelledby="report" className="flex flex-col gap-2">
-        <h2 id="report" className="text-xl font-semibold text-green-900">Spotted a mistake?</h2>
+        <h2 id="report" className="font-display text-2xl font-bold text-forest-900">Spotted a mistake?</h2>
         {PRIVACY_CONTACT_EMAIL ? (
           <p className="text-lg">
             Please write to{" "}
-            <a className="font-semibold text-green-900 underline" href={`mailto:${PRIVACY_CONTACT_EMAIL}`}>
+            <a className="font-semibold text-forest-900 underline" href={`mailto:${PRIVACY_CONTACT_EMAIL}`}>
               {PRIVACY_CONTACT_EMAIL}
             </a>
             . We check every report.
