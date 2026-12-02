@@ -36,5 +36,5 @@ export async function createChild(_prev: FormState, formData: FormData): Promise
     return { error: "We could not save that. Please try again.", values };
   }
 
-  redirect("/parent");
+  redirect("/parent?ready=1");
 }

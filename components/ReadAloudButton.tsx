@@ -54,7 +54,7 @@ export function ReadAloudButton({ text }: { text: string }) {
       type="button"
       onClick={toggle}
       aria-pressed={speaking}
-      className="min-h-12 w-full rounded-lg border-2 border-green-800 bg-white px-5 text-lg font-semibold text-green-900 focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-green-900"
+      className="btn btn-secondary"
     >
       {speaking ? "⏹ Stop reading" : "🔊 Read to me"}
     </button>

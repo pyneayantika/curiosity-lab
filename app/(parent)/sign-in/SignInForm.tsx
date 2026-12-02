@@ -11,9 +11,11 @@ export function SignInForm() {
 
   if (state.done) {
     return (
-      <section aria-live="polite" className="flex flex-col gap-3 rounded-lg bg-green-50 p-4">
-        <h2 className="text-xl font-semibold text-green-900">Check your email</h2>
+      <section aria-live="polite" className="card flex flex-col gap-3">
+        <p aria-hidden="true" className="text-5xl">📬</p>
+        <h2 className="font-display text-2xl font-bold text-forest-900">Check your email</h2>
         <p className="text-lg">We sent you a sign-in link. Tap it to continue.</p>
+        <p className="text-base text-slate-600">Tip: open the link in this same browser.</p>
         <p className="text-base text-slate-700">
           Can&apos;t see it? Check your spam folder, or wait a minute and try again.
         </p>
@@ -24,7 +26,7 @@ export function SignInForm() {
   const emailError = state.fieldErrors?.email;
   return (
     <form action={formAction} className="flex flex-col gap-4" noValidate>
-      <label htmlFor="email" className="text-lg font-medium">
+      <label htmlFor="email" className="font-display text-xl font-bold text-forest-900">
         Your email
       </label>
       <input
@@ -37,7 +39,7 @@ export function SignInForm() {
         required
         aria-invalid={Boolean(emailError)}
         aria-describedby={emailError ? "email-error" : undefined}
-        className="min-h-12 rounded-lg border-2 border-slate-400 px-3 text-lg focus:border-green-800 focus:outline-none"
+        className="field"
       />
       <FormError id="email-error" message={emailError} />
       <FormError message={state.error} />

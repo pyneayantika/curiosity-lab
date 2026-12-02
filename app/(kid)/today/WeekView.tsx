@@ -5,7 +5,7 @@ import { weekMessage } from "@/lib/play/badges";
 export function WeekView({ days }: { days: WeekDay[] }) {
   const exploredCount = days.filter((d) => d.explored).length;
   return (
-    <section aria-label="This week" className="flex flex-col gap-2 rounded-xl bg-amber-50 p-3">
+    <section aria-label="This week" className="card flex flex-col gap-2">
       <p className="text-lg font-semibold text-amber-900">{weekMessage(days)}</p>
       <ol className="flex justify-between" aria-label={`${exploredCount} of 7 days explored this week`}>
         {days.map((day) => (
@@ -13,7 +13,7 @@ export function WeekView({ days }: { days: WeekDay[] }) {
             <span
               aria-hidden="true"
               className={`flex size-9 items-center justify-center rounded-full text-lg ${
-                day.explored ? "bg-green-600 text-white" : "bg-white ring-2 ring-amber-200"
+                day.explored ? "bg-leaf-600 text-white" : "bg-white ring-2 ring-amber-200"
               } ${day.isToday ? "ring-4 ring-amber-400" : ""}`}
             >
               {day.explored ? "🌿" : ""}

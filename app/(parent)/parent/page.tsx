@@ -1,45 +1,65 @@
+import Link from "next/link";
 import { ButtonLink } from "@/components/ButtonLink";
 import { InstallTip } from "@/components/InstallTip";
 import { PageShell } from "@/components/PageShell";
+import { PipSays } from "@/components/PipSays";
 import { listChildren, requireConsentedParent } from "@/lib/auth/parent";
+import { familyProgress } from "@/lib/kid/family-progress";
 import { signOut } from "./actions";
 import { ChildCard } from "./ChildCard";
 
-export default async function ParentHomePage() {
+type ParentHomeProps = { searchParams: Promise<{ ready?: string }> };
+
+export default async function ParentHomePage({ searchParams }: ParentHomeProps) {
   const { supabase } = await requireConsentedParent();
   const children = await listChildren(supabase);
+  const progress = await familyProgress(supabase, children.map((c) => c.id));
+  const { ready } = await searchParams;
+  const newest = children.at(-1);
 
   return (
-    <PageShell title="Your family">
-      {children.length === 0 ? (
-        <section className="flex flex-col gap-4 rounded-lg bg-green-50 p-4">
-          <p className="text-lg">No child profile yet. It takes 30 seconds.</p>
-          <ButtonLink href="/child/new">Add your child</ButtonLink>
-        </section>
-      ) : (
-        <>
-          <ul className="flex flex-col gap-3" aria-label="Your children">
-            {children.map((child) => (
-              <ChildCard key={child.id} child={child} />
-            ))}
-          </ul>
-          <ButtonLink href="/child/new" variant="secondary">
-            Add another child
-          </ButtonLink>
-        </>
-      )}
-      <InstallTip />
-      <ButtonLink href="/how-we-check" variant="secondary">
-        How we check facts
-      </ButtonLink>
-      <form action={signOut} className="mt-6">
-        <button
-          type="submit"
-          className="min-h-11 w-full rounded-lg px-5 text-lg font-medium text-slate-700 underline focus-visible:outline-4 focus-visible:outline-green-900"
-        >
-          Sign out
-        </button>
-      </form>
+    <PageShell title="Your family" wide>
+      <div className="grid items-start gap-6 lg:grid-cols-[1.4fr_1fr]">
+        <div className="flex flex-col gap-4">
+          {ready === "1" && newest ? (
+            <div className="pop-in rounded-[var(--radius-hero)] bg-sun-100 p-4 ring-4 ring-sun-300">
+              <PipSays mood="celebrate">Ready! Hand the phone to {newest.nickname} and tap their adventure below.</PipSays>
+            </div>
+          ) : null}
+          {children.length === 0 ? (
+            <section className="card flex flex-col gap-4">
+              <PipSays mood="curious">No explorer yet! Adding your child takes 30 seconds.</PipSays>
+              <ButtonLink href="/child/new">Add your child</ButtonLink>
+            </section>
+          ) : (
+            <>
+              <ul className="flex flex-col gap-4" aria-label="Your children">
+                {children.map((child) => (
+                  <ChildCard key={child.id} child={child} progress={progress.get(child.id)} />
+                ))}
+              </ul>
+              <ButtonLink href="/child/new" variant="secondary">
+                Add another child
+              </ButtonLink>
+            </>
+          )}
+        </div>
+        <aside className="flex flex-col gap-4">
+          <InstallTip />
+          <section className="card flex flex-col gap-2">
+            <h2 className="font-display text-xl font-bold text-forest-900">📚 Real facts, checked by people</h2>
+            <p className="text-base text-slate-600">See where every fact comes from and how to report a mistake.</p>
+            <Link href="/how-we-check" className="inline-flex min-h-11 items-center font-semibold text-forest-900 underline underline-offset-4">
+              How we check facts
+            </Link>
+          </section>
+          <form action={signOut}>
+            <button type="submit" className="btn-ghost w-full">
+              Sign out
+            </button>
+          </form>
+        </aside>
+      </div>
     </PageShell>
   );
 }

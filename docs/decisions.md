@@ -4,6 +4,11 @@ One line per product or technical decision: date, decision, reason. Newest first
 
 | Date | Decision | Reason |
 | --- | --- | --- |
+| 2026-12-02 | Design spec v1.1 approved and implemented: mint and teal, sunset-orange main buttons, Baloo 2 + Nunito (self-hosted), toy buttons, Pip in five moods, bottom tab bar | Child-friendly, consistent look on phone and laptop; Baloo 2 also supports Devanagari for Phase 2 |
+| 2026-12-02 | First-time children go through 'Become a Nature Explorer' (7 steps); completion stored per child as children.onboarded_at | Creates explorer identity and a real-world win within 2 minutes; siblings each get their own |
+| 2026-12-02 | The warm-up find is a real mission completion and earns First Find, but does not count towards Spark-based badges | No fake rewards; keeps Seven Discoveries and Nature Champion about daily Sparks |
+| 2026-12-02 | Each Spark has a one-line 'tomorrow's mystery' teaser, written only from facts already in the next Spark | Curiosity hook to return tomorrow without adding unchecked facts |
+| 2026-12-02 | Onboarding step 7 teases today's first Spark instead of a sky secret | The child's first Spark starts the same day, so momentum goes straight into the daily loop |
 | 2026-12-01 | Content has three levels: draft, owner_checked, verified; the live app shows what CONTENT_LEVEL allows and fails safe to verified | Lets the first test group use owner-checked content now while making 'experts before wider families' enforceable in code |
 | 2026-12-01 | All current content moved from 'reviewed' to owner_checked; no sources were filled in by AI | Sources must come from real books and experts in round 2, never invented |
 | 2026-12-01 | Parent page 'How we check facts' shows the source list and honest progress numbers | Trust comes from transparency, including what is not yet expert-checked |

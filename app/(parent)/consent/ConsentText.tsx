@@ -35,7 +35,7 @@ export function ConsentText() {
           <li>Questions about your child go to Google&apos;s AI with only their age group.</li>
           <li>
             Every fact comes from a trusted source and is checked by a person.{" "}
-            <a className="font-semibold text-green-900 underline" href="/how-we-check">
+            <a className="font-semibold text-forest-900 underline" href="/how-we-check">
               How we check facts
             </a>
           </li>
@@ -44,7 +44,7 @@ export function ConsentText() {
       {PRIVACY_CONTACT_EMAIL ? (
         <p className="text-base">
           Questions? Write to{" "}
-          <a className="font-semibold text-green-900 underline" href={`mailto:${PRIVACY_CONTACT_EMAIL}`}>
+          <a className="font-semibold text-forest-900 underline" href={`mailto:${PRIVACY_CONTACT_EMAIL}`}>
             {PRIVACY_CONTACT_EMAIL}
           </a>
           .

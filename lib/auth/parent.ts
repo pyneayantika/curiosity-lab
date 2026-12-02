@@ -6,6 +6,7 @@ export type ChildSummary = {
   nickname: string;
   age_band: string;
   avatar: string;
+  onboarded_at: string | null;
 };
 
 /** Signed-in parent with a Supabase client that acts as them (RLS applies). */
@@ -59,7 +60,7 @@ export async function requireConsentedParentWith<T>(
 export async function listChildren(supabase: Supabase): Promise<ChildSummary[]> {
   const { data, error } = await supabase
     .from("children")
-    .select("id, nickname, age_band, avatar")
+    .select("id, nickname, age_band, avatar, onboarded_at")
     .order("created_at", { ascending: true });
   if (error) {
     throw new Error("Could not load children.");

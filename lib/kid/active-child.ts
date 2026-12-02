@@ -15,6 +15,7 @@ export type ActiveChild = {
   nickname: string;
   avatar: string;
   created_at: string;
+  onboarded_at: string | null;
 };
 
 /** Loads a child only if it belongs to the signed-in parent (Row Level Security). */
@@ -25,7 +26,7 @@ export async function loadOwnChild(supabase: Supabase, childId: string): Promise
   }
   const { data, error } = await supabase
     .from("children")
-    .select("id, nickname, avatar, created_at")
+    .select("id, nickname, avatar, created_at, onboarded_at")
     .eq("id", parsed.data)
     .maybeSingle();
   if (error) {

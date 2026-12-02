@@ -72,7 +72,7 @@ export function AskForm() {
   if (phase.name === "thinking") {
     return (
       <div role="status" aria-busy="true">
-        <PipSays>Pip is thinking...</PipSays>
+        <PipSays mood="thinking">Pip is thinking…</PipSays>
       </div>
     );
   }
@@ -85,14 +85,14 @@ export function AskForm() {
           <AnswerCard answer={response.answer} />
         ) : (
           <div role="status">
-            <PipSays>{response.message}</PipSays>
+            <PipSays mood="sleepy">{response.message}</PipSays>
           </div>
         )}
         {response.kind !== "limit" ? (
           <button
             type="button"
             onClick={reset}
-            className="min-h-12 rounded-lg bg-green-800 px-5 text-lg font-semibold text-white focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-green-900"
+            className="btn btn-primary"
           >
             Ask another question
           </button>
@@ -111,7 +111,7 @@ export function AskForm() {
           setPreviewUrl(null);
         }}
       />
-      <label htmlFor="question" className="text-lg font-medium">
+      <label htmlFor="question" className="font-display text-xl font-bold text-forest-900">
         Your question
       </label>
       <textarea
@@ -122,7 +122,7 @@ export function AskForm() {
         value={question}
         onChange={(e) => setQuestion(e.target.value)}
         placeholder="Why do leaves change colour?"
-        className="rounded-lg border-2 border-slate-400 p-3 text-lg focus:border-green-800 focus:outline-none"
+        className="field min-h-28 py-3"
       />
       <div className="flex gap-2">
         <VoiceButton
@@ -135,9 +135,9 @@ export function AskForm() {
       <FormError message={error} />
       <button
         type="submit"
-        className="min-h-12 rounded-lg bg-green-800 px-5 text-lg font-semibold text-white focus-visible:outline-4 focus-visible:outline-offset-2 focus-visible:outline-green-900"
+        className="btn btn-primary"
       >
-        Ask Pip
+        Ask Pip 💬
       </button>
     </form>
   );

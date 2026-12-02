@@ -94,6 +94,8 @@ const sparkBase = z.strictObject({
   story: z.array(z.string().min(1)).min(1),
   mission: z.string().min(1).max(160),
   wonder_question: z.string().min(1).max(120),
+  /** One line shown after a find, teasing the next day's Spark. Uses only facts from that Spark. */
+  teaser: z.string().min(1).max(90),
   related_species: z.array(slug).min(1),
   /** Sources for facts in the story that are not already in the related species. */
   sources: z.array(sourceSchema),
