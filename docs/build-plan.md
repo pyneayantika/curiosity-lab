@@ -91,6 +91,17 @@ missing one; the parent page explains how facts are checked; round 2 review can 
 **Outside the code (owner):** recruit a Pune naturalist (round 2 for nature facts) and a primary EVS or maths
 teacher (age level and later subjects). Complete round 2 before families beyond the first test group use the app.
 
+## Session 4.8: Design refresh and "Become a Nature Explorer"
+
+- Design system from `docs/design.md`: colour and type tokens, toy buttons, Pip moods, page frames
+- Landing page with an interactive sample mystery; restyled parent pages; hand-over moment after adding a child
+- Kid onboarding `/hello` (7 steps, first time only, `children.onboarded_at`), warm-up find, Explorer Card
+- Today with "tomorrow's mystery" teasers; Explorer Book (badges + field journal); bottom tab bar
+- Works on phones and laptops; reduced motion respected; no new packages
+
+**Done when:** a first-time child completes the journey and lands on Today with First Find; every page uses the
+new look at 360 px and on a laptop; all checks pass.
+
 ## Session 5: Find cards and My Nature Map
 
 - Saving a find (photo optional, species, date) to `finds` with RLS

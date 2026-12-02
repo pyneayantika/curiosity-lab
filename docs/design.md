@@ -1,6 +1,6 @@
 # Curiosity Lab design specification
 
-Version 1 · 2026-12-02 · Status: proposed, owner to approve
+Version 1.1 · 2026-12-02 · Status: approved by the owner and implemented (Session 4.8)
 
 This is the product design spec for the Curiosity Lab web app (installable as a phone app). It covers the design
 vision, the hook that brings children back, the full onboarding journey, the visual language, the component
@@ -82,7 +82,7 @@ Shown the first time a child enters the kid space; afterwards children go straig
 | 4 | **Your Explorer Card** | A card slides in: avatar, nickname, "Nature Explorer · Pune · since 2 Dec". A stamp thumps onto it. | Identity: "I am an explorer." Investment that grows later |
 | 5 | **Warm-up mission** | "Your first mission: find something **green** near you. Go! I'll wait here." Pip naps (zzz). Button: **I found it!** Then "What was it?" with 3 big picture choices (leaf, plant, something else). | The first real-world win, within 2 minutes |
 | 6 | **Celebration** | Leaves burst, Pip cheers, "New badge! 🌱 First Find". First line in the Field Journal: "Day 1 · Found something green". | Variable reward plus the first collection item |
-| 7 | **Tomorrow's mystery** | "Tonight, look up at the sky with your grown-up. Tomorrow I'll tell you a secret about it 🌙." Button: **Start today's Spark** | The trigger for tomorrow (curiosity gap) |
+| 7 | **Your first mystery** | "Your first mystery is ready: The Leaf Detectives! Let's solve it together." Button: **Start today's Spark** | Momentum straight into the daily loop; "tomorrow's mystery" teasers then appear after every find |
 
 Rules for the child journey:
 
