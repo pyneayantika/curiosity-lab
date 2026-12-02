@@ -89,6 +89,23 @@ begin
   raise notice 'ok 2d: parent A saves questions; the 31st today is refused by the database';
 end $$;
 
+-- 2e. Parent A can mark their own child as onboarded, but cannot change who the child belongs to.
+do $$
+begin
+  update public.children set onboarded_at = now() where nickname = 'Riya';
+  if not exists (select 1 from public.children where nickname = 'Riya' and onboarded_at is not null) then
+    raise exception 'FAIL: parent A could not mark their own child as onboarded';
+  end if;
+  update public.children set onboarded_at = null where nickname = 'Riya';
+  begin
+    update public.children set parent_id = '00000000-0000-4000-a000-00000000000b' where nickname = 'Riya';
+    raise exception 'FAIL: parent A moved their child to another parent';
+  exception when insufficient_privilege then
+    null;
+  end;
+  raise notice 'ok 2e: parent A marks own child onboarded; cannot change the child''s parent';
+end $$;
+
 -- 2c. The completion date cannot be set by the app.
 do $$
 begin
@@ -188,6 +205,9 @@ begin
   raise notice 'ok 6c: parent B cannot read, count or add parent A''s questions';
 end $$;
 
+-- 6d. B cannot mark A's child as onboarded (rows are invisible, so 0 rows change).
+update public.children set onboarded_at = now() where parent_id = '00000000-0000-4000-a000-00000000000a';
+
 -- 7. B cannot change or delete A's child (rows are invisible, so 0 rows change).
 update public.children set nickname = 'Hacked' where parent_id = '00000000-0000-4000-a000-00000000000a';
 delete from public.children where parent_id = '00000000-0000-4000-a000-00000000000a';
@@ -235,7 +255,11 @@ begin
                  where parent_id = '00000000-0000-4000-a000-00000000000a' and nickname = 'Riya') then
     raise exception 'FAIL: parent B changed or deleted parent A''s child';
   end if;
-  raise notice 'ok 7: parent B could not change or delete parent A''s child';
+  if exists (select 1 from public.children
+             where parent_id = '00000000-0000-4000-a000-00000000000a' and onboarded_at is not null) then
+    raise exception 'FAIL: parent B marked parent A''s child as onboarded';
+  end if;
+  raise notice 'ok 7: parent B could not change, onboard or delete parent A''s child';
   raise notice 'ALL RLS ISOLATION CHECKS PASSED';
 end $$;
 

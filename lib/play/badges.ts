@@ -1,6 +1,7 @@
 import { z } from "zod";
 import badgesJson from "@/content/badges.json";
 import { daysBetween } from "@/lib/content/today";
+import { WARMUP } from "@/lib/content/warmup";
 
 const ruleSchema = z.discriminatedUnion("type", [
   z.strictObject({ type: z.literal("any_mission") }),
@@ -34,7 +35,8 @@ export function weekStart(date: string): string {
 }
 
 function isEarned(badge: Badge, completions: readonly Completion[]): boolean {
-  const sparks = new Set(completions.map((c) => c.spark_id));
+  // The onboarding warm-up is a real find (First Find) but not a daily Spark.
+  const sparks = new Set(completions.map((c) => c.spark_id).filter((id) => id !== WARMUP.id));
   const rule = badge.rule;
   switch (rule.type) {
     case "any_mission":
